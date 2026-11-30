@@ -14,7 +14,8 @@
     -0.3179,
     0.0809
    ]
-  }
+  },
+  "vintageNote": "Mixed 2026 patchwork: calibrated to manual city scores curated 2026-02-28 (data/manual/climate-scores.json); per-center derivation run 2026-08-25 from NASA POWER long-term climatology (no single data year)."
  },
  "centers": {
   "ALCH": 78.3,

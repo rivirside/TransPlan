@@ -1,22 +1,22 @@
 {
   "_meta": {
-    "source": "SRTR PSR National Center-Level Summary Data (January 2025 release)",
+    "source": "SRTR PSR National Center-Level Summary Data (release 2605, July 2026)",
     "method": "Center-level competing risks from Table B7 (all centers); per-center factors shrunk toward the organ mean by empirical Bayes before clamping (#268/L-086), strength estimated by method of moments per organ \u2014 see _meta.shrinkage",
-    "fetchedAt": "2026-08-27T16:09:53Z",
-    "totalCenters": 248,
+    "fetchedAt": "2026-11-30T16:42:04Z",
+    "totalCenters": 244,
     "shrinkage": {
       "kidney": {
-        "prior_strength_mortality": 758.8,
-        "prior_strength_delisting": 38.1,
-        "median_cohort": 159.0,
-        "median_weight_mortality": 0.173,
-        "median_weight_delisting": 0.807,
+        "prior_strength_mortality": 568.7,
+        "prior_strength_delisting": 39.1,
+        "median_cohort": 153.0,
+        "median_weight_mortality": 0.212,
+        "median_weight_delisting": 0.797,
         "shrunk": true
       },
       "liver": {
         "prior_strength_mortality": null,
         "prior_strength_delisting": null,
-        "median_cohort": 86.0,
+        "median_cohort": 89.0,
         "median_weight_mortality": 1.0,
         "median_weight_delisting": 1.0,
         "shrunk": false
@@ -24,7 +24,7 @@
       "heart": {
         "prior_strength_mortality": null,
         "prior_strength_delisting": null,
-        "median_cohort": 31.0,
+        "median_cohort": 29.0,
         "median_weight_mortality": 1.0,
         "median_weight_delisting": 1.0,
         "shrunk": false
@@ -32,7 +32,7 @@
       "lung": {
         "prior_strength_mortality": null,
         "prior_strength_delisting": null,
-        "median_cohort": 39.0,
+        "median_cohort": 43.0,
         "median_weight_mortality": 1.0,
         "median_weight_delisting": 1.0,
         "shrunk": false
@@ -40,7 +40,7 @@
       "pancreas": {
         "prior_strength_mortality": null,
         "prior_strength_delisting": null,
-        "median_cohort": 3.0,
+        "median_cohort": 2.0,
         "median_weight_mortality": 1.0,
         "median_weight_delisting": 1.0,
         "shrunk": false
@@ -48,7 +48,7 @@
       "intestine": {
         "prior_strength_mortality": null,
         "prior_strength_delisting": null,
-        "median_cohort": 6.0,
+        "median_cohort": 8.0,
         "median_weight_mortality": 1.0,
         "median_weight_delisting": 1.0,
         "shrunk": false
@@ -58,70 +58,70 @@
   "center_adjustments": {
     "ALCH": {
       "kidney": {
-        "mortality_factor": 1.04,
+        "mortality_factor": 1.05,
         "delisting_factor": 0.63
       },
       "liver": {
-        "mortality_factor": 1.6,
-        "delisting_factor": 1.38
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.26
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "mortality_factor": 3.0,
+        "delisting_factor": 1.38
       }
     },
     "ALUA": {
       "kidney": {
-        "mortality_factor": 0.97,
-        "delisting_factor": 1.38
+        "mortality_factor": 0.91,
+        "delisting_factor": 1.43
       },
       "liver": {
-        "mortality_factor": 1.27,
-        "delisting_factor": 1.22
+        "mortality_factor": 1.23,
+        "delisting_factor": 0.84
       },
       "heart": {
-        "mortality_factor": 1.08,
-        "delisting_factor": 0.76
+        "mortality_factor": 0.96,
+        "delisting_factor": 0.79
       },
       "lung": {
-        "mortality_factor": 2.66,
-        "delisting_factor": 1.17
+        "mortality_factor": 3.0,
+        "delisting_factor": 1.46
       }
     },
     "ALVA": {
       "kidney": {
         "mortality_factor": 0.97,
-        "delisting_factor": 1.01
+        "delisting_factor": 1.89
       }
     },
     "ARCH": {
       "kidney": {
         "mortality_factor": 0.99,
-        "delisting_factor": 0.88
+        "delisting_factor": 0.91
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "delisting_factor": 1.38
       }
     },
     "ARUA": {
       "kidney": {
-        "mortality_factor": 0.9,
-        "delisting_factor": 1.05
+        "mortality_factor": 0.93,
+        "delisting_factor": 1.06
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.66
+        "mortality_factor": 0.36,
+        "delisting_factor": 0.5
       }
     },
     "AZCH": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 1.26
+        "mortality_factor": 0.97,
+        "delisting_factor": 1.51
       },
       "liver": {
-        "mortality_factor": 1.86,
-        "delisting_factor": 0.81
+        "mortality_factor": 3.0,
+        "delisting_factor": 2.88
       },
       "heart": {
         "mortality_factor": 0.3,
@@ -130,15 +130,15 @@
     },
     "AZGS": {
       "kidney": {
-        "mortality_factor": 0.84,
-        "delisting_factor": 1.11
+        "mortality_factor": 0.88,
+        "delisting_factor": 1.32
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.9
+        "delisting_factor": 1.01
       },
       "heart": {
-        "mortality_factor": 0.64,
+        "mortality_factor": 0.3,
         "delisting_factor": 0.3
       },
       "pancreas": {
@@ -148,16 +148,16 @@
     },
     "AZMC": {
       "kidney": {
-        "mortality_factor": 0.73,
-        "delisting_factor": 0.72
+        "mortality_factor": 0.71,
+        "delisting_factor": 0.75
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.73
+        "delisting_factor": 0.85
       },
       "heart": {
-        "mortality_factor": 1.48,
-        "delisting_factor": 1.56
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.41
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -166,26 +166,30 @@
     },
     "AZSJ": {
       "kidney": {
-        "mortality_factor": 0.9,
-        "delisting_factor": 1.07
+        "mortality_factor": 0.87,
+        "delisting_factor": 1.43
       },
       "liver": {
-        "mortality_factor": 0.86,
-        "delisting_factor": 1.49
+        "mortality_factor": 1.11,
+        "delisting_factor": 2.02
       },
       "lung": {
         "mortality_factor": 0.42,
-        "delisting_factor": 0.56
+        "delisting_factor": 0.71
       }
     },
     "AZUA": {
       "kidney": {
-        "mortality_factor": 0.89,
-        "delisting_factor": 2.46
+        "mortality_factor": 0.95,
+        "delisting_factor": 2.36
       },
       "liver": {
+        "mortality_factor": 1.59,
+        "delisting_factor": 1.44
+      },
+      "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.3
+        "delisting_factor": 0.3
       },
       "lung": {
         "mortality_factor": 0.3,
@@ -194,8 +198,8 @@
     },
     "CACH": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 0.72
+        "mortality_factor": 0.96,
+        "delisting_factor": 0.65
       },
       "liver": {
         "mortality_factor": 0.3,
@@ -203,39 +207,39 @@
       },
       "heart": {
         "mortality_factor": 3.0,
-        "delisting_factor": 2.44
+        "delisting_factor": 1.53
       }
     },
     "CACL": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.57
+        "mortality_factor": 0.95,
+        "delisting_factor": 0.58
       },
       "liver": {
-        "mortality_factor": 1.24,
-        "delisting_factor": 1.88
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.55
       },
       "heart": {
         "mortality_factor": 3.0,
-        "delisting_factor": 0.3
+        "delisting_factor": 0.86
       }
     },
     "CACS": {
       "kidney": {
-        "mortality_factor": 1.07,
-        "delisting_factor": 0.7
+        "mortality_factor": 0.98,
+        "delisting_factor": 0.58
       },
       "liver": {
-        "mortality_factor": 1.12,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.34,
+        "delisting_factor": 0.47
       },
       "heart": {
-        "mortality_factor": 0.86,
-        "delisting_factor": 0.98
+        "mortality_factor": 1.24,
+        "delisting_factor": 0.76
       },
       "lung": {
-        "mortality_factor": 0.92,
-        "delisting_factor": 1.22
+        "mortality_factor": 1.05,
+        "delisting_factor": 0.88
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -244,12 +248,12 @@
     },
     "CAGH": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 0.67
+        "mortality_factor": 0.96,
+        "delisting_factor": 0.36
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.5
+        "mortality_factor": 0.53,
+        "delisting_factor": 0.96
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -258,42 +262,42 @@
     },
     "CAIM": {
       "kidney": {
-        "mortality_factor": 1.11,
+        "mortality_factor": 0.85,
         "delisting_factor": 0.3
       }
     },
     "CALA": {
       "kidney": {
-        "mortality_factor": 0.92,
-        "delisting_factor": 0.38
+        "mortality_factor": 0.88,
+        "delisting_factor": 0.33
       }
     },
     "CALL": {
       "kidney": {
-        "mortality_factor": 1.11,
-        "delisting_factor": 0.95
+        "mortality_factor": 1.08,
+        "delisting_factor": 0.91
       },
       "liver": {
-        "mortality_factor": 1.03,
-        "delisting_factor": 1.12
+        "mortality_factor": 1.27,
+        "delisting_factor": 1.31
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 2.37
+        "mortality_factor": 0.86,
+        "delisting_factor": 1.06
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.96
+        "delisting_factor": 2.08
       }
     },
     "CAMB": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 0.72
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.68
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.93
+        "delisting_factor": 1.12
       },
       "heart": {
         "mortality_factor": 3.0,
@@ -302,24 +306,24 @@
     },
     "CAPC": {
       "kidney": {
-        "mortality_factor": 0.95,
-        "delisting_factor": 0.46
+        "mortality_factor": 0.93,
+        "delisting_factor": 0.74
       },
       "liver": {
-        "mortality_factor": 0.45,
-        "delisting_factor": 2.32
+        "mortality_factor": 0.54,
+        "delisting_factor": 1.72
       },
       "heart": {
-        "mortality_factor": 1.39,
-        "delisting_factor": 0.97
+        "mortality_factor": 1.25,
+        "delisting_factor": 1.53
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "delisting_factor": 0.3
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 1.56
       },
       "intestine": {
         "mortality_factor": 0.3,
@@ -328,62 +332,56 @@
     },
     "CAPM": {
       "kidney": {
-        "mortality_factor": 1.28,
-        "delisting_factor": 0.63
+        "mortality_factor": 1.11,
+        "delisting_factor": 0.61
       },
       "liver": {
-        "mortality_factor": 1.14,
-        "delisting_factor": 1.09
+        "mortality_factor": 0.69,
+        "delisting_factor": 1.04
       },
       "heart": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 0.41
-      }
-    },
-    "CARC": {
-      "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.86
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       },
-      "liver": {
-        "mortality_factor": 3.0,
+      "pancreas": {
+        "mortality_factor": 0.3,
         "delisting_factor": 0.3
       }
     },
     "CASD": {
       "kidney": {
-        "mortality_factor": 0.89,
-        "delisting_factor": 0.43
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.83
       },
       "liver": {
-        "mortality_factor": 0.57,
-        "delisting_factor": 0.92
+        "mortality_factor": 0.9,
+        "delisting_factor": 1.16
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.53
+        "delisting_factor": 1.38
       },
       "lung": {
-        "mortality_factor": 2.06,
-        "delisting_factor": 0.61
+        "mortality_factor": 0.76,
+        "delisting_factor": 0.64
       }
     },
     "CASF": {
       "kidney": {
-        "mortality_factor": 1.08,
-        "delisting_factor": 0.43
+        "mortality_factor": 1.55,
+        "delisting_factor": 0.4
       },
       "liver": {
-        "mortality_factor": 1.35,
-        "delisting_factor": 0.66
+        "mortality_factor": 1.1,
+        "delisting_factor": 0.54
       },
       "heart": {
-        "mortality_factor": 0.33,
-        "delisting_factor": 0.81
+        "mortality_factor": 0.32,
+        "delisting_factor": 0.93
       },
       "lung": {
-        "mortality_factor": 0.38,
-        "delisting_factor": 0.67
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.15
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -392,8 +390,8 @@
     },
     "CASH": {
       "kidney": {
-        "mortality_factor": 0.93,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.04,
+        "delisting_factor": 0.5
       },
       "heart": {
         "mortality_factor": 3.0,
@@ -406,58 +404,54 @@
     },
     "CASJ": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 0.62
+        "mortality_factor": 0.83,
+        "delisting_factor": 0.7
       }
     },
     "CASM": {
       "kidney": {
-        "mortality_factor": 0.85,
+        "mortality_factor": 0.72,
         "delisting_factor": 0.3
       },
       "liver": {
-        "mortality_factor": 0.77,
-        "delisting_factor": 1.33
+        "mortality_factor": 0.37,
+        "delisting_factor": 1.68
       }
     },
     "CASU": {
       "kidney": {
-        "mortality_factor": 1.07,
+        "mortality_factor": 1.0,
         "delisting_factor": 0.3
       },
       "liver": {
-        "mortality_factor": 0.41,
-        "delisting_factor": 1.31
+        "mortality_factor": 0.39,
+        "delisting_factor": 1.3
       },
       "heart": {
-        "mortality_factor": 0.73,
-        "delisting_factor": 1.92
+        "mortality_factor": 1.06,
+        "delisting_factor": 2.03
       },
       "lung": {
-        "mortality_factor": 0.54,
-        "delisting_factor": 3.0
-      },
-      "pancreas": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.01,
+        "delisting_factor": 2.76
       }
     },
     "CAUC": {
       "kidney": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 0.69
+        "mortality_factor": 1.08,
+        "delisting_factor": 0.57
       },
       "liver": {
-        "mortality_factor": 1.72,
-        "delisting_factor": 1.23
+        "mortality_factor": 1.45,
+        "delisting_factor": 1.13
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.91
+        "mortality_factor": 0.79,
+        "delisting_factor": 0.65
       },
       "lung": {
-        "mortality_factor": 1.3,
-        "delisting_factor": 0.38
+        "mortality_factor": 0.48,
+        "delisting_factor": 0.6
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -465,25 +459,25 @@
       },
       "intestine": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.25
+        "delisting_factor": 2.47
       }
     },
     "CAUH": {
       "kidney": {
-        "mortality_factor": 1.59,
-        "delisting_factor": 1.01
+        "mortality_factor": 1.36,
+        "delisting_factor": 1.28
       },
       "liver": {
-        "mortality_factor": 1.16,
-        "delisting_factor": 1.54
+        "mortality_factor": 1.33,
+        "delisting_factor": 1.43
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.17
+        "delisting_factor": 1.08
       },
       "lung": {
-        "mortality_factor": 2.96,
-        "delisting_factor": 1.96
+        "mortality_factor": 1.74,
+        "delisting_factor": 1.46
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -493,139 +487,139 @@
     "COCH": {
       "kidney": {
         "mortality_factor": 0.97,
-        "delisting_factor": 0.98
+        "delisting_factor": 1.05
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.48
+        "delisting_factor": 1.01
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.77
+        "delisting_factor": 1.97
       }
     },
     "COPM": {
       "kidney": {
-        "mortality_factor": 1.05,
-        "delisting_factor": 1.42
+        "mortality_factor": 0.8,
+        "delisting_factor": 1.53
       },
       "liver": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 2.76
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.68
       }
     },
     "COSL": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.88
+        "mortality_factor": 1.18,
+        "delisting_factor": 0.75
       },
       "liver": {
-        "mortality_factor": 2.48,
-        "delisting_factor": 2.46
+        "mortality_factor": 3.0,
+        "delisting_factor": 2.18
       }
     },
     "COUC": {
       "kidney": {
-        "mortality_factor": 0.86,
-        "delisting_factor": 1.05
+        "mortality_factor": 0.91,
+        "delisting_factor": 0.47
       },
       "liver": {
-        "mortality_factor": 0.71,
-        "delisting_factor": 0.67
+        "mortality_factor": 0.47,
+        "delisting_factor": 0.75
       },
       "heart": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 1.18
+        "mortality_factor": 0.84,
+        "delisting_factor": 1.03
       },
       "lung": {
-        "mortality_factor": 1.45,
-        "delisting_factor": 0.64
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.76
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.44
+        "delisting_factor": 1.56
       }
     },
     "CTHH": {
       "kidney": {
-        "mortality_factor": 1.05,
-        "delisting_factor": 0.66
+        "mortality_factor": 1.15,
+        "delisting_factor": 0.68
       },
       "liver": {
-        "mortality_factor": 0.72,
-        "delisting_factor": 0.62
+        "mortality_factor": 0.73,
+        "delisting_factor": 0.83
       },
       "heart": {
-        "mortality_factor": 2.04,
-        "delisting_factor": 0.72
+        "mortality_factor": 2.97,
+        "delisting_factor": 0.81
       }
     },
     "CTYN": {
       "kidney": {
-        "mortality_factor": 1.1,
-        "delisting_factor": 0.3
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.4
       },
       "liver": {
-        "mortality_factor": 2.98,
-        "delisting_factor": 0.97
+        "mortality_factor": 1.37,
+        "delisting_factor": 0.93
       },
       "heart": {
-        "mortality_factor": 1.2,
-        "delisting_factor": 0.3
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.55
       }
     },
     "DCCH": {
       "kidney": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 1.04
+        "mortality_factor": 1.06,
+        "delisting_factor": 0.7
       },
       "heart": {
-        "mortality_factor": 3.0,
+        "mortality_factor": 0.3,
         "delisting_factor": 0.3
       }
     },
     "DCGU": {
       "kidney": {
-        "mortality_factor": 1.08,
-        "delisting_factor": 0.55
+        "mortality_factor": 1.22,
+        "delisting_factor": 0.92
       },
       "liver": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.51
+        "mortality_factor": 1.11,
+        "delisting_factor": 0.45
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.56
+        "delisting_factor": 1.04
       },
       "intestine": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.68
+        "delisting_factor": 1.37
       }
     },
     "DCGW": {
       "kidney": {
-        "mortality_factor": 1.08,
-        "delisting_factor": 0.87
+        "mortality_factor": 1.02,
+        "delisting_factor": 0.49
       },
       "liver": {
-        "mortality_factor": 0.72,
-        "delisting_factor": 0.94
+        "mortality_factor": 1.27,
+        "delisting_factor": 1.44
       }
     },
     "DCWR": {
       "kidney": {
-        "mortality_factor": 0.93,
-        "delisting_factor": 0.42
+        "mortality_factor": 0.9,
+        "delisting_factor": 0.63
       }
     },
     "DEAI": {
       "kidney": {
-        "mortality_factor": 1.12,
-        "delisting_factor": 1.23
+        "mortality_factor": 1.07,
+        "delisting_factor": 1.26
       },
       "liver": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 0.3
+        "mortality_factor": 0.3,
+        "delisting_factor": 2.02
       },
       "heart": {
         "mortality_factor": 0.3,
@@ -634,192 +628,196 @@
     },
     "DECC": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 0.95
+        "mortality_factor": 0.91,
+        "delisting_factor": 0.92
       }
     },
     "FLCC": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 0.9
+        "mortality_factor": 0.93,
+        "delisting_factor": 1.1
       },
       "liver": {
-        "mortality_factor": 1.05,
-        "delisting_factor": 1.37
+        "mortality_factor": 0.84,
+        "delisting_factor": 1.24
       },
       "heart": {
-        "mortality_factor": 0.5,
-        "delisting_factor": 1.04
+        "mortality_factor": 0.55,
+        "delisting_factor": 0.68
       }
     },
     "FLFH": {
       "kidney": {
-        "mortality_factor": 0.91,
-        "delisting_factor": 0.52
+        "mortality_factor": 0.93,
+        "delisting_factor": 0.61
       },
       "liver": {
-        "mortality_factor": 1.45,
-        "delisting_factor": 0.75
+        "mortality_factor": 1.81,
+        "delisting_factor": 0.68
       },
       "heart": {
-        "mortality_factor": 0.71,
-        "delisting_factor": 1.24
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.44
       },
       "lung": {
-        "mortality_factor": 1.75,
-        "delisting_factor": 1.55
+        "mortality_factor": 0.3,
+        "delisting_factor": 3.0
       }
     },
     "FLHM": {
       "kidney": {
-        "mortality_factor": 1.01,
-        "delisting_factor": 3.0
+        "mortality_factor": 0.94,
+        "delisting_factor": 1.79
       }
     },
     "FLJM": {
       "kidney": {
-        "mortality_factor": 0.91,
-        "delisting_factor": 1.56
+        "mortality_factor": 1.02,
+        "delisting_factor": 1.4
       },
       "liver": {
-        "mortality_factor": 1.21,
-        "delisting_factor": 0.76
-      },
-      "heart": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 1.11
-      },
-      "lung": {
-        "mortality_factor": 1.06,
+        "mortality_factor": 0.9,
         "delisting_factor": 1.17
       },
+      "heart": {
+        "mortality_factor": 2.81,
+        "delisting_factor": 1.15
+      },
+      "lung": {
+        "mortality_factor": 1.13,
+        "delisting_factor": 0.95
+      },
       "pancreas": {
-        "mortality_factor": 2.99,
-        "delisting_factor": 1.44
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.1
       },
       "intestine": {
-        "mortality_factor": 1.87,
-        "delisting_factor": 1.5
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.12
       }
     },
     "FLLM": {
       "kidney": {
-        "mortality_factor": 1.09,
+        "mortality_factor": 1.15,
         "delisting_factor": 3.0
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.51
+        "delisting_factor": 1.97
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.43
+        "mortality_factor": 1.25,
+        "delisting_factor": 1.02
       }
     },
     "FLMR": {
       "kidney": {
-        "mortality_factor": 1.03,
-        "delisting_factor": 0.8
+        "mortality_factor": 1.09,
+        "delisting_factor": 1.19
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.81
+        "delisting_factor": 0.3
       }
     },
     "FLSH": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 1.51
+        "mortality_factor": 1.05,
+        "delisting_factor": 0.96
       }
     },
     "FLSL": {
       "kidney": {
-        "mortality_factor": 0.9,
-        "delisting_factor": 1.05
+        "mortality_factor": 0.74,
+        "delisting_factor": 1.07
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.66
+        "delisting_factor": 0.85
       },
       "heart": {
-        "mortality_factor": 0.87,
+        "mortality_factor": 0.48,
         "delisting_factor": 0.3
       },
       "lung": {
         "mortality_factor": 0.6,
-        "delisting_factor": 1.33
+        "delisting_factor": 2.5
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.72
+        "delisting_factor": 0.3
       }
     },
     "FLTG": {
       "kidney": {
-        "mortality_factor": 0.89,
-        "delisting_factor": 0.49
+        "mortality_factor": 1.06,
+        "delisting_factor": 0.57
       },
       "liver": {
-        "mortality_factor": 0.88,
-        "delisting_factor": 0.87
+        "mortality_factor": 0.61,
+        "delisting_factor": 0.86
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.11
+        "mortality_factor": 0.53,
+        "delisting_factor": 0.44
       },
       "lung": {
-        "mortality_factor": 1.54,
-        "delisting_factor": 1.7
+        "mortality_factor": 1.38,
+        "delisting_factor": 1.45
       }
     },
     "FLUF": {
       "kidney": {
-        "mortality_factor": 0.76,
-        "delisting_factor": 1.27
+        "mortality_factor": 0.81,
+        "delisting_factor": 1.05
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.62
+        "delisting_factor": 0.39
       },
       "heart": {
-        "mortality_factor": 0.59,
-        "delisting_factor": 2.06
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.62
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.43
+        "delisting_factor": 0.3
+      },
+      "pancreas": {
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       }
     },
     "GAEH": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.53
+        "mortality_factor": 0.95,
+        "delisting_factor": 0.59
       },
       "liver": {
-        "mortality_factor": 2.03,
+        "mortality_factor": 3.0,
         "delisting_factor": 0.3
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.58
+        "mortality_factor": 2.25,
+        "delisting_factor": 0.92
       }
     },
     "GAEM": {
       "kidney": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 1.43
+        "mortality_factor": 1.09,
+        "delisting_factor": 2.15
       },
       "liver": {
-        "mortality_factor": 1.23,
-        "delisting_factor": 0.98
+        "mortality_factor": 0.59,
+        "delisting_factor": 0.93
       },
       "heart": {
-        "mortality_factor": 2.22,
-        "delisting_factor": 0.65
+        "mortality_factor": 1.39,
+        "delisting_factor": 0.99
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.36
+        "delisting_factor": 0.79
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -828,94 +826,94 @@
     },
     "GAMC": {
       "kidney": {
-        "mortality_factor": 1.09,
-        "delisting_factor": 1.16
+        "mortality_factor": 1.06,
+        "delisting_factor": 0.79
       }
     },
     "GAPH": {
       "kidney": {
-        "mortality_factor": 0.82,
-        "delisting_factor": 0.8
+        "mortality_factor": 0.99,
+        "delisting_factor": 0.65
       },
       "liver": {
-        "mortality_factor": 1.38,
-        "delisting_factor": 0.94
+        "mortality_factor": 1.36,
+        "delisting_factor": 1.01
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.24
+        "mortality_factor": 0.34,
+        "delisting_factor": 0.56
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.88
+        "delisting_factor": 0.3
       }
     },
     "HIQM": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 1.23
+        "mortality_factor": 0.98,
+        "delisting_factor": 1.45
       },
       "liver": {
         "mortality_factor": 3.0,
-        "delisting_factor": 0.36
+        "delisting_factor": 0.3
       }
     },
     "IAIM": {
       "kidney": {
-        "mortality_factor": 1.01,
-        "delisting_factor": 0.72
+        "mortality_factor": 1.04,
+        "delisting_factor": 0.64
       }
     },
     "IAIV": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 1.81
+        "mortality_factor": 0.87,
+        "delisting_factor": 1.7
       },
       "liver": {
-        "mortality_factor": 2.71,
+        "mortality_factor": 2.02,
         "delisting_factor": 3.0
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.71
+        "delisting_factor": 1.72
       },
       "lung": {
-        "mortality_factor": 1.68,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.74,
+        "delisting_factor": 0.73
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.15
+        "delisting_factor": 0.3
       }
     },
     "IAVA": {
       "kidney": {
-        "mortality_factor": 0.95,
-        "delisting_factor": 1.76
+        "mortality_factor": 1.01,
+        "delisting_factor": 1.53
       }
     },
     "ILCH": {
       "kidney": {
-        "mortality_factor": 1.11,
-        "delisting_factor": 0.62
+        "mortality_factor": 1.14,
+        "delisting_factor": 0.82
       },
       "heart": {
-        "mortality_factor": 1.29,
-        "delisting_factor": 1.35
+        "mortality_factor": 2.32,
+        "delisting_factor": 1.43
       }
     },
     "ILCM": {
       "kidney": {
-        "mortality_factor": 1.01,
+        "mortality_factor": 0.93,
         "delisting_factor": 0.77
       },
       "liver": {
-        "mortality_factor": 2.79,
-        "delisting_factor": 0.6
+        "mortality_factor": 2.62,
+        "delisting_factor": 0.3
       },
       "heart": {
         "mortality_factor": 1.05,
-        "delisting_factor": 0.74
+        "delisting_factor": 0.43
       },
       "intestine": {
         "mortality_factor": 0.3,
@@ -924,20 +922,20 @@
     },
     "ILLU": {
       "kidney": {
-        "mortality_factor": 1.01,
-        "delisting_factor": 2.22
+        "mortality_factor": 1.02,
+        "delisting_factor": 1.81
       },
       "liver": {
-        "mortality_factor": 0.77,
-        "delisting_factor": 0.89
+        "mortality_factor": 1.34,
+        "delisting_factor": 0.91
       },
       "heart": {
-        "mortality_factor": 1.65,
-        "delisting_factor": 0.58
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       },
       "lung": {
-        "mortality_factor": 0.86,
-        "delisting_factor": 0.76
+        "mortality_factor": 3.0,
+        "delisting_factor": 0.41
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -946,40 +944,40 @@
     },
     "ILMM": {
       "kidney": {
-        "mortality_factor": 0.93,
-        "delisting_factor": 1.38
+        "mortality_factor": 0.97,
+        "delisting_factor": 1.63
       }
     },
     "ILNM": {
       "kidney": {
-        "mortality_factor": 0.83,
-        "delisting_factor": 1.33
+        "mortality_factor": 1.1,
+        "delisting_factor": 1.2
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.94
+        "mortality_factor": 0.55,
+        "delisting_factor": 0.8
       },
       "heart": {
-        "mortality_factor": 0.63,
-        "delisting_factor": 1.33
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.64
       },
       "lung": {
-        "mortality_factor": 0.69,
-        "delisting_factor": 0.61
+        "mortality_factor": 0.65,
+        "delisting_factor": 0.41
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 1.25
       }
     },
     "ILPL": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 1.36
+        "mortality_factor": 0.91,
+        "delisting_factor": 1.35
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.58
+        "mortality_factor": 0.46,
+        "delisting_factor": 1.79
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -988,30 +986,30 @@
     },
     "ILSF": {
       "kidney": {
-        "mortality_factor": 0.95,
-        "delisting_factor": 0.65
+        "mortality_factor": 0.87,
+        "delisting_factor": 0.5
       },
       "heart": {
-        "mortality_factor": 2.67,
-        "delisting_factor": 3.0
+        "mortality_factor": 2.25,
+        "delisting_factor": 1.84
       }
     },
     "ILUC": {
       "kidney": {
-        "mortality_factor": 1.24,
-        "delisting_factor": 0.58
+        "mortality_factor": 1.07,
+        "delisting_factor": 0.79
       },
       "liver": {
-        "mortality_factor": 1.33,
+        "mortality_factor": 0.96,
         "delisting_factor": 1.23
       },
       "heart": {
-        "mortality_factor": 0.43,
-        "delisting_factor": 0.61
+        "mortality_factor": 0.42,
+        "delisting_factor": 1.02
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.89
+        "delisting_factor": 3.0
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1020,12 +1018,12 @@
     },
     "ILUI": {
       "kidney": {
-        "mortality_factor": 1.13,
+        "mortality_factor": 0.88,
         "delisting_factor": 0.71
       },
       "liver": {
-        "mortality_factor": 0.36,
-        "delisting_factor": 0.94
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.01
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1038,30 +1036,30 @@
     },
     "ILVA": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 0.65
+        "mortality_factor": 0.98,
+        "delisting_factor": 0.73
       }
     },
     "INIM": {
       "kidney": {
-        "mortality_factor": 0.9,
-        "delisting_factor": 1.19
+        "mortality_factor": 1.05,
+        "delisting_factor": 1.06
       },
       "liver": {
-        "mortality_factor": 0.73,
-        "delisting_factor": 0.59
+        "mortality_factor": 0.77,
+        "delisting_factor": 0.57
       },
       "heart": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 1.56
+        "mortality_factor": 1.53,
+        "delisting_factor": 2.51
       },
       "lung": {
         "mortality_factor": 0.3,
         "delisting_factor": 0.3
       },
       "pancreas": {
-        "mortality_factor": 2.24,
-        "delisting_factor": 0.36
+        "mortality_factor": 2.11,
+        "delisting_factor": 0.94
       },
       "intestine": {
         "mortality_factor": 0.3,
@@ -1070,44 +1068,44 @@
     },
     "INSV": {
       "kidney": {
-        "mortality_factor": 0.9,
-        "delisting_factor": 1.14
+        "mortality_factor": 0.76,
+        "delisting_factor": 1.03
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.72
+        "delisting_factor": 0.38
       }
     },
     "KSUK": {
       "kidney": {
-        "mortality_factor": 0.87,
-        "delisting_factor": 0.92
+        "mortality_factor": 0.8,
+        "delisting_factor": 1.46
       },
       "liver": {
-        "mortality_factor": 1.07,
-        "delisting_factor": 0.56
+        "mortality_factor": 0.88,
+        "delisting_factor": 0.48
       },
       "heart": {
-        "mortality_factor": 0.75,
-        "delisting_factor": 1.59
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.86
       }
     },
     "KYJH": {
       "kidney": {
-        "mortality_factor": 0.93,
-        "delisting_factor": 1.17
+        "mortality_factor": 0.95,
+        "delisting_factor": 1.48
       },
       "liver": {
-        "mortality_factor": 0.8,
+        "mortality_factor": 0.3,
         "delisting_factor": 0.3
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "delisting_factor": 2.92
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.71
+        "delisting_factor": 0.61
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1116,58 +1114,58 @@
     },
     "KYKC": {
       "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 0.93
+        "mortality_factor": 0.99,
+        "delisting_factor": 0.91
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "delisting_factor": 2.3
       }
     },
     "KYUK": {
       "kidney": {
-        "mortality_factor": 1.36,
-        "delisting_factor": 0.87
+        "mortality_factor": 1.56,
+        "delisting_factor": 1.08
       },
       "liver": {
         "mortality_factor": 3.0,
-        "delisting_factor": 0.77
+        "delisting_factor": 0.69
       },
       "heart": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 0.72
+        "mortality_factor": 1.77,
+        "delisting_factor": 1.09
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.13
+        "delisting_factor": 0.3
       }
     },
     "LACH": {
       "kidney": {
         "mortality_factor": 0.98,
-        "delisting_factor": 0.68
+        "delisting_factor": 0.74
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 3.0
       }
     },
     "LAOF": {
       "kidney": {
-        "mortality_factor": 1.23,
-        "delisting_factor": 0.74
+        "mortality_factor": 0.92,
+        "delisting_factor": 0.47
       },
       "liver": {
-        "mortality_factor": 1.23,
-        "delisting_factor": 1.12
+        "mortality_factor": 1.11,
+        "delisting_factor": 0.95
       },
       "heart": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 2.44
+        "mortality_factor": 1.16,
+        "delisting_factor": 1.9
       },
       "lung": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 3.0
+        "mortality_factor": 0.3,
+        "delisting_factor": 2.8
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1177,11 +1175,11 @@
     "LATU": {
       "kidney": {
         "mortality_factor": 0.95,
-        "delisting_factor": 1.23
+        "delisting_factor": 0.75
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.21
+        "delisting_factor": 0.59
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1190,12 +1188,12 @@
     },
     "LAWK": {
       "kidney": {
-        "mortality_factor": 0.91,
-        "delisting_factor": 1.21
+        "mortality_factor": 1.08,
+        "delisting_factor": 1.32
       },
       "liver": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 1.32
+        "mortality_factor": 1.48,
+        "delisting_factor": 0.67
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1204,16 +1202,16 @@
     },
     "MABI": {
       "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 1.07
+        "mortality_factor": 0.83,
+        "delisting_factor": 1.55
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.77
+        "delisting_factor": 0.38
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 0.43
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1222,132 +1220,124 @@
     },
     "MABS": {
       "kidney": {
-        "mortality_factor": 0.97,
-        "delisting_factor": 1.32
+        "mortality_factor": 0.88,
+        "delisting_factor": 1.67
       }
     },
     "MABU": {
       "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 0.66
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.58
       }
     },
     "MACH": {
       "kidney": {
         "mortality_factor": 1.03,
-        "delisting_factor": 0.6
+        "delisting_factor": 0.55
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 0.78
       },
       "heart": {
         "mortality_factor": 3.0,
-        "delisting_factor": 2.15
+        "delisting_factor": 0.3
       },
       "lung": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 0.3
-      },
-      "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
-      },
-      "intestine": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 3.0
       }
     },
     "MALC": {
       "kidney": {
-        "mortality_factor": 0.86,
-        "delisting_factor": 0.38
+        "mortality_factor": 0.96,
+        "delisting_factor": 0.37
       },
       "liver": {
-        "mortality_factor": 0.63,
-        "delisting_factor": 0.82
+        "mortality_factor": 0.82,
+        "delisting_factor": 0.96
       }
     },
     "MAMG": {
       "kidney": {
-        "mortality_factor": 1.18,
-        "delisting_factor": 0.55
+        "mortality_factor": 1.16,
+        "delisting_factor": 0.77
       },
       "liver": {
-        "mortality_factor": 1.15,
-        "delisting_factor": 0.99
+        "mortality_factor": 1.76,
+        "delisting_factor": 0.88
       },
       "heart": {
-        "mortality_factor": 0.6,
-        "delisting_factor": 0.42
+        "mortality_factor": 1.6,
+        "delisting_factor": 0.44
       },
       "lung": {
-        "mortality_factor": 0.69,
+        "mortality_factor": 0.65,
         "delisting_factor": 0.3
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.65
+        "delisting_factor": 0.3
       }
     },
     "MANM": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 1.31
+        "mortality_factor": 1.01,
+        "delisting_factor": 1.8
       },
       "liver": {
-        "mortality_factor": 0.93,
+        "mortality_factor": 1.11,
         "delisting_factor": 3.0
       },
       "heart": {
-        "mortality_factor": 2.78,
+        "mortality_factor": 1.01,
         "delisting_factor": 0.3
       }
     },
     "MAPB": {
       "kidney": {
-        "mortality_factor": 1.36,
-        "delisting_factor": 1.37
+        "mortality_factor": 0.94,
+        "delisting_factor": 1.43
       },
       "heart": {
-        "mortality_factor": 2.89,
-        "delisting_factor": 1.52
+        "mortality_factor": 1.05,
+        "delisting_factor": 1.29
       },
       "lung": {
-        "mortality_factor": 1.75,
+        "mortality_factor": 3.0,
         "delisting_factor": 0.3
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.88
+        "delisting_factor": 0.3
       }
     },
     "MAUM": {
       "kidney": {
-        "mortality_factor": 1.1,
-        "delisting_factor": 0.85
+        "mortality_factor": 1.03,
+        "delisting_factor": 0.36
       },
       "liver": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 0.49
+        "mortality_factor": 1.25,
+        "delisting_factor": 0.57
       }
     },
     "MDJH": {
       "kidney": {
-        "mortality_factor": 0.83,
-        "delisting_factor": 0.51
+        "mortality_factor": 0.81,
+        "delisting_factor": 0.73
       },
       "liver": {
-        "mortality_factor": 1.79,
-        "delisting_factor": 0.72
+        "mortality_factor": 2.1,
+        "delisting_factor": 0.6
       },
       "heart": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 2.71
+        "mortality_factor": 0.6,
+        "delisting_factor": 1.72
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.41
+        "delisting_factor": 0.85
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1356,50 +1346,50 @@
     },
     "MDUM": {
       "kidney": {
-        "mortality_factor": 1.28,
-        "delisting_factor": 0.39
+        "mortality_factor": 1.17,
+        "delisting_factor": 0.35
       },
       "liver": {
-        "mortality_factor": 1.09,
-        "delisting_factor": 0.86
+        "mortality_factor": 1.39,
+        "delisting_factor": 0.55
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.66
+        "mortality_factor": 2.32,
+        "delisting_factor": 0.95
       },
       "lung": {
-        "mortality_factor": 2.08,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.01,
+        "delisting_factor": 0.85
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 3.0
       }
     },
     "MEMC": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 0.68
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.76
       }
     },
     "MIBH": {
       "kidney": {
-        "mortality_factor": 0.88,
-        "delisting_factor": 0.89
+        "mortality_factor": 0.93,
+        "delisting_factor": 0.66
       },
       "liver": {
-        "mortality_factor": 0.39,
-        "delisting_factor": 1.83
+        "mortality_factor": 0.43,
+        "delisting_factor": 2.52
       }
     },
     "MICH": {
       "kidney": {
         "mortality_factor": 0.99,
-        "delisting_factor": 0.84
+        "delisting_factor": 0.85
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.42
+        "delisting_factor": 0.3
       },
       "heart": {
         "mortality_factor": 0.3,
@@ -1409,25 +1399,25 @@
     "MIDV": {
       "kidney": {
         "mortality_factor": 0.99,
-        "delisting_factor": 0.83
+        "delisting_factor": 0.93
       }
     },
     "MIHF": {
       "kidney": {
-        "mortality_factor": 0.79,
-        "delisting_factor": 0.8
+        "mortality_factor": 0.7,
+        "delisting_factor": 0.94
       },
       "liver": {
-        "mortality_factor": 0.68,
-        "delisting_factor": 0.53
+        "mortality_factor": 0.83,
+        "delisting_factor": 0.69
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.36
+        "delisting_factor": 2.1
       },
       "lung": {
-        "mortality_factor": 1.84,
-        "delisting_factor": 3.0
+        "mortality_factor": 1.93,
+        "delisting_factor": 2.84
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1440,70 +1430,70 @@
     },
     "MISJ": {
       "kidney": {
-        "mortality_factor": 0.91,
-        "delisting_factor": 1.42
+        "mortality_factor": 0.89,
+        "delisting_factor": 2.52
       }
     },
     "MISM": {
       "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 1.17
+        "mortality_factor": 0.87,
+        "delisting_factor": 1.2
       }
     },
     "MIUM": {
       "kidney": {
-        "mortality_factor": 1.3,
-        "delisting_factor": 0.89
+        "mortality_factor": 1.36,
+        "delisting_factor": 0.86
       },
       "liver": {
-        "mortality_factor": 0.72,
-        "delisting_factor": 0.55
+        "mortality_factor": 0.57,
+        "delisting_factor": 0.65
       },
       "heart": {
         "mortality_factor": 3.0,
-        "delisting_factor": 0.45
+        "delisting_factor": 0.42
       },
       "lung": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.61
+        "mortality_factor": 3.0,
+        "delisting_factor": 0.3
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.88
+        "delisting_factor": 2.34
       }
     },
     "MNAN": {
       "kidney": {
         "mortality_factor": 1.01,
-        "delisting_factor": 0.46
+        "delisting_factor": 0.45
       },
       "heart": {
-        "mortality_factor": 1.83,
-        "delisting_factor": 0.64
+        "mortality_factor": 2.59,
+        "delisting_factor": 0.3
       }
     },
     "MNHC": {
       "kidney": {
-        "mortality_factor": 0.92,
-        "delisting_factor": 0.36
+        "mortality_factor": 0.91,
+        "delisting_factor": 0.42
       }
     },
     "MNMC": {
       "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 0.8
+        "mortality_factor": 0.91,
+        "delisting_factor": 0.62
       },
       "liver": {
-        "mortality_factor": 0.87,
-        "delisting_factor": 0.8
+        "mortality_factor": 0.92,
+        "delisting_factor": 1.04
       },
       "heart": {
-        "mortality_factor": 0.42,
-        "delisting_factor": 1.47
+        "mortality_factor": 0.4,
+        "delisting_factor": 1.62
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.31
+        "delisting_factor": 1.93
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1512,152 +1502,144 @@
     },
     "MNUM": {
       "kidney": {
-        "mortality_factor": 0.9,
-        "delisting_factor": 0.83
+        "mortality_factor": 1.04,
+        "delisting_factor": 0.8
       },
       "liver": {
-        "mortality_factor": 1.34,
-        "delisting_factor": 0.52
+        "mortality_factor": 1.61,
+        "delisting_factor": 0.66
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "mortality_factor": 0.67,
+        "delisting_factor": 0.55
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.44
+        "delisting_factor": 0.33
       },
       "pancreas": {
-        "mortality_factor": 2.24,
-        "delisting_factor": 1.44
+        "mortality_factor": 3.0,
+        "delisting_factor": 2.08
       }
     },
     "MOBH": {
       "kidney": {
-        "mortality_factor": 0.98,
+        "mortality_factor": 1.09,
         "delisting_factor": 0.56
       },
       "liver": {
         "mortality_factor": 0.38,
-        "delisting_factor": 0.93
-      },
-      "heart": {
-        "mortality_factor": 1.18,
-        "delisting_factor": 0.83
-      },
-      "lung": {
-        "mortality_factor": 1.28,
         "delisting_factor": 0.85
       },
-      "pancreas": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+      "heart": {
+        "mortality_factor": 1.71,
+        "delisting_factor": 1.17
+      },
+      "lung": {
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.81
       }
     },
     "MOCG": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 1.21
-      },
-      "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "mortality_factor": 0.99,
+        "delisting_factor": 0.87
       },
       "heart": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 2.03
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       }
     },
     "MOCH": {
       "kidney": {
         "mortality_factor": 0.98,
-        "delisting_factor": 0.7
+        "delisting_factor": 0.75
       },
       "liver": {
-        "mortality_factor": 1.4,
-        "delisting_factor": 0.6
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.63
       },
       "heart": {
-        "mortality_factor": 1.65,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.6,
+        "delisting_factor": 0.66
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.84
+        "delisting_factor": 0.3
       }
     },
     "MOCM": {
       "kidney": {
-        "mortality_factor": 0.97,
-        "delisting_factor": 1.01
+        "mortality_factor": 0.95,
+        "delisting_factor": 0.88
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.44
+        "delisting_factor": 1.44
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 1.53
       }
     },
     "MOLH": {
       "kidney": {
-        "mortality_factor": 0.95,
-        "delisting_factor": 1.49
+        "mortality_factor": 0.96,
+        "delisting_factor": 1.41
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "delisting_factor": 1.08
       },
       "heart": {
-        "mortality_factor": 0.77,
-        "delisting_factor": 0.54
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.41
       }
     },
     "MORH": {
       "kidney": {
-        "mortality_factor": 0.88,
-        "delisting_factor": 2.2
+        "mortality_factor": 0.85,
+        "delisting_factor": 1.55
       }
     },
     "MOSL": {
       "kidney": {
-        "mortality_factor": 1.08,
-        "delisting_factor": 0.77
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.66
       },
       "liver": {
-        "mortality_factor": 1.2,
-        "delisting_factor": 2.07
+        "mortality_factor": 1.57,
+        "delisting_factor": 1.28
       }
     },
     "MOUM": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 0.54
+        "mortality_factor": 1.03,
+        "delisting_factor": 0.85
       }
     },
     "MSUM": {
       "kidney": {
-        "mortality_factor": 1.13,
-        "delisting_factor": 0.83
+        "mortality_factor": 1.06,
+        "delisting_factor": 0.99
       },
       "liver": {
-        "mortality_factor": 0.73,
-        "delisting_factor": 0.95
+        "mortality_factor": 0.6,
+        "delisting_factor": 0.68
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.35
+        "delisting_factor": 0.73
       }
     },
     "NCBG": {
       "kidney": {
-        "mortality_factor": 0.95,
-        "delisting_factor": 0.38
+        "mortality_factor": 0.82,
+        "delisting_factor": 0.37
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.22
+        "delisting_factor": 0.69
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1666,66 +1648,66 @@
     },
     "NCCM": {
       "kidney": {
-        "mortality_factor": 1.09,
-        "delisting_factor": 0.86
+        "mortality_factor": 1.02,
+        "delisting_factor": 0.74
       },
       "liver": {
-        "mortality_factor": 1.97,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.68,
+        "delisting_factor": 0.34
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.11
+        "delisting_factor": 1.31
       }
     },
     "NCDU": {
       "kidney": {
-        "mortality_factor": 1.33,
-        "delisting_factor": 0.89
+        "mortality_factor": 1.11,
+        "delisting_factor": 0.78
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.76
+        "mortality_factor": 0.44,
+        "delisting_factor": 0.7
       },
       "heart": {
-        "mortality_factor": 1.4,
-        "delisting_factor": 0.56
+        "mortality_factor": 1.41,
+        "delisting_factor": 0.58
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.74
+        "delisting_factor": 1.42
       },
       "pancreas": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.92
+        "mortality_factor": 3.0,
+        "delisting_factor": 1.56
       },
       "intestine": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "mortality_factor": 3.0,
+        "delisting_factor": 2.47
       }
     },
     "NCEC": {
       "kidney": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 1.17
+        "mortality_factor": 1.06,
+        "delisting_factor": 0.79
       }
     },
     "NCMH": {
       "kidney": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 0.71
+        "mortality_factor": 0.89,
+        "delisting_factor": 0.94
       },
       "liver": {
-        "mortality_factor": 1.06,
-        "delisting_factor": 1.84
+        "mortality_factor": 0.81,
+        "delisting_factor": 1.83
       },
       "heart": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 2.9
+        "mortality_factor": 2.7,
+        "delisting_factor": 1.65
       },
       "lung": {
-        "mortality_factor": 2.96,
-        "delisting_factor": 2.62
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1734,27 +1716,27 @@
     },
     "NDMC": {
       "kidney": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 1.78
+        "mortality_factor": 1.06,
+        "delisting_factor": 1.12
       }
     },
     "NDSL": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 0.45
+        "mortality_factor": 0.92,
+        "delisting_factor": 0.68
       }
     },
     "NEUN": {
       "kidney": {
-        "mortality_factor": 0.88,
-        "delisting_factor": 0.71
+        "mortality_factor": 0.96,
+        "delisting_factor": 1.2
       },
       "liver": {
-        "mortality_factor": 1.38,
-        "delisting_factor": 0.84
+        "mortality_factor": 1.34,
+        "delisting_factor": 1.1
       },
       "heart": {
-        "mortality_factor": 1.61,
+        "mortality_factor": 1.77,
         "delisting_factor": 0.3
       },
       "lung": {
@@ -1762,62 +1744,62 @@
         "delisting_factor": 3.0
       },
       "pancreas": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 0.64
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       },
       "intestine": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 1.23
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       }
     },
     "NHDH": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.87
+        "mortality_factor": 0.95,
+        "delisting_factor": 1.05
       }
     },
     "NJBI": {
       "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 0.95
+        "mortality_factor": 1.17,
+        "delisting_factor": 0.91
       },
       "heart": {
-        "mortality_factor": 1.08,
-        "delisting_factor": 1.52
+        "mortality_factor": 3.0,
+        "delisting_factor": 2.51
       },
       "lung": {
-        "mortality_factor": 2.75,
-        "delisting_factor": 1.22
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.01
       }
     },
     "NJHK": {
       "kidney": {
-        "mortality_factor": 0.77,
-        "delisting_factor": 0.84
+        "mortality_factor": 0.64,
+        "delisting_factor": 0.92
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.44
+        "delisting_factor": 2.08
       }
     },
     "NJLL": {
       "kidney": {
-        "mortality_factor": 1.21,
-        "delisting_factor": 0.94
+        "mortality_factor": 1.18,
+        "delisting_factor": 1.02
       },
       "liver": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 1.87
+        "mortality_factor": 2.87,
+        "delisting_factor": 2.11
       }
     },
     "NJRW": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 1.2
+        "mortality_factor": 0.93,
+        "delisting_factor": 0.97
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "delisting_factor": 2.58
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1826,8 +1808,8 @@
     },
     "NJSB": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 0.92
+        "mortality_factor": 0.64,
+        "delisting_factor": 0.78
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1836,74 +1818,70 @@
     },
     "NMAQ": {
       "kidney": {
-        "mortality_factor": 0.91,
-        "delisting_factor": 1.0
+        "mortality_factor": 0.89,
+        "delisting_factor": 1.22
       }
     },
     "NMPH": {
       "kidney": {
-        "mortality_factor": 0.91,
-        "delisting_factor": 0.94
+        "mortality_factor": 0.89,
+        "delisting_factor": 0.57
       }
     },
     "NVUM": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 1.01
-      },
-      "pancreas": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "mortality_factor": 0.96,
+        "delisting_factor": 0.79
       }
     },
     "NYAM": {
       "kidney": {
-        "mortality_factor": 0.93,
-        "delisting_factor": 0.88
+        "mortality_factor": 0.99,
+        "delisting_factor": 0.62
       }
     },
     "NYCC": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 1.14
+        "mortality_factor": 0.97,
+        "delisting_factor": 1.09
       }
     },
     "NYCP": {
       "kidney": {
-        "mortality_factor": 0.97,
-        "delisting_factor": 0.7
+        "mortality_factor": 1.22,
+        "delisting_factor": 0.94
       },
       "liver": {
-        "mortality_factor": 0.75,
-        "delisting_factor": 0.45
+        "mortality_factor": 0.43,
+        "delisting_factor": 0.85
       },
       "heart": {
-        "mortality_factor": 0.63,
-        "delisting_factor": 0.78
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.07
       },
       "lung": {
-        "mortality_factor": 1.74,
-        "delisting_factor": 0.46
+        "mortality_factor": 0.7,
+        "delisting_factor": 1.31
       },
       "pancreas": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 1.92
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.04
       },
       "intestine": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 2.25
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.77
       }
     },
     "NYDS": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 0.48
+        "mortality_factor": 1.01,
+        "delisting_factor": 0.83
       }
     },
     "NYEC": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.79
+        "mortality_factor": 1.02,
+        "delisting_factor": 0.67
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1912,16 +1890,16 @@
     },
     "NYFL": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 0.42
+        "mortality_factor": 1.02,
+        "delisting_factor": 0.3
       },
       "liver": {
-        "mortality_factor": 1.95,
-        "delisting_factor": 1.92
+        "mortality_factor": 2.73,
+        "delisting_factor": 1.52
       },
       "heart": {
-        "mortality_factor": 1.42,
-        "delisting_factor": 0.75
+        "mortality_factor": 0.61,
+        "delisting_factor": 1.5
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -1930,81 +1908,81 @@
     },
     "NYMA": {
       "kidney": {
-        "mortality_factor": 1.06,
-        "delisting_factor": 0.76
+        "mortality_factor": 0.91,
+        "delisting_factor": 1.17
       },
       "liver": {
-        "mortality_factor": 0.39,
-        "delisting_factor": 1.36
+        "mortality_factor": 0.8,
+        "delisting_factor": 1.44
       },
       "heart": {
-        "mortality_factor": 2.24,
-        "delisting_factor": 0.3
+        "mortality_factor": 0.89,
+        "delisting_factor": 1.09
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.43
+        "delisting_factor": 1.3
       },
       "pancreas": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 2.88
+        "mortality_factor": 0.3,
+        "delisting_factor": 3.0
       }
     },
     "NYMS": {
       "kidney": {
-        "mortality_factor": 1.26,
-        "delisting_factor": 0.78
+        "mortality_factor": 1.2,
+        "delisting_factor": 0.68
       },
       "liver": {
-        "mortality_factor": 1.79,
+        "mortality_factor": 1.78,
         "delisting_factor": 1.02
       },
       "heart": {
-        "mortality_factor": 1.45,
+        "mortality_factor": 2.41,
         "delisting_factor": 0.3
       },
       "lung": {
-        "mortality_factor": 1.13,
-        "delisting_factor": 1.0
+        "mortality_factor": 1.36,
+        "delisting_factor": 0.57
       },
       "pancreas": {
-        "mortality_factor": 2.76,
+        "mortality_factor": 2.81,
         "delisting_factor": 0.3
       },
       "intestine": {
-        "mortality_factor": 2.6,
-        "delisting_factor": 1.04
+        "mortality_factor": 3.0,
+        "delisting_factor": 0.3
       }
     },
     "NYNS": {
       "kidney": {
-        "mortality_factor": 0.92,
-        "delisting_factor": 0.69
+        "mortality_factor": 0.95,
+        "delisting_factor": 0.32
       },
       "liver": {
-        "mortality_factor": 0.75,
-        "delisting_factor": 1.1
+        "mortality_factor": 0.58,
+        "delisting_factor": 1.25
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.76
+        "mortality_factor": 0.99,
+        "delisting_factor": 2.03
       },
       "lung": {
         "mortality_factor": 3.0,
-        "delisting_factor": 1.79
+        "delisting_factor": 3.0
       }
     },
     "NYNY": {
       "kidney": {
-        "mortality_factor": 1.05,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.21,
+        "delisting_factor": 0.32
       },
       "liver": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 1.06
+        "mortality_factor": 0.95,
+        "delisting_factor": 1.03
       },
       "heart": {
-        "mortality_factor": 1.24,
+        "mortality_factor": 1.2,
         "delisting_factor": 0.3
       },
       "pancreas": {
@@ -2014,36 +1992,36 @@
     },
     "NYSB": {
       "kidney": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 0.39
+        "mortality_factor": 0.96,
+        "delisting_factor": 0.3
       }
     },
     "NYUC": {
       "kidney": {
-        "mortality_factor": 0.76,
-        "delisting_factor": 0.77
+        "mortality_factor": 0.71,
+        "delisting_factor": 0.64
       },
       "liver": {
-        "mortality_factor": 0.4,
-        "delisting_factor": 0.86
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.14
       },
       "heart": {
-        "mortality_factor": 2.06,
-        "delisting_factor": 0.6
+        "mortality_factor": 1.62,
+        "delisting_factor": 1.06
       },
       "lung": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 0.88
+        "mortality_factor": 1.43,
+        "delisting_factor": 1.0
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.15
+        "delisting_factor": 2.08
       }
     },
     "NYUM": {
       "kidney": {
-        "mortality_factor": 0.93,
-        "delisting_factor": 1.08
+        "mortality_factor": 0.79,
+        "delisting_factor": 0.82
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -2052,54 +2030,54 @@
     },
     "NYVA": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 1.18
+        "mortality_factor": 1.04,
+        "delisting_factor": 0.57
       }
     },
     "NYWC": {
       "kidney": {
-        "mortality_factor": 1.13,
-        "delisting_factor": 1.15
+        "mortality_factor": 1.09,
+        "delisting_factor": 1.11
       },
       "liver": {
-        "mortality_factor": 1.8,
-        "delisting_factor": 1.67
+        "mortality_factor": 2.02,
+        "delisting_factor": 1.83
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 2.65
+        "mortality_factor": 1.02,
+        "delisting_factor": 1.67
       }
     },
     "OHCC": {
       "kidney": {
-        "mortality_factor": 1.14,
-        "delisting_factor": 0.67
+        "mortality_factor": 1.06,
+        "delisting_factor": 0.81
       },
       "liver": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 0.79
+        "mortality_factor": 0.78,
+        "delisting_factor": 0.98
       },
       "heart": {
-        "mortality_factor": 2.67,
-        "delisting_factor": 1.17
+        "mortality_factor": 3.0,
+        "delisting_factor": 0.86
       },
       "lung": {
-        "mortality_factor": 1.13,
-        "delisting_factor": 1.4
+        "mortality_factor": 1.42,
+        "delisting_factor": 1.55
       },
       "pancreas": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "mortality_factor": 3.0,
+        "delisting_factor": 2.67
       },
       "intestine": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.96
+        "delisting_factor": 2.06
       }
     },
     "OHCH": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 0.67
+        "mortality_factor": 0.97,
+        "delisting_factor": 1.1
       },
       "liver": {
         "mortality_factor": 0.3,
@@ -2107,7 +2085,7 @@
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.35
+        "delisting_factor": 2.76
       },
       "lung": {
         "mortality_factor": 0.3,
@@ -2116,20 +2094,20 @@
     },
     "OHCM": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.93
+        "mortality_factor": 0.95,
+        "delisting_factor": 0.58
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.67
+        "mortality_factor": 0.59,
+        "delisting_factor": 0.53
       },
       "heart": {
-        "mortality_factor": 1.83,
-        "delisting_factor": 1.28
+        "mortality_factor": 3.0,
+        "delisting_factor": 1.38
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "delisting_factor": 0.3
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -2142,118 +2120,122 @@
     },
     "OHCO": {
       "kidney": {
-        "mortality_factor": 0.78,
+        "mortality_factor": 0.8,
         "delisting_factor": 0.3
       }
     },
     "OHOU": {
       "kidney": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 1.06
+        "mortality_factor": 1.18,
+        "delisting_factor": 0.61
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.82
+        "mortality_factor": 0.39,
+        "delisting_factor": 0.89
       },
       "heart": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 1.39
+        "mortality_factor": 1.53,
+        "delisting_factor": 1.25
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.88
+        "delisting_factor": 0.54
+      },
+      "pancreas": {
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       }
     },
     "OHTC": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 1.09
+        "mortality_factor": 1.01,
+        "delisting_factor": 0.79
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.55
+        "delisting_factor": 0.3
       }
     },
     "OHUC": {
       "kidney": {
-        "mortality_factor": 0.89,
-        "delisting_factor": 0.59
+        "mortality_factor": 0.96,
+        "delisting_factor": 0.55
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.74
+        "mortality_factor": 0.65,
+        "delisting_factor": 0.65
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.81
+        "mortality_factor": 2.25,
+        "delisting_factor": 0.92
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.88
+        "delisting_factor": 2.08
       }
     },
     "OHUH": {
       "kidney": {
-        "mortality_factor": 0.91,
-        "delisting_factor": 0.8
+        "mortality_factor": 1.05,
+        "delisting_factor": 0.94
       },
       "liver": {
-        "mortality_factor": 2.42,
-        "delisting_factor": 1.05
+        "mortality_factor": 2.27,
+        "delisting_factor": 0.3
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.03
+        "delisting_factor": 1.15
       },
       "lung": {
-        "mortality_factor": 2.75,
+        "mortality_factor": 2.56,
         "delisting_factor": 0.3
       }
     },
     "OKBC": {
       "kidney": {
-        "mortality_factor": 1.11,
-        "delisting_factor": 0.68
+        "mortality_factor": 0.98,
+        "delisting_factor": 0.62
       },
       "liver": {
-        "mortality_factor": 0.52,
-        "delisting_factor": 0.52
+        "mortality_factor": 0.51,
+        "delisting_factor": 0.62
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.72
+        "delisting_factor": 0.66
       },
       "lung": {
-        "mortality_factor": 1.2,
-        "delisting_factor": 1.06
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.82
       }
     },
     "OKMD": {
       "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 0.68
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.78
       },
       "liver": {
-        "mortality_factor": 0.67,
-        "delisting_factor": 0.87
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       }
     },
     "OKSJ": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 1.16
+        "mortality_factor": 1.0,
+        "delisting_factor": 1.39
       }
     },
     "ORGS": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 0.44
+        "mortality_factor": 0.86,
+        "delisting_factor": 0.47
       }
     },
     "ORUO": {
       "kidney": {
-        "mortality_factor": 0.89,
-        "delisting_factor": 0.54
+        "mortality_factor": 0.84,
+        "delisting_factor": 0.57
       },
       "liver": {
         "mortality_factor": 0.3,
@@ -2261,27 +2243,31 @@
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.81
+        "delisting_factor": 0.6
+      },
+      "pancreas": {
+        "mortality_factor": 0.3,
+        "delisting_factor": 3.0
       }
     },
     "ORVA": {
       "kidney": {
-        "mortality_factor": 0.93,
-        "delisting_factor": 1.5
+        "mortality_factor": 0.94,
+        "delisting_factor": 0.83
       },
       "liver": {
-        "mortality_factor": 2.03,
-        "delisting_factor": 2.64
+        "mortality_factor": 0.93,
+        "delisting_factor": 1.26
       }
     },
     "PAAE": {
       "kidney": {
-        "mortality_factor": 1.42,
-        "delisting_factor": 1.49
+        "mortality_factor": 1.32,
+        "delisting_factor": 1.79
       },
       "liver": {
-        "mortality_factor": 2.28,
-        "delisting_factor": 1.58
+        "mortality_factor": 2.86,
+        "delisting_factor": 1.67
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -2290,30 +2276,30 @@
     },
     "PAAG": {
       "kidney": {
-        "mortality_factor": 1.07,
-        "delisting_factor": 0.73
+        "mortality_factor": 1.21,
+        "delisting_factor": 0.9
       },
       "liver": {
-        "mortality_factor": 1.1,
-        "delisting_factor": 0.84
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.65
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.72
+        "delisting_factor": 0.3
       }
     },
     "PACH": {
       "kidney": {
         "mortality_factor": 1.05,
-        "delisting_factor": 0.76
+        "delisting_factor": 1.44
       },
       "liver": {
-        "mortality_factor": 1.28,
+        "mortality_factor": 1.55,
         "delisting_factor": 0.3
       },
       "heart": {
-        "mortality_factor": 2.39,
-        "delisting_factor": 1.26
+        "mortality_factor": 2.59,
+        "delisting_factor": 1.06
       },
       "lung": {
         "mortality_factor": 0.3,
@@ -2321,71 +2307,65 @@
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 3.0
       },
       "intestine": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
-      }
-    },
-    "PACP": {
-      "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.53
-      },
-      "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.38
-      },
-      "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.16
-      },
-      "lung": {
         "mortality_factor": 0.3,
         "delisting_factor": 3.0
       }
     },
-    "PAGM": {
+    "PACP": {
       "kidney": {
-        "mortality_factor": 1.16,
-        "delisting_factor": 1.31
+        "mortality_factor": 0.95,
+        "delisting_factor": 0.57
       },
       "liver": {
-        "mortality_factor": 1.49,
-        "delisting_factor": 0.32
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.32
+      },
+      "heart": {
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
+      },
+      "lung": {
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
+      }
+    },
+    "PAGM": {
+      "kidney": {
+        "mortality_factor": 0.98,
+        "delisting_factor": 1.28
+      },
+      "liver": {
+        "mortality_factor": 1.35,
+        "delisting_factor": 0.92
       }
     },
     "PAHE": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 2.94
+        "mortality_factor": 0.93,
+        "delisting_factor": 3.0
       },
       "liver": {
-        "mortality_factor": 2.79,
-        "delisting_factor": 2.82
+        "mortality_factor": 2.54,
+        "delisting_factor": 3.0
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.92
+        "delisting_factor": 1.06
       }
     },
     "PAHH": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 0.92
-      }
-    },
-    "PALH": {
-      "kidney": {
-        "mortality_factor": 0.97,
-        "delisting_factor": 0.64
+        "mortality_factor": 0.93,
+        "delisting_factor": 0.67
       }
     },
     "PALV": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 0.62
+        "mortality_factor": 0.96,
+        "delisting_factor": 0.59
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -2394,144 +2374,138 @@
     },
     "PAPH": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 1.12
+        "mortality_factor": 1.03,
+        "delisting_factor": 0.86
       }
     },
     "PAPT": {
       "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 1.08
+        "mortality_factor": 1.16,
+        "delisting_factor": 0.91
       },
       "liver": {
-        "mortality_factor": 0.62,
-        "delisting_factor": 0.97
+        "mortality_factor": 1.03,
+        "delisting_factor": 0.82
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.78
+        "mortality_factor": 0.84,
+        "delisting_factor": 0.69
       },
       "lung": {
-        "mortality_factor": 1.19,
-        "delisting_factor": 0.52
+        "mortality_factor": 1.74,
+        "delisting_factor": 0.3
       },
       "pancreas": {
-        "mortality_factor": 0.3,
+        "mortality_factor": 2.81,
         "delisting_factor": 0.3
       },
       "intestine": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.23
-      }
-    },
-    "PASC": {
-      "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 0.95
+        "mortality_factor": 3.0,
+        "delisting_factor": 0.3
       }
     },
     "PATJ": {
       "kidney": {
-        "mortality_factor": 1.0,
-        "delisting_factor": 1.21
+        "mortality_factor": 1.03,
+        "delisting_factor": 1.25
       },
       "liver": {
-        "mortality_factor": 2.15,
-        "delisting_factor": 0.65
+        "mortality_factor": 1.91,
+        "delisting_factor": 1.15
       },
       "heart": {
-        "mortality_factor": 2.31,
-        "delisting_factor": 0.81
+        "mortality_factor": 3.0,
+        "delisting_factor": 1.97
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.92
+        "delisting_factor": 0.3
       }
     },
     "PATU": {
       "kidney": {
-        "mortality_factor": 1.38,
-        "delisting_factor": 1.38
+        "mortality_factor": 1.17,
+        "delisting_factor": 1.0
       },
       "liver": {
-        "mortality_factor": 2.98,
-        "delisting_factor": 1.93
+        "mortality_factor": 0.3,
+        "delisting_factor": 3.0
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.68
+        "delisting_factor": 0.3
       },
       "lung": {
-        "mortality_factor": 1.82,
-        "delisting_factor": 0.54
+        "mortality_factor": 1.03,
+        "delisting_factor": 0.3
       }
     },
     "PAUP": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 1.29
+        "mortality_factor": 1.04,
+        "delisting_factor": 1.58
       },
       "liver": {
-        "mortality_factor": 1.04,
-        "delisting_factor": 0.9
+        "mortality_factor": 1.05,
+        "delisting_factor": 0.91
       },
       "heart": {
-        "mortality_factor": 1.33,
-        "delisting_factor": 0.47
+        "mortality_factor": 1.16,
+        "delisting_factor": 0.48
       },
       "lung": {
-        "mortality_factor": 0.59,
-        "delisting_factor": 1.83
+        "mortality_factor": 0.3,
+        "delisting_factor": 2.05
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.16
+        "delisting_factor": 0.78
       }
     },
     "PAVA": {
       "kidney": {
-        "mortality_factor": 1.05,
-        "delisting_factor": 0.83
+        "mortality_factor": 1.14,
+        "delisting_factor": 0.84
       },
       "liver": {
-        "mortality_factor": 0.59,
-        "delisting_factor": 2.04
+        "mortality_factor": 0.56,
+        "delisting_factor": 1.26
       }
     },
     "PRSJ": {
       "kidney": {
-        "mortality_factor": 0.92,
-        "delisting_factor": 1.05
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.93
       },
       "liver": {
-        "mortality_factor": 0.64,
-        "delisting_factor": 0.83
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       }
     },
     "RIRH": {
       "kidney": {
-        "mortality_factor": 1.06,
+        "mortality_factor": 0.85,
         "delisting_factor": 0.43
       }
     },
     "SCLA": {
       "kidney": {
-        "mortality_factor": 0.9,
-        "delisting_factor": 1.64
+        "mortality_factor": 0.98,
+        "delisting_factor": 0.82
       }
     },
     "SCMU": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 0.66
+        "mortality_factor": 1.16,
+        "delisting_factor": 0.57
       },
       "liver": {
-        "mortality_factor": 1.72,
-        "delisting_factor": 0.56
+        "mortality_factor": 1.74,
+        "delisting_factor": 0.87
       },
       "heart": {
-        "mortality_factor": 0.48,
-        "delisting_factor": 0.51
+        "mortality_factor": 0.46,
+        "delisting_factor": 0.76
       },
       "lung": {
         "mortality_factor": 0.3,
@@ -2539,63 +2513,55 @@
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 0.62
       }
     },
     "SCPG": {
       "kidney": {
-        "mortality_factor": 1.09,
-        "delisting_factor": 0.51
+        "mortality_factor": 0.91,
+        "delisting_factor": 0.82
       }
     },
     "SDMK": {
       "kidney": {
-        "mortality_factor": 0.87,
-        "delisting_factor": 1.33
+        "mortality_factor": 0.91,
+        "delisting_factor": 1.32
+      }
+    },
+    "SDSV": {
+      "kidney": {
+        "mortality_factor": 1.01,
+        "delisting_factor": 0.97
+      }
+    },
+    "TNEM": {
+      "kidney": {
+        "mortality_factor": 1.1,
+        "delisting_factor": 0.73
+      }
+    },
+    "TNLB": {
+      "kidney": {
+        "mortality_factor": 0.98,
+        "delisting_factor": 0.81
       },
       "liver": {
         "mortality_factor": 0.3,
         "delisting_factor": 0.3
       },
-      "pancreas": {
+      "heart": {
         "mortality_factor": 0.3,
         "delisting_factor": 3.0
       }
     },
-    "SDSV": {
-      "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 0.46
-      }
-    },
-    "TNEM": {
-      "kidney": {
-        "mortality_factor": 0.89,
-        "delisting_factor": 0.58
-      }
-    },
-    "TNLB": {
-      "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 0.84
-      },
-      "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.61
-      },
-      "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.94
-      }
-    },
     "TNMH": {
       "kidney": {
-        "mortality_factor": 1.15,
-        "delisting_factor": 1.2
+        "mortality_factor": 1.0,
+        "delisting_factor": 1.23
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.8
+        "delisting_factor": 1.37
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -2604,36 +2570,36 @@
     },
     "TNST": {
       "kidney": {
-        "mortality_factor": 1.06,
-        "delisting_factor": 2.15
+        "mortality_factor": 1.02,
+        "delisting_factor": 2.5
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 0.88
       }
     },
     "TNUK": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 1.13
+        "mortality_factor": 1.02,
+        "delisting_factor": 1.25
       }
     },
     "TNVU": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 0.68
+        "mortality_factor": 1.13,
+        "delisting_factor": 0.88
       },
       "liver": {
-        "mortality_factor": 0.45,
-        "delisting_factor": 0.93
+        "mortality_factor": 0.58,
+        "delisting_factor": 0.57
       },
       "heart": {
-        "mortality_factor": 1.01,
-        "delisting_factor": 0.93
+        "mortality_factor": 0.85,
+        "delisting_factor": 0.76
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.86
+        "delisting_factor": 1.14
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -2642,200 +2608,200 @@
     },
     "TXAS": {
       "kidney": {
-        "mortality_factor": 0.99,
+        "mortality_factor": 1.18,
         "delisting_factor": 3.0
       },
       "liver": {
-        "mortality_factor": 0.88,
-        "delisting_factor": 0.69
+        "mortality_factor": 1.24,
+        "delisting_factor": 0.42
+      },
+      "pancreas": {
+        "mortality_factor": 0.3,
+        "delisting_factor": 3.0
       }
     },
     "TXBC": {
       "kidney": {
-        "mortality_factor": 0.84,
-        "delisting_factor": 1.52
+        "mortality_factor": 0.89,
+        "delisting_factor": 1.24
       },
       "liver": {
-        "mortality_factor": 0.84,
-        "delisting_factor": 1.21
+        "mortality_factor": 1.27,
+        "delisting_factor": 1.72
       },
       "lung": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 2.06
+        "mortality_factor": 3.0,
+        "delisting_factor": 0.57
       }
     },
     "TXCF": {
       "kidney": {
         "mortality_factor": 0.99,
-        "delisting_factor": 0.81
+        "delisting_factor": 0.87
       }
     },
     "TXCM": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 0.67
+        "mortality_factor": 0.97,
+        "delisting_factor": 1.54
       },
       "liver": {
-        "mortality_factor": 1.24,
-        "delisting_factor": 0.54
+        "mortality_factor": 1.31,
+        "delisting_factor": 0.3
       },
       "heart": {
-        "mortality_factor": 1.48,
-        "delisting_factor": 1.3
+        "mortality_factor": 1.43,
+        "delisting_factor": 0.88
       }
     },
     "TXDC": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 0.81
+        "mortality_factor": 0.98,
+        "delisting_factor": 0.8
       }
     },
     "TXDM": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.86
+        "mortality_factor": 0.86,
+        "delisting_factor": 0.8
       }
     },
     "TXDR": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 2.58
+        "mortality_factor": 1.03,
+        "delisting_factor": 2.3
       }
     },
     "TXDS": {
       "kidney": {
-        "mortality_factor": 0.92,
-        "delisting_factor": 0.83
+        "mortality_factor": 1.02,
+        "delisting_factor": 1.0
       }
     },
     "TXFW": {
       "kidney": {
-        "mortality_factor": 1.09,
-        "delisting_factor": 0.53
+        "mortality_factor": 1.18,
+        "delisting_factor": 1.37
       }
     },
     "TXHD": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 0.62
+        "mortality_factor": 0.94,
+        "delisting_factor": 1.05
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.66
+        "delisting_factor": 1.48
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.44
+        "delisting_factor": 0.81
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 1.56
       }
     },
     "TXHH": {
       "kidney": {
-        "mortality_factor": 1.14,
-        "delisting_factor": 0.43
+        "mortality_factor": 1.26,
+        "delisting_factor": 0.3
       },
       "liver": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 1.12
+        "mortality_factor": 2.39,
+        "delisting_factor": 0.36
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.89
+        "delisting_factor": 0.61
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.95
+        "delisting_factor": 1.4
       }
     },
     "TXHI": {
       "kidney": {
-        "mortality_factor": 1.17,
-        "delisting_factor": 1.06
+        "mortality_factor": 1.4,
+        "delisting_factor": 0.87
       },
       "liver": {
-        "mortality_factor": 1.47,
-        "delisting_factor": 1.65
+        "mortality_factor": 2.12,
+        "delisting_factor": 1.54
       },
       "heart": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 0.72
+        "mortality_factor": 2.02,
+        "delisting_factor": 0.3
       },
       "lung": {
-        "mortality_factor": 0.9,
-        "delisting_factor": 1.39
+        "mortality_factor": 0.85,
+        "delisting_factor": 0.71
       }
     },
     "TXHS": {
       "kidney": {
-        "mortality_factor": 0.87,
-        "delisting_factor": 1.18
+        "mortality_factor": 1.2,
+        "delisting_factor": 1.23
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 2.08
+        "mortality_factor": 0.46,
+        "delisting_factor": 1.26
       },
       "heart": {
-        "mortality_factor": 1.43,
-        "delisting_factor": 1.34
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.97
       },
       "lung": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
-      },
-      "pancreas": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 2.88
-      }
-    },
-    "TXJS": {
-      "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 1.3
-      },
-      "heart": {
         "mortality_factor": 3.0,
         "delisting_factor": 0.3
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "delisting_factor": 0.3
+      }
+    },
+    "TXJS": {
+      "kidney": {
+        "mortality_factor": 0.99,
+        "delisting_factor": 1.34
+      },
+      "heart": {
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       }
     },
     "TXLP": {
       "kidney": {
         "mortality_factor": 0.95,
-        "delisting_factor": 0.47
+        "delisting_factor": 0.7
       }
     },
     "TXMC": {
       "kidney": {
-        "mortality_factor": 0.84,
-        "delisting_factor": 0.53
+        "mortality_factor": 0.95,
+        "delisting_factor": 0.7
       },
       "liver": {
-        "mortality_factor": 0.45,
-        "delisting_factor": 1.16
+        "mortality_factor": 0.82,
+        "delisting_factor": 1.3
       }
     },
     "TXMH": {
       "kidney": {
-        "mortality_factor": 1.16,
+        "mortality_factor": 1.58,
         "delisting_factor": 0.65
       },
       "liver": {
-        "mortality_factor": 1.55,
-        "delisting_factor": 1.01
+        "mortality_factor": 2.36,
+        "delisting_factor": 1.02
       },
       "heart": {
-        "mortality_factor": 0.44,
-        "delisting_factor": 0.94
+        "mortality_factor": 1.22,
+        "delisting_factor": 1.0
       },
       "lung": {
-        "mortality_factor": 2.07,
-        "delisting_factor": 1.1
+        "mortality_factor": 2.02,
+        "delisting_factor": 0.64
       },
       "pancreas": {
         "mortality_factor": 3.0,
@@ -2844,42 +2810,42 @@
     },
     "TXPL": {
       "kidney": {
-        "mortality_factor": 1.11,
-        "delisting_factor": 1.02
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.93
       }
     },
     "TXPM": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 2.33
+        "mortality_factor": 0.93,
+        "delisting_factor": 1.59
       }
     },
     "TXSP": {
       "kidney": {
-        "mortality_factor": 0.86,
+        "mortality_factor": 0.66,
         "delisting_factor": 3.0
       },
       "liver": {
-        "mortality_factor": 0.59,
-        "delisting_factor": 1.27
+        "mortality_factor": 1.02,
+        "delisting_factor": 1.54
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.22
+        "delisting_factor": 1.9
       },
       "lung": {
-        "mortality_factor": 2.89,
-        "delisting_factor": 0.43
+        "mortality_factor": 2.97,
+        "delisting_factor": 1.24
       }
     },
     "TXSW": {
       "kidney": {
-        "mortality_factor": 1.01,
-        "delisting_factor": 0.71
+        "mortality_factor": 0.94,
+        "delisting_factor": 0.96
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.7
+        "delisting_factor": 1.29
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -2888,94 +2854,98 @@
     },
     "TXTC": {
       "kidney": {
-        "mortality_factor": 0.94,
-        "delisting_factor": 0.45
+        "mortality_factor": 1.01,
+        "delisting_factor": 0.75
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.67
+        "delisting_factor": 0.92
       },
       "heart": {
-        "mortality_factor": 2.24,
-        "delisting_factor": 0.39
+        "mortality_factor": 1.6,
+        "delisting_factor": 0.33
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.84
+        "delisting_factor": 3.0
       }
     },
     "TXTX": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 2.76
+        "mortality_factor": 0.97,
+        "delisting_factor": 2.46
       },
       "liver": {
-        "mortality_factor": 0.74,
-        "delisting_factor": 0.96
+        "mortality_factor": 0.4,
+        "delisting_factor": 0.82
       },
       "heart": {
-        "mortality_factor": 0.51,
-        "delisting_factor": 0.72
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.43
       },
       "lung": {
-        "mortality_factor": 1.01,
-        "delisting_factor": 0.45
+        "mortality_factor": 1.09,
+        "delisting_factor": 0.3
+      },
+      "pancreas": {
+        "mortality_factor": 0.3,
+        "delisting_factor": 3.0
       }
     },
     "TXUC": {
       "kidney": {
         "mortality_factor": 0.96,
-        "delisting_factor": 0.57
+        "delisting_factor": 0.61
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.07
+        "mortality_factor": 1.24,
+        "delisting_factor": 0.56
       }
     },
     "TXVA": {
       "kidney": {
-        "mortality_factor": 0.95,
-        "delisting_factor": 1.54
+        "mortality_factor": 1.05,
+        "delisting_factor": 1.53
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.93
+        "mortality_factor": 0.54,
+        "delisting_factor": 1.72
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "mortality_factor": 3.0,
+        "delisting_factor": 1.38
       }
     },
     "UTLD": {
       "kidney": {
-        "mortality_factor": 0.83,
-        "delisting_factor": 1.07
+        "mortality_factor": 0.76,
+        "delisting_factor": 1.47
       },
       "liver": {
-        "mortality_factor": 0.83,
-        "delisting_factor": 0.6
+        "mortality_factor": 0.38,
+        "delisting_factor": 0.52
       },
       "heart": {
-        "mortality_factor": 1.02,
+        "mortality_factor": 0.96,
         "delisting_factor": 0.3
       }
     },
     "UTMC": {
       "kidney": {
-        "mortality_factor": 1.21,
-        "delisting_factor": 0.62
+        "mortality_factor": 1.24,
+        "delisting_factor": 0.7
       },
       "liver": {
         "mortality_factor": 1.43,
-        "delisting_factor": 1.95
+        "delisting_factor": 1.68
       },
       "heart": {
-        "mortality_factor": 0.85,
-        "delisting_factor": 1.19
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.53
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.95
+        "delisting_factor": 0.89
       },
       "pancreas": {
         "mortality_factor": 0.3,
@@ -2984,307 +2954,311 @@
     },
     "UTPC": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 0.81
+        "mortality_factor": 0.98,
+        "delisting_factor": 1.19
       },
       "liver": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.38
+        "mortality_factor": 1.48,
+        "delisting_factor": 0.67
       },
       "heart": {
-        "mortality_factor": 1.74,
+        "mortality_factor": 3.0,
         "delisting_factor": 3.0
       }
     },
     "VACH": {
       "kidney": {
         "mortality_factor": 0.99,
-        "delisting_factor": 0.88
+        "delisting_factor": 0.89
       }
     },
     "VAFH": {
       "kidney": {
-        "mortality_factor": 0.92,
-        "delisting_factor": 0.9
+        "mortality_factor": 0.95,
+        "delisting_factor": 1.67
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 1.16
+        "mortality_factor": 0.7,
+        "delisting_factor": 2.01
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.99
+        "delisting_factor": 0.96
       },
       "pancreas": {
         "mortality_factor": 3.0,
-        "delisting_factor": 1.92
+        "delisting_factor": 2.08
       }
     },
     "VAHD": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 0.59
+        "mortality_factor": 0.97,
+        "delisting_factor": 0.56
       }
     },
     "VAMC": {
       "kidney": {
-        "mortality_factor": 1.15,
-        "delisting_factor": 0.97
+        "mortality_factor": 1.29,
+        "delisting_factor": 1.03
       },
       "liver": {
-        "mortality_factor": 1.18,
-        "delisting_factor": 0.61
+        "mortality_factor": 1.31,
+        "delisting_factor": 0.63
       },
       "heart": {
-        "mortality_factor": 0.57,
-        "delisting_factor": 0.8
+        "mortality_factor": 0.65,
+        "delisting_factor": 1.59
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.92
+        "delisting_factor": 2.08
       }
     },
     "VANG": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 0.95
+        "mortality_factor": 0.92,
+        "delisting_factor": 1.3
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.87
+        "delisting_factor": 2.21
       }
     },
     "VAUV": {
       "kidney": {
-        "mortality_factor": 0.93,
-        "delisting_factor": 1.03
+        "mortality_factor": 1.07,
+        "delisting_factor": 0.98
       },
       "liver": {
-        "mortality_factor": 1.72,
-        "delisting_factor": 0.85
+        "mortality_factor": 0.47,
+        "delisting_factor": 0.32
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.59
+        "delisting_factor": 1.22
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.63
+        "delisting_factor": 1.26
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.92
+        "delisting_factor": 2.08
       }
     },
     "VTMC": {
       "kidney": {
-        "mortality_factor": 1.08,
-        "delisting_factor": 0.51
+        "mortality_factor": 1.02,
+        "delisting_factor": 2.74
       }
     },
     "WACH": {
       "kidney": {
-        "mortality_factor": 0.96,
-        "delisting_factor": 0.54
+        "mortality_factor": 1.12,
+        "delisting_factor": 0.56
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.29
+        "delisting_factor": 1.55
       },
       "heart": {
-        "mortality_factor": 1.45,
-        "delisting_factor": 2.54
+        "mortality_factor": 3.0,
+        "delisting_factor": 1.88
       }
     },
     "WASH": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 1.32
+        "mortality_factor": 0.91,
+        "delisting_factor": 1.12
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 2.03
+        "mortality_factor": 1.87,
+        "delisting_factor": 1.53
       }
     },
     "WASM": {
       "kidney": {
-        "mortality_factor": 0.93,
-        "delisting_factor": 1.22
+        "mortality_factor": 0.83,
+        "delisting_factor": 0.72
       },
       "liver": {
-        "mortality_factor": 1.51,
-        "delisting_factor": 1.09
+        "mortality_factor": 1.03,
+        "delisting_factor": 1.31
       }
     },
     "WAUW": {
       "kidney": {
-        "mortality_factor": 0.87,
-        "delisting_factor": 0.84
+        "mortality_factor": 0.83,
+        "delisting_factor": 0.87
       },
       "liver": {
-        "mortality_factor": 0.92,
-        "delisting_factor": 0.57
+        "mortality_factor": 0.58,
+        "delisting_factor": 0.79
       },
       "heart": {
-        "mortality_factor": 0.43,
-        "delisting_factor": 0.3
+        "mortality_factor": 0.4,
+        "delisting_factor": 0.66
       },
       "lung": {
-        "mortality_factor": 1.15,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.18,
+        "delisting_factor": 0.49
       }
     },
     "WAVM": {
       "kidney": {
-        "mortality_factor": 0.87,
-        "delisting_factor": 0.86
+        "mortality_factor": 0.83,
+        "delisting_factor": 0.85
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.88
+        "delisting_factor": 3.0
       }
     },
     "WICH": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 1.26
+        "mortality_factor": 0.98,
+        "delisting_factor": 0.77
       },
       "liver": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 2.52
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.02
+        "delisting_factor": 0.3
       }
     },
     "WISE": {
       "kidney": {
-        "mortality_factor": 0.99,
-        "delisting_factor": 1.33
+        "mortality_factor": 0.89,
+        "delisting_factor": 1.01
       },
       "liver": {
-        "mortality_factor": 1.33,
-        "delisting_factor": 2.88
+        "mortality_factor": 1.81,
+        "delisting_factor": 2.46
       },
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.28
+        "delisting_factor": 1.43
       },
       "lung": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.89
+        "delisting_factor": 3.0
+      },
+      "pancreas": {
+        "mortality_factor": 0.3,
+        "delisting_factor": 0.3
       }
     },
     "WISL": {
       "kidney": {
-        "mortality_factor": 1.08,
-        "delisting_factor": 1.65
+        "mortality_factor": 1.02,
+        "delisting_factor": 0.82
       },
       "liver": {
-        "mortality_factor": 1.72,
-        "delisting_factor": 1.98
+        "mortality_factor": 0.3,
+        "delisting_factor": 2.8
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.35
+        "mortality_factor": 1.2,
+        "delisting_factor": 0.49
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 2.88
+        "delisting_factor": 3.0
       }
     },
     "WIUW": {
       "kidney": {
-        "mortality_factor": 0.97,
-        "delisting_factor": 0.74
+        "mortality_factor": 1.06,
+        "delisting_factor": 0.96
       },
       "liver": {
-        "mortality_factor": 0.79,
+        "mortality_factor": 0.53,
         "delisting_factor": 1.08
       },
       "heart": {
-        "mortality_factor": 1.12,
-        "delisting_factor": 0.79
+        "mortality_factor": 1.4,
+        "delisting_factor": 0.57
       },
       "lung": {
-        "mortality_factor": 0.63,
+        "mortality_factor": 0.3,
         "delisting_factor": 0.3
       },
       "pancreas": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.48
+        "delisting_factor": 0.78
       }
     },
     "WVCA": {
       "kidney": {
-        "mortality_factor": 0.98,
-        "delisting_factor": 1.13
+        "mortality_factor": 1.11,
+        "delisting_factor": 2.37
       }
     },
     "WVWU": {
       "kidney": {
-        "mortality_factor": 1.02,
-        "delisting_factor": 1.81
+        "mortality_factor": 0.94,
+        "delisting_factor": 1.13
       },
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 2.03
+        "mortality_factor": 3.0,
+        "delisting_factor": 1.25
       }
     },
     "NJUH": {
       "liver": {
-        "mortality_factor": 0.33,
-        "delisting_factor": 1.28
+        "mortality_factor": 0.3,
+        "delisting_factor": 1.7
       }
     },
     "ARBH": {
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.97
+        "delisting_factor": 0.3
       }
     },
     "CASG": {
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.35
+        "delisting_factor": 1.53
       }
     },
     "DCWH": {
       "heart": {
-        "mortality_factor": 1.33,
-        "delisting_factor": 1.41
+        "mortality_factor": 0.66,
+        "delisting_factor": 1.08
       }
     },
     "FLAC": {
       "heart": {
         "mortality_factor": 3.0,
-        "delisting_factor": 1.52
+        "delisting_factor": 1.72
       }
     },
     "FLJD": {
       "heart": {
         "mortality_factor": 3.0,
-        "delisting_factor": 2.22
-      }
-    },
-    "INLH": {
-      "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 3.0
+        "delisting_factor": 1.53
       }
     },
     "MISH": {
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.66
+        "delisting_factor": 0.49
       },
       "lung": {
-        "mortality_factor": 2.96,
-        "delisting_factor": 0.65
+        "mortality_factor": 3.0,
+        "delisting_factor": 0.34
       }
     },
     "MNCM": {
+      "heart": {
+        "mortality_factor": 3.0,
+        "delisting_factor": 1.97
+      }
+    },
+    "OKCM": {
       "heart": {
         "mortality_factor": 3.0,
         "delisting_factor": 0.3
@@ -3292,44 +3266,38 @@
     },
     "ORSV": {
       "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "mortality_factor": 1.77,
+        "delisting_factor": 1.45
       }
     },
     "PRCC": {
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "delisting_factor": 3.0
       }
     },
     "SCCH": {
       "heart": {
-        "mortality_factor": 2.17,
-        "delisting_factor": 1.52
+        "mortality_factor": 1.6,
+        "delisting_factor": 0.66
       }
     },
     "TNBM": {
       "heart": {
-        "mortality_factor": 2.39,
-        "delisting_factor": 0.42
+        "mortality_factor": 1.35,
+        "delisting_factor": 0.55
       }
     },
     "TXCT": {
       "heart": {
         "mortality_factor": 0.3,
-        "delisting_factor": 1.35
+        "delisting_factor": 1.06
       }
     },
     "TXDL": {
       "heart": {
-        "mortality_factor": 3.0,
-        "delisting_factor": 3.0
-      }
-    },
-    "VAMV": {
-      "heart": {
-        "mortality_factor": 0.3,
-        "delisting_factor": 0.3
+        "mortality_factor": 2.11,
+        "delisting_factor": 1.72
       }
     }
   }

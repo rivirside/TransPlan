@@ -20,7 +20,8 @@
     "reason": "nearest county centroid 1053 mi away and no state rate for PR"
    }
   ],
-  "median_match_distance_miles": 6.2
+  "median_match_distance_miles": 6.2,
+  "vintage": 2023
  },
  "county_scores": {
   "10001": {

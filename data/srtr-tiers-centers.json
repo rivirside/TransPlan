@@ -1,25 +1,25 @@
 {
  "_meta": {
-  "source": "SRTR PSR 'Tiers' sheet, release 2511",
+  "source": "SRTR PSR 'Tiers' sheet, release 2605",
   "method": "SRTR's official 5-tier ratings (1-5, 5 best): 1-year graft survival, deceased-donor transplant rate ('faster'), and waitlist survival \u2014 adult and pediatric. External published ratings, not TransPlan-derived. Pediatric tiers are the first per-center pediatric source (#335 phase 2).",
   "scale_note": "1 = worse than expected ... 5 = better than expected, per SRTR's Bayesian tier assignment",
-  "fetchedAt": "2026-08-26T02:19:41Z"
+  "fetchedAt": "2026-11-30T16:42:31Z"
  },
  "kidney": {
   "ALCH": {
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 2
   },
   "ALUA": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2
   },
   "ALVA": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "ARCH": {
    "pediatric_graft_survival": 4,
@@ -27,37 +27,38 @@
    "pediatric_waitlist_survival": 4
   },
   "ARUA": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 4
-  },
-  "AZCH": {
-   "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
-  },
-  "AZGS": {
-   "adult_graft_survival": 5,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 5,
-   "pediatric_graft_survival": 3
-  },
-  "AZMC": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 5
   },
-  "AZSJ": {
-   "adult_graft_survival": 4,
+  "AZCH": {
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 3
+  },
+  "AZGS": {
+   "adult_graft_survival": 5,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 5,
+   "pediatric_graft_survival": 3
+  },
+  "AZMC": {
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 5
+  },
+  "AZSJ": {
+   "adult_graft_survival": 5,
+   "adult_transplant_faster": 5,
+   "adult_waitlist_survival": 4
   },
   "AZUA": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "CACH": {
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
@@ -65,6 +66,8 @@
    "pediatric_waitlist_survival": 4
   },
   "CACL": {
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
@@ -75,7 +78,7 @@
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 1,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "CAGH": {
    "adult_graft_survival": 5,
@@ -83,71 +86,67 @@
    "adult_waitlist_survival": 5
   },
   "CAIM": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 3,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
   "CALA": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 5,
    "pediatric_graft_survival": 3
   },
   "CALL": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 5,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "adult_waitlist_survival": 4,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 4
   },
   "CAMB": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "CAPC": {
    "pediatric_graft_survival": 5,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "CAPM": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
-  },
-  "CARC": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "CASD": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "CASF": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 2,
-   "pediatric_transplant_faster": 1,
+   "adult_waitlist_survival": 1,
+   "pediatric_graft_survival": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 2
   },
   "CASH": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 5
+   "adult_waitlist_survival": 4
   },
   "CASJ": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 5
   },
   "CASM": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 3,
@@ -162,12 +161,12 @@
    "pediatric_waitlist_survival": 2
   },
   "CAUC": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 5,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "CAUH": {
    "adult_graft_survival": 3,
@@ -176,54 +175,52 @@
   },
   "COCH": {
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "COPM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "COSL": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3
   },
   "COUC": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "CTHH": {
    "adult_graft_survival": 2,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 2,
-   "pediatric_transplant_faster": 1,
-   "pediatric_waitlist_survival": 4
-  },
-  "CTYN": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
-  },
-  "DCCH": {
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 1,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
+  },
+  "CTYN": {
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 4
+  },
+  "DCCH": {
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 1,
+   "pediatric_waitlist_survival": 4
   },
   "DCGU": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 3
   },
   "DCGW": {
    "adult_graft_survival": 3,
@@ -231,30 +228,27 @@
    "adult_waitlist_survival": 2
   },
   "DCWH": {
-   "adult_transplant_faster": 5,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2
   },
   "DCWR": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 5
   },
   "DEAI": {
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "DECC": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "FLBC": {
-   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "FLCC": {
    "adult_graft_survival": 4,
@@ -262,33 +256,33 @@
    "adult_waitlist_survival": 3
   },
   "FLFH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 1,
-   "pediatric_graft_survival": 2,
+   "adult_waitlist_survival": 2,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 5,
    "pediatric_waitlist_survival": 3
   },
   "FLHM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 5
   },
   "FLJM": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 1,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 4
   },
   "FLLM": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 5
   },
   "FLMR": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 4,
@@ -301,7 +295,7 @@
    "adult_waitlist_survival": 3
   },
   "FLSL": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 2
   },
@@ -315,52 +309,51 @@
   },
   "FLUF": {
    "adult_graft_survival": 5,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 5,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 4
   },
   "GAEH": {
-   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 1
+   "pediatric_waitlist_survival": 2
   },
   "GAEM": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2
   },
   "GAMC": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 5,
-   "pediatric_waitlist_survival": 3
+   "pediatric_transplant_faster": 4,
+   "pediatric_waitlist_survival": 2
   },
   "GAPH": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "HIQM": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "adult_waitlist_survival": 5,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "IAIM": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 5,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2
   },
   "IAIV": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
@@ -369,38 +362,37 @@
   },
   "IAVA": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_transplant_faster": 1,
+   "adult_waitlist_survival": 3
   },
   "ILCH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
   "ILCM": {
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 4,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "ILLU": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "ILMM": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 1
   },
   "ILNM": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 3
   },
   "ILPL": {
    "adult_graft_survival": 5,
@@ -408,7 +400,7 @@
    "adult_waitlist_survival": 5
   },
   "ILSF": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 5,
    "pediatric_graft_survival": 2,
@@ -419,24 +411,24 @@
    "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 1,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "ILUI": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
-  },
-  "ILVA": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
+  "ILVA": {
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 3
+  },
   "INIM": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 4
@@ -450,18 +442,18 @@
    "pediatric_waitlist_survival": 3
   },
   "KSUK": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 5
   },
   "KYJH": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 5
   },
   "KYKC": {
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
   },
   "KYUK": {
@@ -480,17 +472,17 @@
   "LAOF": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "LATU": {
-   "adult_graft_survival": 1,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 5
+   "adult_graft_survival": 2,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 4
   },
   "LAWK": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "MABI": {
    "adult_graft_survival": 3,
@@ -508,45 +500,46 @@
    "adult_waitlist_survival": 5
   },
   "MACH": {
-   "pediatric_graft_survival": 5,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "MALC": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "MAMG": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "MANM": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 3,
+   "adult_waitlist_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "MAPB": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "MAUM": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 1,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "MDJH": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 2,
@@ -558,7 +551,7 @@
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "MEMC": {
@@ -566,7 +559,7 @@
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "MIBH": {
@@ -580,42 +573,42 @@
    "pediatric_waitlist_survival": 3
   },
   "MIDV": {
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 2
   },
   "MIHF": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 2
   },
   "MISJ": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "MISM": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 5
   },
   "MIUM": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 5,
    "pediatric_waitlist_survival": 4
   },
   "MNAN": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 5
   },
   "MNHC": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "MNMC": {
    "adult_graft_survival": 3,
@@ -626,17 +619,17 @@
    "pediatric_waitlist_survival": 2
   },
   "MNUM": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 4,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "MOBH": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "MOCG": {
    "pediatric_graft_survival": 4,
@@ -644,6 +637,8 @@
    "pediatric_waitlist_survival": 4
   },
   "MOCH": {
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 4
@@ -660,27 +655,27 @@
    "adult_waitlist_survival": 3
   },
   "MORH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 2
   },
   "MOSL": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 5
   },
   "MOUM": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "MSUM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
@@ -695,7 +690,7 @@
   },
   "NCCM": {
    "adult_graft_survival": 1,
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 1,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 2,
@@ -710,35 +705,35 @@
    "pediatric_waitlist_survival": 3
   },
   "NCEC": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "NCMH": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "NDMC": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "NDSL": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "NEUN": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 3,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
@@ -746,7 +741,8 @@
   "NHDH": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 5,
+   "adult_waitlist_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 4
   },
@@ -757,28 +753,28 @@
   "NJHK": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "NJLL": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "NJRW": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 2,
-   "pediatric_transplant_faster": 5,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
   },
   "NJSB": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 4
@@ -786,7 +782,7 @@
   "NMAQ": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
@@ -796,8 +792,12 @@
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
+  "NVRR": {
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3
+  },
   "NVUM": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2
   },
@@ -805,14 +805,14 @@
    "adult_graft_survival": 5,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "NYCC": {
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "NYCP": {
    "adult_graft_survival": 2,
@@ -825,16 +825,16 @@
   "NYDS": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 4,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "NYEC": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "NYFL": {
@@ -842,19 +842,19 @@
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "NYMA": {
    "adult_graft_survival": 2,
-   "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 2,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "NYMS": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 3,
@@ -864,49 +864,49 @@
   "NYNS": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "NYNY": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 4,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 2,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 4
   },
   "NYSB": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 4,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 4
   },
   "NYUC": {
    "adult_graft_survival": 5,
-   "adult_transplant_faster": 5,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 5,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "NYUM": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
   },
   "NYVA": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_graft_survival": 1,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3
   },
   "NYWC": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 1,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
@@ -914,7 +914,7 @@
   "OHCC": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 1,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 2
@@ -925,7 +925,7 @@
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "OHCM": {
    "adult_graft_survival": 3,
@@ -947,13 +947,13 @@
   },
   "OHTC": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
   "OHUC": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "OHUH": {
    "adult_graft_survival": 3,
@@ -965,7 +965,7 @@
   },
   "OKBC": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3
   },
   "OKMD": {
@@ -973,8 +973,8 @@
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 2,
-   "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 3
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 2
   },
   "OKSJ": {
    "adult_graft_survival": 1,
@@ -982,22 +982,22 @@
    "adult_waitlist_survival": 3
   },
   "ORGS": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 5,
+   "adult_graft_survival": 2,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
   "ORUO": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "ORVA": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "PAAE": {
    "adult_graft_survival": 5,
@@ -1005,17 +1005,17 @@
    "adult_waitlist_survival": 2
   },
   "PAAG": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "PACH": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 4
   },
   "PACP": {
    "adult_transplant_faster": 2,
@@ -1027,7 +1027,7 @@
   "PAGM": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
@@ -1043,12 +1043,7 @@
   "PAHH": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
-  },
-  "PALH": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 5
+   "adult_waitlist_survival": 3
   },
   "PALV": {
    "adult_graft_survival": 4,
@@ -1056,7 +1051,7 @@
    "adult_waitlist_survival": 2
   },
   "PAPH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 5
   },
@@ -1068,22 +1063,22 @@
   "PASC": {
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 2,
-   "pediatric_transplant_faster": 3,
+   "pediatric_graft_survival": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "PATJ": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3
+  },
+  "PATU": {
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 2
   },
-  "PATU": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 1
-  },
   "PAUP": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
@@ -1093,22 +1088,23 @@
    "adult_waitlist_survival": 3
   },
   "PRSJ": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "adult_graft_survival": 2,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 2,
+   "pediatric_graft_survival": 2,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "RIRH": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 1,
    "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_graft_survival": 2,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "SCCH": {
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 2
   },
@@ -1118,7 +1114,7 @@
    "adult_waitlist_survival": 3
   },
   "SCMU": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
@@ -1127,52 +1123,52 @@
   },
   "SCPG": {
    "adult_graft_survival": 5,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 2
   },
   "SDMK": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "SDSV": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "TNEM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "TNLB": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 5,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 2
   },
   "TNMH": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 4,
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "TNST": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 1
   },
   "TNUK": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 1
   },
   "TNVU": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 3,
@@ -1180,20 +1176,16 @@
   },
   "TXAS": {
    "adult_graft_survival": 2,
-   "adult_transplant_faster": 1,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
   "TXBC": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 5,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "adult_waitlist_survival": 5
   },
   "TXCF": {
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 2,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
   },
@@ -1201,7 +1193,7 @@
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "TXDC": {
@@ -1212,23 +1204,20 @@
    "pediatric_transplant_faster": 5,
    "pediatric_waitlist_survival": 2
   },
-  "TXDL": {
-   "pediatric_graft_survival": 2
-  },
   "TXDM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "TXDR": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_transplant_faster": 5,
+   "adult_waitlist_survival": 3
   },
   "TXDS": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 2
   },
   "TXFW": {
    "adult_graft_survival": 4,
@@ -1236,25 +1225,25 @@
    "adult_waitlist_survival": 4
   },
   "TXHD": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 4,
+   "adult_graft_survival": 5,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "TXHH": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 2
   },
   "TXHI": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "TXHS": {
    "adult_graft_survival": 1,
@@ -1262,60 +1251,60 @@
    "adult_waitlist_survival": 2
   },
   "TXJS": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "TXLM": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "TXLP": {
    "adult_graft_survival": 1,
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 5
   },
   "TXMC": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "TXMH": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "TXPL": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "TXPM": {
    "adult_graft_survival": 5,
-   "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 5
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 4
   },
   "TXSP": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "TXSW": {
    "adult_graft_survival": 2,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "TXTC": {
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 4,
+   "pediatric_waitlist_survival": 4
   },
   "TXTX": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "TXUC": {
    "pediatric_graft_survival": 4,
@@ -1323,19 +1312,20 @@
    "pediatric_waitlist_survival": 4
   },
   "TXVA": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 4
   },
   "UTLD": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "UTMC": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
@@ -1344,7 +1334,7 @@
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 4
   },
   "VACH": {
@@ -1353,7 +1343,7 @@
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "VAFH": {
    "adult_graft_survival": 4,
@@ -1361,7 +1351,7 @@
    "adult_waitlist_survival": 5
   },
   "VAHD": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
@@ -1374,50 +1364,50 @@
    "pediatric_waitlist_survival": 4
   },
   "VANG": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 4
   },
   "VAUV": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "VTMC": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 3
   },
   "WACH": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 2
   },
   "WASH": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 5
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 5,
+   "adult_waitlist_survival": 4
   },
   "WASM": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
   "WAUW": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 5,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
   "WAVM": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 5
+   "adult_waitlist_survival": 4
   },
   "WICH": {
    "adult_transplant_faster": 3,
@@ -1427,9 +1417,9 @@
    "pediatric_waitlist_survival": 4
   },
   "WISE": {
-   "adult_graft_survival": 5,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 5
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 4
   },
   "WISL": {
    "adult_graft_survival": 5,
@@ -1447,55 +1437,55 @@
   "WVCA": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "WVWU": {
    "adult_graft_survival": 2,
-   "adult_transplant_faster": 1,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   }
  },
  "liver": {
   "ALCH": {
-   "pediatric_graft_survival": 3,
+   "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "ALUA": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 1,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "ARUA": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "AZCH": {
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 2
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 3
   },
   "AZGS": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 5
+   "adult_waitlist_survival": 4
   },
   "AZMC": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 5
   },
   "AZSJ": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 3
   },
   "AZUA": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 2
   },
@@ -1503,7 +1493,8 @@
    "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3,
-   "pediatric_transplant_faster": 2,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "CACL": {
@@ -1512,10 +1503,10 @@
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 5,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 5
   },
   "CACS": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
@@ -1525,32 +1516,31 @@
    "adult_waitlist_survival": 4
   },
   "CALL": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 5
+   "adult_waitlist_survival": 3
   },
   "CAMB": {
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
-  },
-  "CAPC": {
-   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
+  "CAPC": {
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 3,
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 5
+  },
   "CAPM": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
-  "CARC": {
-   "adult_graft_survival": 2
-  },
   "CASD": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "CASF": {
    "adult_graft_survival": 3,
@@ -1565,8 +1555,8 @@
    "adult_waitlist_survival": 5
   },
   "CASU": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 5
   },
   "CAUC": {
@@ -1583,7 +1573,7 @@
    "adult_waitlist_survival": 3
   },
   "COCH": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 4,
@@ -1592,12 +1582,12 @@
   "COPM": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "COSL": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 1
   },
   "COUC": {
    "adult_graft_survival": 2,
@@ -1608,10 +1598,10 @@
   "CTHH": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "CTYN": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 3,
@@ -1619,17 +1609,17 @@
    "pediatric_waitlist_survival": 4
   },
   "DCGU": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 2,
+   "adult_waitlist_survival": 1,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 2
   },
   "DCGW": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "DEAI": {
    "pediatric_graft_survival": 4,
@@ -1637,34 +1627,33 @@
    "pediatric_waitlist_survival": 4
   },
   "FLBC": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "FLCC": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "FLFH": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 5,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 2
   },
   "FLJM": {
    "adult_graft_survival": 1,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 1
   },
   "FLLM": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 4,
+   "adult_graft_survival": 1,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 5
   },
   "FLSL": {
@@ -1679,48 +1668,45 @@
   },
   "FLUF": {
    "adult_graft_survival": 5,
-   "adult_transplant_faster": 5,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 5
   },
   "GAEH": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 1,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
+   "pediatric_graft_survival": 2,
+   "pediatric_transplant_faster": 4,
+   "pediatric_waitlist_survival": 3
   },
   "GAEM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "GAPH": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3
   },
   "HIQM": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "IAIV": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 1,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 2
+   "adult_waitlist_survival": 2
   },
   "ILCM": {
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 3
   },
   "ILLU": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2
   },
@@ -1730,27 +1716,27 @@
    "adult_waitlist_survival": 5
   },
   "ILPL": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "ILUC": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 1,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "ILUI": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "INIM": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
@@ -1763,7 +1749,7 @@
   "KYJH": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 2,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
@@ -1774,35 +1760,35 @@
   },
   "LACH": {
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 3
   },
   "LAOF": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "LATU": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "LAWK": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "MABI": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 5,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 5
   },
   "MACH": {
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_graft_survival": 2,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 2
   },
   "MALC": {
@@ -1811,27 +1797,27 @@
    "adult_waitlist_survival": 5
   },
   "MAMG": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2,
    "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 4
   },
   "MANM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "MAUM": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "MDJH": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 3,
+   "adult_waitlist_survival": 1,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 3
   },
@@ -1842,32 +1828,32 @@
   },
   "MIBH": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 5
   },
   "MICH": {
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "MIHF": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 3
   },
   "MIUM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 3
+   "pediatric_transplant_faster": 5,
+   "pediatric_waitlist_survival": 4
   },
   "MNMC": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 3,
+   "adult_waitlist_survival": 5,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
@@ -1876,21 +1862,21 @@
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 5,
-   "pediatric_waitlist_survival": 3
+   "pediatric_transplant_faster": 4,
+   "pediatric_waitlist_survival": 4
   },
   "MOBH": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 5,
+   "adult_waitlist_survival": 4
   },
   "MOCG": {
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "MOCH": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
@@ -1902,19 +1888,19 @@
    "pediatric_waitlist_survival": 4
   },
   "MOLH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 5
+   "adult_waitlist_survival": 4
   },
   "MOSL": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "MSUM": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "NCCM": {
    "adult_graft_survival": 4,
@@ -1925,41 +1911,41 @@
    "pediatric_waitlist_survival": 4
   },
   "NCDU": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 5,
-   "pediatric_transplant_faster": 4,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 5,
    "pediatric_waitlist_survival": 4
   },
   "NCMH": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3
   },
   "NEUN": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 2
   },
   "NJLL": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 3
   },
   "NJUH": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 5
   },
   "NYCP": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 3,
+   "adult_waitlist_survival": 5,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
@@ -1970,14 +1956,14 @@
   },
   "NYMA": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 5,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 4,
+   "pediatric_waitlist_survival": 3
   },
   "NYMS": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 4,
@@ -1987,54 +1973,55 @@
   "NYNS": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "NYNY": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "NYUC": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 4
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 3
   },
   "NYWC": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
-   "pediatric_transplant_faster": 2,
+   "adult_waitlist_survival": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "OHCC": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "OHCH": {
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "OHCM": {
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 2,
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 2,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "OHOU": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 3
   },
@@ -2045,46 +2032,46 @@
   },
   "OHUH": {
    "adult_graft_survival": 5,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
-  },
-  "OKBC": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 5,
    "adult_waitlist_survival": 5
   },
-  "OKMD": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
-  },
-  "ORUO": {
+  "OKBC": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 5
   },
+  "OKMD": {
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 4
+  },
+  "ORUO": {
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 4
+  },
   "ORVA": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "PAAE": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "PAAG": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 4
   },
   "PACH": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 2,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 4
   },
   "PACP": {
    "pediatric_graft_survival": 2,
@@ -2098,29 +2085,27 @@
   },
   "PAHE": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 5
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3
   },
   "PALV": {
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_transplant_faster": 5,
+   "adult_waitlist_survival": 4
   },
   "PAPT": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "adult_waitlist_survival": 3
   },
   "PATJ": {
    "adult_graft_survival": 1,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 1
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 2
   },
   "PATU": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 1
   },
   "PAUP": {
    "adult_graft_survival": 4,
@@ -2130,70 +2115,72 @@
    "pediatric_waitlist_survival": 3
   },
   "PAVA": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "PRSJ": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 1,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 3,
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 3
+  },
+  "SCCH": {
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "SCMU": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
-  "SDMK": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 2,
+  "SCPG": {
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "TNLB": {
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 5,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
   },
   "TNMH": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 5,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 3
   },
   "TNVU": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 5,
+   "adult_waitlist_survival": 1,
+   "pediatric_graft_survival": 3,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 4
   },
   "TXAS": {
    "adult_graft_survival": 2,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2
   },
   "TXBC": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "TXCM": {
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 2,
+   "pediatric_graft_survival": 2,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 2
   },
   "TXHD": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 5
   },
@@ -2201,30 +2188,26 @@
    "adult_graft_survival": 4,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "TXHI": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 4
   },
   "TXHS": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 2
+  },
+  "TXMC": {
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
-  "TXJS": {
-   "adult_graft_survival": 2
-  },
-  "TXMC": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
-  },
   "TXMH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
@@ -2235,69 +2218,69 @@
   },
   "TXTC": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 5
   },
   "TXTX": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 4,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 5,
    "adult_waitlist_survival": 2
   },
   "TXUC": {
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 3
   },
   "TXVA": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 5
   },
   "UTLD": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 4
   },
   "UTMC": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "UTPC": {
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 2
   },
   "VAMC": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "VAUV": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 3,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 1,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "WACH": {
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 2,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 4
   },
   "WASM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 4
   },
   "WAUW": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "WICH": {
    "adult_transplant_faster": 3,
@@ -2309,9 +2292,7 @@
   "WISE": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "WISL": {
    "adult_graft_survival": 5,
@@ -2319,38 +2300,40 @@
    "adult_waitlist_survival": 4
   },
   "WIUW": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 4
   }
  },
  "heart": {
   "ALCH": {
-   "pediatric_graft_survival": 3,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 2
   },
   "ALUA": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "ARBH": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "ARCH": {
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "AZCH": {
    "adult_graft_survival": 3,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 5,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 4
   },
@@ -2371,26 +2354,26 @@
   },
   "CACH": {
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "CACL": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 1,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "pediatric_graft_survival": 3,
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 2
   },
   "CACS": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
   "CALL": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 5,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 2
@@ -2409,21 +2392,21 @@
    "pediatric_waitlist_survival": 4
   },
   "CAPM": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "CASD": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 4,
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 3
   },
   "CASF": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "CASG": {
    "adult_graft_survival": 4,
@@ -2432,23 +2415,23 @@
   },
   "CASH": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2
   },
   "CASU": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 1,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "CAUC": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_transplant_faster": 4,
+   "pediatric_waitlist_survival": 2
   },
   "CAUH": {
    "adult_graft_survival": 2,
@@ -2457,21 +2440,21 @@
   },
   "COCH": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 5,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 5
   },
   "COUC": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "CTHH": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 4
   },
   "CTYN": {
    "adult_graft_survival": 2,
@@ -2484,52 +2467,50 @@
   "DCCH": {
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "DCWH": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "DEAI": {
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 1,
-   "pediatric_waitlist_survival": 4
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 3
   },
   "FLAC": {
-   "adult_graft_survival": 2,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 2
   },
   "FLCC": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
   "FLFH": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "FLJD": {
-   "adult_graft_survival": 2,
-   "pediatric_graft_survival": 2,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 2
   },
   "FLJM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 3,
+   "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 3
   },
   "FLLM": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "FLMR": {
    "adult_graft_survival": 1,
@@ -2537,21 +2518,21 @@
    "adult_waitlist_survival": 5
   },
   "FLSL": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "FLTG": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "FLUF": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 2,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "GAEH": {
@@ -2560,41 +2541,42 @@
    "pediatric_waitlist_survival": 3
   },
   "GAEM": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
   "GAPH": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "IAIV": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 5,
-   "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
-  },
-  "ILCH": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
-   "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 4
-  },
-  "ILCM": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
-  "ILLU": {
-   "adult_graft_survival": 2,
+  "ILCH": {
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 4
+  },
+  "ILCM": {
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 1,
+   "adult_waitlist_survival": 4,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 2
+  },
+  "ILLU": {
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 1,
    "adult_waitlist_survival": 5,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
@@ -2605,74 +2587,73 @@
    "adult_waitlist_survival": 5
   },
   "ILSF": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 1,
+   "adult_waitlist_survival": 1
   },
   "ILUC": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 3
+  },
+  "INIM": {
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 1,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
-  "INIM": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
-  },
   "INLH": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "INSV": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "KSUK": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "KYJH": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "KYKC": {
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 2,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 5
   },
   "KYUK": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_graft_survival": 1,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3
   },
   "LAOF": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "LATU": {
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3
   },
   "MABI": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "MACH": {
    "adult_graft_survival": 4,
@@ -2680,20 +2661,20 @@
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 3
   },
   "MAMG": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 3
   },
   "MANM": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "MAPB": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
@@ -2711,6 +2692,8 @@
    "adult_waitlist_survival": 2
   },
   "MICH": {
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
@@ -2721,48 +2704,48 @@
    "adult_waitlist_survival": 3
   },
   "MISH": {
-   "adult_graft_survival": 5,
-   "adult_transplant_faster": 3,
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "MIUM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 1,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 3
+   "adult_waitlist_survival": 2,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 4
   },
   "MNAN": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3
   },
   "MNCM": {
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 1
+   "pediatric_waitlist_survival": 2
   },
   "MNMC": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 5,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "MNUM": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 4
   },
   "MOBH": {
    "adult_graft_survival": 5,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 2
   },
   "MOCG": {
    "adult_graft_survival": 3,
@@ -2770,21 +2753,20 @@
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "MOCH": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 2
   },
   "MOCM": {
-   "adult_graft_survival": 3,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 5
+   "pediatric_waitlist_survival": 4
   },
   "MOLH": {
    "adult_graft_survival": 5,
@@ -2799,20 +2781,20 @@
    "pediatric_waitlist_survival": 3
   },
   "NCBG": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "NCCM": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 4
   },
   "NCDU": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
@@ -2820,43 +2802,42 @@
    "pediatric_waitlist_survival": 2
   },
   "NCMH": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 1,
-   "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 1,
-   "pediatric_waitlist_survival": 2
+   "adult_waitlist_survival": 2,
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 3
   },
   "NECH": {
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 3
   },
   "NEUN": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "NJBI": {
-   "adult_graft_survival": 1,
-   "adult_transplant_faster": 2,
+   "adult_graft_survival": 2,
+   "adult_transplant_faster": 1,
    "adult_waitlist_survival": 3
   },
   "NJRW": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "NYCC": {
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
   },
   "NYCP": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 3
   },
   "NYFL": {
    "adult_graft_survival": 1,
@@ -2864,57 +2845,57 @@
    "adult_waitlist_survival": 5
   },
   "NYMA": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "NYMS": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "NYNS": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 5
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 4
   },
   "NYNY": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 5
   },
   "NYUC": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 3,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 4
   },
   "NYWC": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 4
   },
   "OHCC": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 2,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "OHCH": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 2,
+   "pediatric_graft_survival": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "OHCM": {
@@ -2923,36 +2904,37 @@
    "adult_waitlist_survival": 2,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 4
   },
   "OHOU": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "OHTC": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "OHUC": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 1,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
   "OHUH": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "OKBC": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "OKCM": {
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 1
   },
   "ORSV": {
    "adult_graft_survival": 3,
@@ -2960,22 +2942,22 @@
    "adult_waitlist_survival": 3
   },
   "ORUO": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 2
   },
   "PAAG": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 5
+   "adult_waitlist_survival": 4
   },
   "PACH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "pediatric_waitlist_survival": 2
   },
   "PACP": {
    "adult_graft_survival": 3,
@@ -2990,8 +2972,8 @@
   },
   "PAPT": {
    "adult_graft_survival": 5,
-   "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 2
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 1
   },
   "PATJ": {
    "adult_graft_survival": 2,
@@ -3000,7 +2982,7 @@
   },
   "PATU": {
    "adult_graft_survival": 2,
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "PAUP": {
@@ -3009,15 +2991,15 @@
    "adult_waitlist_survival": 5
   },
   "PRCC": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "SCCH": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
@@ -3027,25 +3009,25 @@
    "adult_waitlist_survival": 4
   },
   "TNBM": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "TNLB": {
    "pediatric_graft_survival": 2,
-   "pediatric_transplant_faster": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "TNST": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 5,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 5
   },
   "TNVU": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 5,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 2,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
   },
@@ -3053,21 +3035,22 @@
    "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 5
   },
   "TXCT": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "TXDL": {
-   "adult_transplant_faster": 2,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 3
   },
   "TXHD": {
    "adult_graft_survival": 3,
@@ -3077,53 +3060,53 @@
   "TXHH": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 5,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 1,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "TXHI": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "TXHS": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "TXJS": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 2
   },
   "TXMH": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
+   "adult_graft_survival": 5,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 1
   },
   "TXSP": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
   "TXSW": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "TXTC": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 2,
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 5,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 5
   },
   "TXTX": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "TXVA": {
    "adult_graft_survival": 3,
@@ -3142,7 +3125,7 @@
   },
   "UTPC": {
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
   },
   "VAFH": {
@@ -3161,7 +3144,7 @@
    "adult_waitlist_survival": 3
   },
   "VANG": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3
   },
@@ -3171,23 +3154,23 @@
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 5
+   "pediatric_waitlist_survival": 4
   },
   "WACH": {
    "adult_transplant_faster": 1,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 2
   },
   "WASH": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
   "WAUW": {
    "adult_graft_survival": 2,
-   "adult_transplant_faster": 5,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "WICH": {
@@ -3195,11 +3178,11 @@
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 2,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 5
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 4
   },
   "WISE": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2
   },
@@ -3210,67 +3193,65 @@
   },
   "WIUW": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 4,
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "WVWU": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   }
  },
  "lung": {
   "ALUA": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 2
   },
   "AZMC": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "AZSJ": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "AZUA": {
    "adult_graft_survival": 1,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
-  },
-  "CACS": {
-   "adult_graft_survival": 4,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
+  "CACS": {
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 2
+  },
   "CAPC": {
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 3
   },
   "CASD": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "adult_waitlist_survival": 5,
+   "pediatric_graft_survival": 4
   },
   "CASF": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 5,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 5
   },
   "CASU": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
@@ -3287,22 +3268,22 @@
   "COUC": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4
   },
   "FLFH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3
   },
   "FLJM": {
    "adult_graft_survival": 2,
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_transplant_faster": 5,
+   "adult_waitlist_survival": 5
   },
   "FLSL": {
    "adult_graft_survival": 5,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2
   },
   "FLTG": {
@@ -3311,12 +3292,12 @@
    "adult_waitlist_survival": 2
   },
   "FLUF": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 5,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "GAEM": {
    "adult_graft_survival": 2,
@@ -3324,14 +3305,14 @@
    "adult_waitlist_survival": 4
   },
   "IAIV": {
-   "adult_graft_survival": 5,
-   "adult_transplant_faster": 1,
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "ILLU": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_transplant_faster": 1,
+   "adult_waitlist_survival": 2
   },
   "ILNM": {
    "adult_graft_survival": 3,
@@ -3346,55 +3327,56 @@
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "INIM": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "KYJH": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "KYUK": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 2,
+   "adult_graft_survival": 1,
+   "adult_transplant_faster": 1,
    "adult_waitlist_survival": 4
   },
   "LAOF": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 2
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3
   },
   "MACH": {
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 4
   },
   "MAMG": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "MAPB": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 3,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 1
   },
   "MDJH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "MDUM": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "MIHF": {
    "adult_graft_survival": 3,
@@ -3402,50 +3384,50 @@
    "adult_waitlist_survival": 3
   },
   "MISH": {
-   "adult_graft_survival": 5,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "MIUM": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 1,
+   "adult_graft_survival": 2,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 2
   },
   "MNMC": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "MNUM": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 2
   },
   "MOBH": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "MOCH": {
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "NCDU": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "NCMH": {
    "adult_graft_survival": 1,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_transplant_faster": 1,
-   "pediatric_waitlist_survival": 2
+   "pediatric_waitlist_survival": 3
   },
   "NEUN": {
    "adult_graft_survival": 1,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "NJBI": {
@@ -3455,13 +3437,13 @@
   },
   "NYCP": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 5,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "NYMA": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 5
   },
@@ -3472,26 +3454,27 @@
   },
   "NYNS": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 4
   },
   "NYUC": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "OHCC": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "OHCH": {
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "OHCM": {
@@ -3507,22 +3490,24 @@
    "adult_waitlist_survival": 3
   },
   "OHUH": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 5,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "OKBC": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "PACH": {
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 2
   },
   "PACP": {
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
@@ -3530,33 +3515,34 @@
   },
   "PAPT": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 1
   },
   "PATJ": {
+   "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "PATU": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 1
   },
   "PAUP": {
-   "adult_graft_survival": 3,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "SCMU": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4
   },
   "TNVU": {
    "adult_graft_survival": 5,
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "TXBC": {
    "adult_graft_survival": 3,
@@ -3565,8 +3551,8 @@
   },
   "TXHH": {
    "adult_graft_survival": 3,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_transplant_faster": 1,
+   "adult_waitlist_survival": 3
   },
   "TXHI": {
    "adult_graft_survival": 2,
@@ -3576,11 +3562,11 @@
   "TXHS": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "TXMH": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 2
   },
   "TXSP": {
@@ -3596,36 +3582,34 @@
   "TXTX": {
    "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "UTMC": {
-   "adult_graft_survival": 1,
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_graft_survival": 2,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 4
   },
   "VAFH": {
-   "adult_graft_survival": 3,
-   "adult_transplant_faster": 2,
+   "adult_graft_survival": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 5,
-   "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
+   "pediatric_graft_survival": 4
   },
   "VAMC": {
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_transplant_faster": 1,
+   "adult_waitlist_survival": 4
   },
   "VAUV": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 5
   },
   "WAUW": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 1,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 5,
+   "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 4,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "WISE": {
@@ -3634,9 +3618,9 @@
    "adult_waitlist_survival": 2
   },
   "WIUW": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 5,
    "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
@@ -3644,15 +3628,15 @@
  },
  "pancreas": {
   "ALUA": {
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3
   },
   "ARUA": {
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "AZGS": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "AZMC": {
@@ -3669,10 +3653,10 @@
   },
   "CAGH": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "CAIM": {
-   "adult_transplant_faster": 1,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "CALL": {
@@ -3680,8 +3664,10 @@
    "adult_waitlist_survival": 4
   },
   "CAPC": {
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "CAPM": {
    "adult_transplant_faster": 4,
@@ -3689,18 +3675,14 @@
   },
   "CASF": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "CASH": {
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 5
-  },
-  "CASM": {
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_transplant_faster": 1,
+   "adult_waitlist_survival": 4
   },
   "CASU": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 1,
    "adult_waitlist_survival": 4
   },
   "CAUC": {
@@ -3709,32 +3691,32 @@
   },
   "CAUH": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 5
+   "adult_waitlist_survival": 3
   },
   "COUC": {
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "CTYN": {
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3
   },
   "DCGU": {
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "adult_waitlist_survival": 3,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "FLFH": {
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "FLJM": {
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "FLSL": {
-   "adult_transplant_faster": 1,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 2
   },
   "FLTG": {
@@ -3747,15 +3729,15 @@
   },
   "GAEM": {
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "GAMC": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "GAPH": {
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 2
   },
   "IAIV": {
    "adult_transplant_faster": 2,
@@ -3766,22 +3748,22 @@
    "adult_waitlist_survival": 4
   },
   "ILNM": {
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 5
   },
   "ILPL": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "ILSF": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "ILUC": {
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 5,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
+   "pediatric_transplant_faster": 3,
+   "pediatric_waitlist_survival": 3
   },
   "ILUI": {
    "adult_transplant_faster": 5,
@@ -3789,12 +3771,12 @@
   },
   "INIM": {
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3,
+   "adult_waitlist_survival": 4,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "KSUK": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "KYJH": {
@@ -3803,19 +3785,19 @@
   },
   "LAOF": {
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "LATU": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "LAWK": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "MABI": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "MAMG": {
    "adult_transplant_faster": 1,
@@ -3823,22 +3805,22 @@
   },
   "MAPB": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "MDJH": {
-   "adult_transplant_faster": 4,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 3
   },
   "MDUM": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "MIHF": {
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 1,
    "adult_waitlist_survival": 2
   },
   "MIUM": {
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "MNMC": {
@@ -3847,55 +3829,55 @@
   },
   "MNUM": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2,
-   "pediatric_transplant_faster": 4,
+   "adult_waitlist_survival": 3,
+   "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "MOBH": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 2
   },
   "MORH": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "NCBG": {
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3,
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "NCDU": {
-   "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 1
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 2
   },
   "NCEC": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 2
   },
   "NCMH": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "NEUN": {
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "NJHK": {
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 2
   },
   "NJLL": {
    "adult_transplant_faster": 2,
    "adult_waitlist_survival": 3
   },
   "NJRW": {
-   "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 1
+   "adult_transplant_faster": 5,
+   "adult_waitlist_survival": 4
   },
   "NJSB": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "NMPH": {
    "adult_transplant_faster": 2,
@@ -3903,7 +3885,7 @@
   },
   "NVUM": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "NYAM": {
    "adult_transplant_faster": 2,
@@ -3918,32 +3900,32 @@
    "adult_waitlist_survival": 2
   },
   "NYFL": {
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_transplant_faster": 2,
+   "adult_waitlist_survival": 3
   },
   "NYMA": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "NYMS": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "NYNY": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "NYUC": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "NYUM": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "OHCC": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 1
+   "adult_waitlist_survival": 3
   },
   "OHCO": {
    "adult_transplant_faster": 4,
@@ -3955,10 +3937,10 @@
   },
   "OHUC": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 2
   },
   "OHUH": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 4
   },
   "OKBC": {
@@ -3967,7 +3949,7 @@
   },
   "OKMD": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "ORUO": {
    "adult_transplant_faster": 3,
@@ -3975,7 +3957,7 @@
   },
   "PAAE": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "PAAG": {
    "adult_transplant_faster": 4,
@@ -3998,12 +3980,12 @@
    "adult_waitlist_survival": 2
   },
   "PAUP": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "PRSJ": {
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "SCMU": {
    "adult_transplant_faster": 2,
@@ -4011,28 +3993,28 @@
   },
   "SDMK": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 4
   },
   "TNMH": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 2
   },
   "TNVU": {
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3,
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 5,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 3
   },
   "TXAS": {
-   "adult_transplant_faster": 2,
+   "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4
   },
   "TXHD": {
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "TXHS": {
-   "adult_transplant_faster": 5,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 2
   },
   "TXJS": {
@@ -4041,11 +4023,11 @@
   },
   "TXMC": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "TXMH": {
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 1
   },
   "TXSW": {
    "adult_transplant_faster": 4,
@@ -4053,31 +4035,31 @@
   },
   "TXTX": {
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 5
   },
   "UTLD": {
    "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "UTMC": {
-   "adult_transplant_faster": 1,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 5
   },
   "VAFH": {
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "VAMC": {
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 1
   },
   "VANG": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 2
+   "adult_waitlist_survival": 3
   },
   "VAUV": {
    "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 3
+   "adult_waitlist_survival": 4
   },
   "WASM": {
    "adult_transplant_faster": 3,
@@ -4092,7 +4074,7 @@
    "adult_waitlist_survival": 4
   },
   "WISE": {
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 4
   },
   "WISL": {
@@ -4101,11 +4083,13 @@
   },
   "WIUW": {
    "adult_transplant_faster": 5,
-   "adult_waitlist_survival": 5
+   "adult_waitlist_survival": 4
   }
  },
  "intestine": {
   "CAPC": {
+   "adult_transplant_faster": 3,
+   "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
@@ -4114,25 +4098,26 @@
    "adult_graft_survival": 4
   },
   "CAUC": {
-   "adult_graft_survival": 2,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 4,
+   "adult_waitlist_survival": 5,
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
   "DCGU": {
-   "adult_graft_survival": 4,
+   "adult_graft_survival": 3,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 2,
+   "adult_waitlist_survival": 1,
    "pediatric_graft_survival": 5,
    "pediatric_transplant_faster": 3,
    "pediatric_waitlist_survival": 4
   },
   "FLJM": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3,
-   "pediatric_graft_survival": 3,
+   "pediatric_graft_survival": 4,
    "pediatric_transplant_faster": 4,
    "pediatric_waitlist_survival": 3
   },
@@ -4143,7 +4128,7 @@
   "ILUI": {
    "adult_graft_survival": 2,
    "adult_transplant_faster": 4,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "INIM": {
    "adult_graft_survival": 3,
@@ -4155,36 +4140,36 @@
   },
   "MACH": {
    "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "MIHF": {
    "adult_graft_survival": 4,
    "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4
+   "adult_waitlist_survival": 3
   },
   "NCDU": {
    "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_transplant_faster": 4,
    "adult_waitlist_survival": 3,
    "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
+   "pediatric_transplant_faster": 1,
    "pediatric_waitlist_survival": 4
   },
   "NEUN": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
+   "adult_graft_survival": 3,
+   "adult_transplant_faster": 2,
    "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 3,
+   "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 1
+   "pediatric_waitlist_survival": 2
   },
   "NYCP": {
-   "adult_graft_survival": 1,
+   "adult_graft_survival": 2,
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 4,
+   "pediatric_graft_survival": 2,
    "pediatric_transplant_faster": 4,
-   "pediatric_waitlist_survival": 4
+   "pediatric_waitlist_survival": 3
   },
   "NYMS": {
    "adult_graft_survival": 2,
@@ -4199,39 +4184,29 @@
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
    "pediatric_graft_survival": 3,
-   "pediatric_transplant_faster": 3,
+   "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 3
   },
   "OHCM": {
    "adult_transplant_faster": 3,
    "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
-  },
-  "PACH": {
-   "adult_graft_survival": 4,
-   "adult_transplant_faster": 3,
-   "adult_waitlist_survival": 4,
-   "pediatric_graft_survival": 4,
-   "pediatric_transplant_faster": 2,
-   "pediatric_waitlist_survival": 3
-  },
-  "PAPT": {
-   "adult_graft_survival": 2,
-   "adult_transplant_faster": 1,
-   "adult_waitlist_survival": 2,
-   "pediatric_graft_survival": 2,
-   "pediatric_transplant_faster": 3,
-   "pediatric_waitlist_survival": 3
-  },
-  "WACH": {
+   "pediatric_graft_survival": 3,
    "pediatric_transplant_faster": 2,
    "pediatric_waitlist_survival": 4
   },
-  "WAUW": {
-   "adult_transplant_faster": 2,
-   "adult_waitlist_survival": 4
+  "PACH": {
+   "adult_graft_survival": 4,
+   "adult_transplant_faster": 4,
+   "adult_waitlist_survival": 4,
+   "pediatric_graft_survival": 5,
+   "pediatric_transplant_faster": 2,
+   "pediatric_waitlist_survival": 4
+  },
+  "PAPT": {
+   "adult_graft_survival": 1,
+   "adult_transplant_faster": 1,
+   "adult_waitlist_survival": 2,
+   "pediatric_graft_survival": 3
   }
  }
 }

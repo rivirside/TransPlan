@@ -1,562 +1,556 @@
 {
   "_meta": {
-    "source": "SRTR PSR Table B7, release 2511 (srtr.hrsa.gov)",
+    "source": "SRTR PSR Table B7, release 2605 (srtr.hrsa.gov)",
     "fields": "12-month observed rates (%): transplant_rate=SAL_TOTTX_C12, waitlist_death_rate=SAL_WLDIED_C12, delisting_rate=sum(REMDET,REMREC,REFTX)",
-    "fetchedAt": "2026-06-10T04:56:00Z"
+    "fetchedAt": "2026-11-30T16:42:36Z"
   },
   "kidney": {
     "centers": {
       "ALCH": {
-        "transplant_rate": 68.1818,
-        "waitlist_death_rate": 4.5455,
+        "transplant_rate": 65.2174,
+        "waitlist_death_rate": 4.3478,
         "delisting_rate": 0.0,
-        "n": 22
-      },
-      "ALUA": {
-        "transplant_rate": 34.3313,
-        "waitlist_death_rate": 1.7964,
-        "delisting_rate": 3.5928,
-        "n": 501
-      },
-      "ALVA": {
-        "transplant_rate": 21.7391,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 4.3478,
         "n": 23
       },
+      "ALUA": {
+        "transplant_rate": 33.9246,
+        "waitlist_death_rate": 1.5521,
+        "delisting_rate": 2.439,
+        "n": 451
+      },
+      "ALVA": {
+        "transplant_rate": 11.1111,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 11.1111,
+        "n": 18
+      },
       "ARCH": {
-        "transplant_rate": 40.0,
+        "transplant_rate": 50.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 5
+        "n": 4
       },
       "ARUA": {
-        "transplant_rate": 74.0,
-        "waitlist_death_rate": 1.0,
-        "delisting_rate": 3.5,
-        "n": 200
+        "transplant_rate": 61.0329,
+        "waitlist_death_rate": 1.4085,
+        "delisting_rate": 3.7559,
+        "n": 213
       },
       "AZCH": {
-        "transplant_rate": 45.4545,
+        "transplant_rate": 52.9412,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 11
+        "n": 17
       },
       "AZGS": {
-        "transplant_rate": 33.0144,
-        "waitlist_death_rate": 0.4785,
-        "delisting_rate": 2.8708,
-        "n": 209
+        "transplant_rate": 26.7677,
+        "waitlist_death_rate": 1.0101,
+        "delisting_rate": 4.5455,
+        "n": 198
       },
       "AZMC": {
-        "transplant_rate": 62.6062,
-        "waitlist_death_rate": 0.8499,
-        "delisting_rate": 0.1416,
-        "n": 706
+        "transplant_rate": 55.0062,
+        "waitlist_death_rate": 0.9889,
+        "delisting_rate": 0.1236,
+        "n": 809
       },
       "AZSJ": {
-        "transplant_rate": 43.0233,
+        "transplant_rate": 47.619,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 2.3256,
-        "n": 86
+        "delisting_rate": 2.381,
+        "n": 84
       },
       "AZUA": {
-        "transplant_rate": 38.0,
-        "waitlist_death_rate": 0.6667,
-        "delisting_rate": 6.0,
-        "n": 150
+        "transplant_rate": 26.7606,
+        "waitlist_death_rate": 1.4085,
+        "delisting_rate": 7.0423,
+        "n": 142
       },
       "CACH": {
-        "transplant_rate": 40.0,
+        "transplant_rate": 28.5714,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 15
-      },
-      "CACL": {
-        "transplant_rate": 51.7241,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 29
-      },
-      "CACS": {
-        "transplant_rate": 31.8702,
-        "waitlist_death_rate": 2.2901,
-        "delisting_rate": 1.145,
-        "n": 524
-      },
-      "CAGH": {
-        "transplant_rate": 13.9241,
-        "waitlist_death_rate": 1.2658,
-        "delisting_rate": 0.6329,
-        "n": 158
-      },
-      "CAIM": {
-        "transplant_rate": 33.0645,
-        "waitlist_death_rate": 2.8226,
-        "delisting_rate": 0.4032,
-        "n": 248
-      },
-      "CALA": {
-        "transplant_rate": 9.5238,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 63
-      },
-      "CALL": {
-        "transplant_rate": 16.5425,
-        "waitlist_death_rate": 2.3845,
-        "delisting_rate": 1.6393,
-        "n": 671
-      },
-      "CAMB": {
-        "transplant_rate": 33.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 15
-      },
-      "CAPC": {
-        "transplant_rate": 31.8182,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 44
-      },
-      "CAPM": {
-        "transplant_rate": 18.3417,
-        "waitlist_death_rate": 3.5176,
-        "delisting_rate": 1.2563,
-        "n": 398
-      },
-      "CARC": {
-        "transplant_rate": 5.8824,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 34
-      },
-      "CASD": {
-        "transplant_rate": 40.6542,
-        "waitlist_death_rate": 0.9346,
-        "delisting_rate": 0.9346,
-        "n": 214
-      },
-      "CASF": {
-        "transplant_rate": 14.71,
-        "waitlist_death_rate": 2.2631,
-        "delisting_rate": 0.4243,
-        "n": 707
-      },
-      "CASH": {
-        "transplant_rate": 21.0843,
-        "waitlist_death_rate": 1.2048,
-        "delisting_rate": 0.0,
-        "n": 166
-      },
-      "CASJ": {
-        "transplant_rate": 50.0,
-        "waitlist_death_rate": 1.0,
-        "delisting_rate": 2.0,
-        "n": 100
-      },
-      "CASM": {
-        "transplant_rate": 21.9118,
-        "waitlist_death_rate": 1.3235,
-        "delisting_rate": 0.4412,
-        "n": 680
-      },
-      "CASU": {
-        "transplant_rate": 9.9217,
-        "waitlist_death_rate": 2.3499,
-        "delisting_rate": 0.0,
-        "n": 383
-      },
-      "CAUC": {
-        "transplant_rate": 28.8496,
-        "waitlist_death_rate": 2.1239,
-        "delisting_rate": 2.1239,
-        "n": 565
-      },
-      "CAUH": {
-        "transplant_rate": 20.5357,
-        "waitlist_death_rate": 4.6429,
-        "delisting_rate": 2.3214,
-        "n": 560
-      },
-      "COCH": {
-        "transplant_rate": 60.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 25
-      },
-      "COPM": {
-        "transplant_rate": 37.0732,
-        "waitlist_death_rate": 2.439,
-        "delisting_rate": 2.9268,
-        "n": 205
-      },
-      "COSL": {
-        "transplant_rate": 30.2326,
-        "waitlist_death_rate": 1.1628,
-        "delisting_rate": 2.3256,
-        "n": 86
-      },
-      "COUC": {
-        "transplant_rate": 45.9384,
-        "waitlist_death_rate": 1.1204,
-        "delisting_rate": 1.4006,
-        "n": 357
-      },
-      "CTHH": {
-        "transplant_rate": 48.1481,
-        "waitlist_death_rate": 2.4691,
-        "delisting_rate": 1.8519,
-        "n": 162
-      },
-      "CTYN": {
-        "transplant_rate": 28.7356,
-        "waitlist_death_rate": 2.682,
-        "delisting_rate": 0.0,
-        "n": 261
-      },
-      "DCCH": {
-        "transplant_rate": 52.381,
-        "waitlist_death_rate": 4.7619,
         "delisting_rate": 0.0,
         "n": 21
       },
-      "DCGU": {
-        "transplant_rate": 43.2,
-        "waitlist_death_rate": 2.4,
-        "delisting_rate": 1.0667,
-        "n": 375
-      },
-      "DCGW": {
-        "transplant_rate": 44.8276,
-        "waitlist_death_rate": 3.4483,
-        "delisting_rate": 2.2989,
-        "n": 87
-      },
-      "DCWR": {
-        "transplant_rate": 58.4906,
+      "CACL": {
+        "transplant_rate": 42.8571,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 53
+        "n": 28
       },
-      "DEAI": {
-        "transplant_rate": 58.3333,
-        "waitlist_death_rate": 16.6667,
+      "CACS": {
+        "transplant_rate": 31.4233,
+        "waitlist_death_rate": 1.8484,
+        "delisting_rate": 0.7394,
+        "n": 541
+      },
+      "CAGH": {
+        "transplant_rate": 15.0376,
+        "waitlist_death_rate": 1.5038,
         "delisting_rate": 0.0,
-        "n": 12
+        "n": 133
       },
-      "DECC": {
-        "transplant_rate": 36.5385,
+      "CAIM": {
+        "transplant_rate": 39.207,
+        "waitlist_death_rate": 0.8811,
+        "delisting_rate": 0.0,
+        "n": 227
+      },
+      "CALA": {
+        "transplant_rate": 16.0494,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 52
-      },
-      "FLCC": {
-        "transplant_rate": 30.2405,
-        "waitlist_death_rate": 2.0619,
-        "delisting_rate": 2.0619,
-        "n": 291
-      },
-      "FLFH": {
-        "transplant_rate": 30.0654,
-        "waitlist_death_rate": 1.3072,
-        "delisting_rate": 0.9804,
-        "n": 306
-      },
-      "FLHM": {
-        "transplant_rate": 20.0,
-        "waitlist_death_rate": 2.2222,
-        "delisting_rate": 11.1111,
-        "n": 45
-      },
-      "FLJM": {
-        "transplant_rate": 49.5292,
-        "waitlist_death_rate": 1.5066,
-        "delisting_rate": 4.5198,
-        "n": 531
-      },
-      "FLLM": {
-        "transplant_rate": 25.7235,
-        "waitlist_death_rate": 2.5723,
-        "delisting_rate": 6.4309,
-        "n": 311
-      },
-      "FLMR": {
-        "transplant_rate": 51.4493,
-        "waitlist_death_rate": 2.1739,
-        "delisting_rate": 1.4493,
-        "n": 276
-      },
-      "FLSH": {
-        "transplant_rate": 12.3457,
-        "waitlist_death_rate": 1.2346,
         "delisting_rate": 0.0,
         "n": 81
       },
-      "FLSL": {
-        "transplant_rate": 37.8819,
-        "waitlist_death_rate": 1.4257,
-        "delisting_rate": 2.8513,
-        "n": 491
+      "CALL": {
+        "transplant_rate": 16.4706,
+        "waitlist_death_rate": 2.2059,
+        "delisting_rate": 1.6176,
+        "n": 680
       },
-      "FLTG": {
-        "transplant_rate": 54.0299,
-        "waitlist_death_rate": 1.4925,
-        "delisting_rate": 1.0448,
-        "n": 670
-      },
-      "FLUF": {
-        "transplant_rate": 56.1688,
-        "waitlist_death_rate": 0.3247,
-        "delisting_rate": 3.2468,
-        "n": 308
-      },
-      "GAEH": {
-        "transplant_rate": 38.2353,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 34
-      },
-      "GAEM": {
-        "transplant_rate": 25.3968,
-        "waitlist_death_rate": 2.1164,
-        "delisting_rate": 2.2928,
-        "n": 567
-      },
-      "GAMC": {
-        "transplant_rate": 31.7972,
-        "waitlist_death_rate": 2.765,
-        "delisting_rate": 1.8433,
-        "n": 217
-      },
-      "GAPH": {
-        "transplant_rate": 53.6993,
-        "waitlist_death_rate": 0.9547,
-        "delisting_rate": 1.6706,
-        "n": 419
-      },
-      "HIQM": {
-        "transplant_rate": 24.7191,
-        "waitlist_death_rate": 2.2472,
-        "delisting_rate": 5.618,
-        "n": 89
-      },
-      "IAIM": {
-        "transplant_rate": 49.6552,
-        "waitlist_death_rate": 2.069,
-        "delisting_rate": 0.6897,
-        "n": 145
-      },
-      "IAIV": {
-        "transplant_rate": 39.3939,
-        "waitlist_death_rate": 1.8182,
-        "delisting_rate": 4.2424,
-        "n": 165
-      },
-      "IAVA": {
-        "transplant_rate": 18.9189,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 8.1081,
-        "n": 37
-      },
-      "ILCH": {
-        "transplant_rate": 14.5161,
-        "waitlist_death_rate": 4.8387,
-        "delisting_rate": 0.0,
-        "n": 62
-      },
-      "ILCM": {
-        "transplant_rate": 52.381,
-        "waitlist_death_rate": 2.381,
-        "delisting_rate": 0.0,
-        "n": 42
-      },
-      "ILLU": {
-        "transplant_rate": 55.2707,
-        "waitlist_death_rate": 1.9943,
-        "delisting_rate": 2.5641,
-        "n": 351
-      },
-      "ILMM": {
-        "transplant_rate": 31.0345,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 3.4483,
-        "n": 58
-      },
-      "ILNM": {
-        "transplant_rate": 46.4627,
-        "waitlist_death_rate": 1.1472,
-        "delisting_rate": 2.1033,
-        "n": 523
-      },
-      "ILPL": {
-        "transplant_rate": 45.6853,
-        "waitlist_death_rate": 1.5228,
-        "delisting_rate": 1.5228,
-        "n": 197
-      },
-      "ILSF": {
-        "transplant_rate": 16.129,
-        "waitlist_death_rate": 1.0753,
-        "delisting_rate": 1.0753,
-        "n": 93
-      },
-      "ILUC": {
-        "transplant_rate": 50.2183,
-        "waitlist_death_rate": 3.9301,
-        "delisting_rate": 1.31,
-        "n": 229
-      },
-      "ILUI": {
-        "transplant_rate": 46.8599,
-        "waitlist_death_rate": 2.657,
-        "delisting_rate": 1.4493,
-        "n": 414
-      },
-      "ILVA": {
-        "transplant_rate": 46.0606,
-        "waitlist_death_rate": 1.8182,
-        "delisting_rate": 1.8182,
-        "n": 165
-      },
-      "INIM": {
-        "transplant_rate": 37.4663,
-        "waitlist_death_rate": 1.3477,
-        "delisting_rate": 3.7736,
-        "n": 371
-      },
-      "INSV": {
-        "transplant_rate": 27.7228,
-        "waitlist_death_rate": 0.9901,
-        "delisting_rate": 2.9703,
-        "n": 202
-      },
-      "KSUK": {
-        "transplant_rate": 45.5319,
-        "waitlist_death_rate": 0.8511,
-        "delisting_rate": 2.1277,
-        "n": 235
-      },
-      "KYJH": {
-        "transplant_rate": 31.3043,
-        "waitlist_death_rate": 0.8696,
-        "delisting_rate": 4.3478,
-        "n": 115
-      },
-      "KYKC": {
-        "transplant_rate": 33.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 3
-      },
-      "KYUK": {
-        "transplant_rate": 30.0,
-        "waitlist_death_rate": 4.2424,
-        "delisting_rate": 1.8182,
-        "n": 330
-      },
-      "LACH": {
-        "transplant_rate": 72.2222,
+      "CAMB": {
+        "transplant_rate": 22.2222,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 18
       },
+      "CAPC": {
+        "transplant_rate": 37.7778,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 45
+      },
+      "CAPM": {
+        "transplant_rate": 15.1099,
+        "waitlist_death_rate": 2.4725,
+        "delisting_rate": 1.0989,
+        "n": 364
+      },
+      "CASD": {
+        "transplant_rate": 35.3712,
+        "waitlist_death_rate": 1.7467,
+        "delisting_rate": 3.0568,
+        "n": 229
+      },
+      "CASF": {
+        "transplant_rate": 12.375,
+        "waitlist_death_rate": 3.75,
+        "delisting_rate": 0.75,
+        "n": 800
+      },
+      "CASH": {
+        "transplant_rate": 18.8571,
+        "waitlist_death_rate": 2.2857,
+        "delisting_rate": 1.1429,
+        "n": 175
+      },
+      "CASJ": {
+        "transplant_rate": 49.1228,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 1.7544,
+        "n": 114
+      },
+      "CASM": {
+        "transplant_rate": 21.2579,
+        "waitlist_death_rate": 1.0063,
+        "delisting_rate": 0.5031,
+        "n": 795
+      },
+      "CASU": {
+        "transplant_rate": 12.2596,
+        "waitlist_death_rate": 1.9231,
+        "delisting_rate": 0.0,
+        "n": 416
+      },
+      "CAUC": {
+        "transplant_rate": 32.0475,
+        "waitlist_death_rate": 2.2255,
+        "delisting_rate": 1.632,
+        "n": 674
+      },
+      "CAUH": {
+        "transplant_rate": 24.1558,
+        "waitlist_death_rate": 3.6364,
+        "delisting_rate": 3.6364,
+        "n": 385
+      },
+      "COCH": {
+        "transplant_rate": 55.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 20
+      },
+      "COPM": {
+        "transplant_rate": 37.1429,
+        "waitlist_death_rate": 0.4762,
+        "delisting_rate": 5.2381,
+        "n": 210
+      },
+      "COSL": {
+        "transplant_rate": 26.6667,
+        "waitlist_death_rate": 3.7037,
+        "delisting_rate": 0.0,
+        "n": 135
+      },
+      "COUC": {
+        "transplant_rate": 42.4332,
+        "waitlist_death_rate": 1.4837,
+        "delisting_rate": 0.5935,
+        "n": 337
+      },
+      "CTHH": {
+        "transplant_rate": 50.9804,
+        "waitlist_death_rate": 3.268,
+        "delisting_rate": 1.9608,
+        "n": 153
+      },
+      "CTYN": {
+        "transplant_rate": 25.8621,
+        "waitlist_death_rate": 1.7241,
+        "delisting_rate": 0.8621,
+        "n": 232
+      },
+      "DCCH": {
+        "transplant_rate": 41.1765,
+        "waitlist_death_rate": 5.8824,
+        "delisting_rate": 0.0,
+        "n": 17
+      },
+      "DCGU": {
+        "transplant_rate": 51.5337,
+        "waitlist_death_rate": 3.0675,
+        "delisting_rate": 1.5337,
+        "n": 326
+      },
+      "DCGW": {
+        "transplant_rate": 43.1818,
+        "waitlist_death_rate": 2.2727,
+        "delisting_rate": 1.1364,
+        "n": 88
+      },
+      "DCWR": {
+        "transplant_rate": 43.3333,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 60
+      },
+      "DEAI": {
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 10.0,
+        "delisting_rate": 0.0,
+        "n": 10
+      },
+      "DECC": {
+        "transplant_rate": 45.283,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 3.7736,
+        "n": 53
+      },
+      "FLCC": {
+        "transplant_rate": 32.2097,
+        "waitlist_death_rate": 1.4981,
+        "delisting_rate": 2.6217,
+        "n": 267
+      },
+      "FLFH": {
+        "transplant_rate": 26.1538,
+        "waitlist_death_rate": 1.5385,
+        "delisting_rate": 1.5385,
+        "n": 325
+      },
+      "FLHM": {
+        "transplant_rate": 32.3529,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.9412,
+        "n": 34
+      },
+      "FLJM": {
+        "transplant_rate": 45.9707,
+        "waitlist_death_rate": 2.0147,
+        "delisting_rate": 3.1136,
+        "n": 546
+      },
+      "FLLM": {
+        "transplant_rate": 24.7934,
+        "waitlist_death_rate": 2.8926,
+        "delisting_rate": 4.5455,
+        "n": 242
+      },
+      "FLMR": {
+        "transplant_rate": 52.2968,
+        "waitlist_death_rate": 2.4735,
+        "delisting_rate": 2.1201,
+        "n": 283
+      },
+      "FLSH": {
+        "transplant_rate": 9.589,
+        "waitlist_death_rate": 2.7397,
+        "delisting_rate": 0.0,
+        "n": 73
+      },
+      "FLSL": {
+        "transplant_rate": 38.6037,
+        "waitlist_death_rate": 0.8214,
+        "delisting_rate": 2.4641,
+        "n": 487
+      },
+      "FLTG": {
+        "transplant_rate": 52.5896,
+        "waitlist_death_rate": 2.1248,
+        "delisting_rate": 1.0624,
+        "n": 753
+      },
+      "FLUF": {
+        "transplant_rate": 50.4615,
+        "waitlist_death_rate": 0.9231,
+        "delisting_rate": 3.0769,
+        "n": 325
+      },
+      "GAEH": {
+        "transplant_rate": 51.8519,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 27
+      },
+      "GAEM": {
+        "transplant_rate": 26.0816,
+        "waitlist_death_rate": 2.225,
+        "delisting_rate": 2.843,
+        "n": 809
+      },
+      "GAMC": {
+        "transplant_rate": 33.6449,
+        "waitlist_death_rate": 2.3364,
+        "delisting_rate": 1.4019,
+        "n": 214
+      },
+      "GAPH": {
+        "transplant_rate": 54.717,
+        "waitlist_death_rate": 1.8868,
+        "delisting_rate": 1.6771,
+        "n": 477
+      },
+      "HIQM": {
+        "transplant_rate": 29.8507,
+        "waitlist_death_rate": 1.4925,
+        "delisting_rate": 5.9701,
+        "n": 67
+      },
+      "IAIM": {
+        "transplant_rate": 54.6875,
+        "waitlist_death_rate": 2.3438,
+        "delisting_rate": 0.7812,
+        "n": 128
+      },
+      "IAIV": {
+        "transplant_rate": 35.1724,
+        "waitlist_death_rate": 0.6897,
+        "delisting_rate": 5.5172,
+        "n": 145
+      },
+      "IAVA": {
+        "transplant_rate": 30.4348,
+        "waitlist_death_rate": 2.1739,
+        "delisting_rate": 4.3478,
+        "n": 46
+      },
+      "ILCH": {
+        "transplant_rate": 12.5,
+        "waitlist_death_rate": 4.6875,
+        "delisting_rate": 1.5625,
+        "n": 64
+      },
+      "ILCM": {
+        "transplant_rate": 68.2927,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 41
+      },
+      "ILLU": {
+        "transplant_rate": 56.447,
+        "waitlist_death_rate": 2.0057,
+        "delisting_rate": 2.0057,
+        "n": 349
+      },
+      "ILMM": {
+        "transplant_rate": 24.6377,
+        "waitlist_death_rate": 1.4493,
+        "delisting_rate": 2.8986,
+        "n": 69
+      },
+      "ILNM": {
+        "transplant_rate": 44.2553,
+        "waitlist_death_rate": 2.3404,
+        "delisting_rate": 2.1277,
+        "n": 470
+      },
+      "ILPL": {
+        "transplant_rate": 42.0354,
+        "waitlist_death_rate": 1.3274,
+        "delisting_rate": 1.3274,
+        "n": 226
+      },
+      "ILSF": {
+        "transplant_rate": 22.619,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 84
+      },
+      "ILUC": {
+        "transplant_rate": 51.1706,
+        "waitlist_death_rate": 2.3411,
+        "delisting_rate": 2.0067,
+        "n": 299
+      },
+      "ILUI": {
+        "transplant_rate": 45.4054,
+        "waitlist_death_rate": 1.3514,
+        "delisting_rate": 1.3514,
+        "n": 370
+      },
+      "ILVA": {
+        "transplant_rate": 39.4118,
+        "waitlist_death_rate": 1.7647,
+        "delisting_rate": 1.7647,
+        "n": 170
+      },
+      "INIM": {
+        "transplant_rate": 37.4317,
+        "waitlist_death_rate": 2.1858,
+        "delisting_rate": 3.2787,
+        "n": 366
+      },
+      "INSV": {
+        "transplant_rate": 23.8636,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 4.5455,
+        "n": 176
+      },
+      "KSUK": {
+        "transplant_rate": 44.4444,
+        "waitlist_death_rate": 0.7407,
+        "delisting_rate": 2.2222,
+        "n": 270
+      },
+      "KYJH": {
+        "transplant_rate": 33.0986,
+        "waitlist_death_rate": 1.4085,
+        "delisting_rate": 4.9296,
+        "n": 142
+      },
+      "KYKC": {
+        "transplant_rate": 75.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 4
+      },
+      "KYUK": {
+        "transplant_rate": 27.0548,
+        "waitlist_death_rate": 5.137,
+        "delisting_rate": 2.0548,
+        "n": 292
+      },
+      "LACH": {
+        "transplant_rate": 71.4286,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 14
+      },
       "LAOF": {
-        "transplant_rate": 27.3869,
-        "waitlist_death_rate": 3.2663,
-        "delisting_rate": 2.0101,
-        "n": 398
+        "transplant_rate": 29.3413,
+        "waitlist_death_rate": 1.497,
+        "delisting_rate": 1.497,
+        "n": 334
       },
       "LATU": {
-        "transplant_rate": 24.6154,
-        "waitlist_death_rate": 1.5385,
-        "delisting_rate": 3.8462,
-        "n": 260
+        "transplant_rate": 31.6327,
+        "waitlist_death_rate": 1.5306,
+        "delisting_rate": 2.0408,
+        "n": 196
       },
       "LAWK": {
-        "transplant_rate": 23.0769,
-        "waitlist_death_rate": 0.7692,
+        "transplant_rate": 23.1293,
+        "waitlist_death_rate": 2.7211,
         "delisting_rate": 0.0,
-        "n": 130
+        "n": 147
       },
       "MABI": {
-        "transplant_rate": 19.6262,
-        "waitlist_death_rate": 1.8692,
-        "delisting_rate": 2.8037,
-        "n": 107
+        "transplant_rate": 29.4118,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 5.042,
+        "n": 119
       },
       "MABS": {
-        "transplant_rate": 47.5,
-        "waitlist_death_rate": 1.25,
-        "delisting_rate": 6.25,
+        "transplant_rate": 52.5,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 7.5,
         "n": 80
       },
       "MABU": {
-        "transplant_rate": 7.2727,
-        "waitlist_death_rate": 1.8182,
-        "delisting_rate": 0.0,
-        "n": 55
+        "transplant_rate": 13.2353,
+        "waitlist_death_rate": 1.4706,
+        "delisting_rate": 1.4706,
+        "n": 68
       },
       "MACH": {
-        "transplant_rate": 60.0,
-        "waitlist_death_rate": 4.0,
+        "transplant_rate": 68.75,
+        "waitlist_death_rate": 3.125,
         "delisting_rate": 0.0,
-        "n": 25
+        "n": 32
       },
       "MALC": {
-        "transplant_rate": 19.3548,
-        "waitlist_death_rate": 0.0,
+        "transplant_rate": 24.6154,
+        "waitlist_death_rate": 1.5385,
         "delisting_rate": 0.0,
-        "n": 124
+        "n": 130
       },
       "MAMG": {
-        "transplant_rate": 15.9806,
-        "waitlist_death_rate": 2.9056,
-        "delisting_rate": 0.9685,
-        "n": 413
+        "transplant_rate": 20.0542,
+        "waitlist_death_rate": 2.71,
+        "delisting_rate": 1.084,
+        "n": 369
       },
       "MANM": {
-        "transplant_rate": 28.5714,
-        "waitlist_death_rate": 1.5873,
-        "delisting_rate": 3.1746,
-        "n": 63
+        "transplant_rate": 25.7732,
+        "waitlist_death_rate": 2.0619,
+        "delisting_rate": 8.2474,
+        "n": 97
       },
       "MAPB": {
-        "transplant_rate": 10.1124,
-        "waitlist_death_rate": 5.618,
-        "delisting_rate": 3.3708,
-        "n": 178
+        "transplant_rate": 11.4865,
+        "waitlist_death_rate": 1.3514,
+        "delisting_rate": 4.0541,
+        "n": 148
       },
       "MAUM": {
-        "transplant_rate": 12.8205,
-        "waitlist_death_rate": 3.4188,
-        "delisting_rate": 2.5641,
-        "n": 117
+        "transplant_rate": 18.0451,
+        "waitlist_death_rate": 2.2556,
+        "delisting_rate": 0.7519,
+        "n": 133
       },
       "MDJH": {
-        "transplant_rate": 34.5771,
-        "waitlist_death_rate": 0.995,
-        "delisting_rate": 1.4925,
-        "n": 402
+        "transplant_rate": 33.2594,
+        "waitlist_death_rate": 1.1086,
+        "delisting_rate": 2.2173,
+        "n": 451
       },
       "MDUM": {
-        "transplant_rate": 34.4538,
-        "waitlist_death_rate": 4.2017,
-        "delisting_rate": 0.0,
-        "n": 238
+        "transplant_rate": 31.2268,
+        "waitlist_death_rate": 2.974,
+        "delisting_rate": 0.7435,
+        "n": 269
       },
       "MEMC": {
-        "transplant_rate": 10.2273,
-        "waitlist_death_rate": 2.2727,
-        "delisting_rate": 2.2727,
-        "n": 88
+        "transplant_rate": 6.8493,
+        "waitlist_death_rate": 1.3699,
+        "delisting_rate": 2.7397,
+        "n": 73
       },
       "MIBH": {
-        "transplant_rate": 34.9693,
-        "waitlist_death_rate": 0.6135,
-        "delisting_rate": 2.454,
-        "n": 163
+        "transplant_rate": 33.5443,
+        "waitlist_death_rate": 1.2658,
+        "delisting_rate": 1.8987,
+        "n": 158
       },
       "MICH": {
         "transplant_rate": 100.0,
@@ -565,1897 +559,1875 @@
         "n": 7
       },
       "MIDV": {
-        "transplant_rate": 75.0,
+        "transplant_rate": 66.6667,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 8
+        "n": 3
       },
       "MIHF": {
-        "transplant_rate": 28.2051,
-        "waitlist_death_rate": 0.3663,
-        "delisting_rate": 0.7326,
-        "n": 273
+        "transplant_rate": 30.7692,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 1.6194,
+        "n": 247
       },
       "MISJ": {
-        "transplant_rate": 11.1111,
+        "transplant_rate": 10.4478,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 4.1667,
-        "n": 72
+        "delisting_rate": 11.9403,
+        "n": 67
       },
       "MISM": {
-        "transplant_rate": 32.6923,
-        "waitlist_death_rate": 1.9231,
-        "delisting_rate": 1.9231,
-        "n": 156
+        "transplant_rate": 34.2466,
+        "waitlist_death_rate": 0.6849,
+        "delisting_rate": 3.4247,
+        "n": 146
       },
       "MIUM": {
-        "transplant_rate": 39.3407,
-        "waitlist_death_rate": 3.5165,
-        "delisting_rate": 2.6374,
-        "n": 455
+        "transplant_rate": 40.5702,
+        "waitlist_death_rate": 3.5088,
+        "delisting_rate": 2.6316,
+        "n": 456
       },
       "MNAN": {
-        "transplant_rate": 24.4444,
-        "waitlist_death_rate": 2.2222,
+        "transplant_rate": 27.0833,
+        "waitlist_death_rate": 2.0833,
         "delisting_rate": 0.0,
-        "n": 45
+        "n": 48
       },
       "MNHC": {
-        "transplant_rate": 35.2941,
+        "transplant_rate": 33.3333,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 68
+        "n": 54
       },
       "MNMC": {
-        "transplant_rate": 48.2192,
-        "waitlist_death_rate": 1.9178,
-        "delisting_rate": 1.6438,
-        "n": 365
+        "transplant_rate": 45.4545,
+        "waitlist_death_rate": 1.5152,
+        "delisting_rate": 1.5152,
+        "n": 396
       },
       "MNUM": {
-        "transplant_rate": 39.8119,
-        "waitlist_death_rate": 1.2539,
-        "delisting_rate": 1.5674,
-        "n": 319
+        "transplant_rate": 33.9506,
+        "waitlist_death_rate": 2.1605,
+        "delisting_rate": 1.8519,
+        "n": 324
       },
       "MOBH": {
-        "transplant_rate": 41.9552,
-        "waitlist_death_rate": 1.833,
-        "delisting_rate": 1.833,
-        "n": 491
+        "transplant_rate": 41.8738,
+        "waitlist_death_rate": 2.2945,
+        "delisting_rate": 1.3384,
+        "n": 523
       },
       "MOCG": {
-        "transplant_rate": 53.8462,
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 6
+      },
+      "MOCH": {
+        "transplant_rate": 76.9231,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 13
       },
-      "MOCH": {
-        "transplant_rate": 93.75,
+      "MOCM": {
+        "transplant_rate": 29.0323,
         "waitlist_death_rate": 0.0,
+        "delisting_rate": 3.2258,
+        "n": 31
+      },
+      "MOLH": {
+        "transplant_rate": 40.7407,
+        "waitlist_death_rate": 1.4815,
+        "delisting_rate": 3.7037,
+        "n": 135
+      },
+      "MORH": {
+        "transplant_rate": 39.8773,
+        "waitlist_death_rate": 0.6135,
+        "delisting_rate": 3.0675,
+        "n": 163
+      },
+      "MOSL": {
+        "transplant_rate": 33.0645,
+        "waitlist_death_rate": 1.6129,
+        "delisting_rate": 1.6129,
+        "n": 124
+      },
+      "MOUM": {
+        "transplant_rate": 23.5294,
+        "waitlist_death_rate": 2.9412,
+        "delisting_rate": 2.9412,
+        "n": 34
+      },
+      "MSUM": {
+        "transplant_rate": 41.6268,
+        "waitlist_death_rate": 2.3923,
+        "delisting_rate": 0.9569,
+        "n": 209
+      },
+      "NCBG": {
+        "transplant_rate": 45.0794,
+        "waitlist_death_rate": 0.9524,
+        "delisting_rate": 0.3175,
+        "n": 315
+      },
+      "NCCM": {
+        "transplant_rate": 23.8307,
+        "waitlist_death_rate": 2.0045,
+        "delisting_rate": 2.0045,
+        "n": 449
+      },
+      "NCDU": {
+        "transplant_rate": 35.8974,
+        "waitlist_death_rate": 2.3669,
+        "delisting_rate": 1.7751,
+        "n": 507
+      },
+      "NCEC": {
+        "transplant_rate": 33.8028,
+        "waitlist_death_rate": 2.3474,
+        "delisting_rate": 0.939,
+        "n": 213
+      },
+      "NCMH": {
+        "transplant_rate": 25.6831,
+        "waitlist_death_rate": 1.3661,
+        "delisting_rate": 1.6393,
+        "n": 366
+      },
+      "NDMC": {
+        "transplant_rate": 43.75,
+        "waitlist_death_rate": 6.25,
         "delisting_rate": 0.0,
         "n": 16
       },
-      "MOCM": {
-        "transplant_rate": 26.087,
+      "NDSL": {
+        "transplant_rate": 57.6923,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 4.3478,
-        "n": 23
+        "delisting_rate": 1.9231,
+        "n": 52
       },
-      "MOLH": {
-        "transplant_rate": 35.8621,
-        "waitlist_death_rate": 1.3793,
-        "delisting_rate": 4.1379,
-        "n": 145
+      "NEUN": {
+        "transplant_rate": 57.7181,
+        "waitlist_death_rate": 1.6779,
+        "delisting_rate": 2.0134,
+        "n": 298
       },
-      "MORH": {
-        "transplant_rate": 36.0248,
-        "waitlist_death_rate": 0.6211,
-        "delisting_rate": 6.2112,
-        "n": 161
+      "NHDH": {
+        "transplant_rate": 12.9412,
+        "waitlist_death_rate": 1.1765,
+        "delisting_rate": 2.3529,
+        "n": 85
       },
-      "MOSL": {
-        "transplant_rate": 20.8955,
-        "waitlist_death_rate": 2.9851,
+      "NJBI": {
+        "transplant_rate": 25.0,
+        "waitlist_death_rate": 50.0,
+        "delisting_rate": 0.0,
+        "n": 4
+      },
+      "NJHK": {
+        "transplant_rate": 66.0377,
+        "waitlist_death_rate": 0.4193,
+        "delisting_rate": 1.6771,
+        "n": 477
+      },
+      "NJLL": {
+        "transplant_rate": 35.0746,
+        "waitlist_death_rate": 3.7313,
         "delisting_rate": 2.2388,
         "n": 134
       },
-      "MOUM": {
-        "transplant_rate": 18.75,
-        "waitlist_death_rate": 3.125,
-        "delisting_rate": 0.0,
-        "n": 32
-      },
-      "MSUM": {
-        "transplant_rate": 42.9787,
-        "waitlist_death_rate": 2.9787,
-        "delisting_rate": 0.8511,
-        "n": 235
-      },
-      "NCBG": {
-        "transplant_rate": 50.3226,
-        "waitlist_death_rate": 1.6129,
-        "delisting_rate": 0.3226,
-        "n": 310
-      },
-      "NCCM": {
-        "transplant_rate": 23.8554,
-        "waitlist_death_rate": 2.4096,
-        "delisting_rate": 2.1687,
-        "n": 415
-      },
-      "NCDU": {
-        "transplant_rate": 34.3458,
-        "waitlist_death_rate": 3.7383,
-        "delisting_rate": 1.4019,
-        "n": 428
-      },
-      "NCEC": {
-        "transplant_rate": 28.8372,
-        "waitlist_death_rate": 2.3256,
-        "delisting_rate": 1.3953,
-        "n": 215
-      },
-      "NCMH": {
-        "transplant_rate": 22.6837,
-        "waitlist_death_rate": 2.2364,
-        "delisting_rate": 0.639,
-        "n": 313
-      },
-      "NDMC": {
-        "transplant_rate": 43.4783,
-        "waitlist_death_rate": 4.3478,
-        "delisting_rate": 4.3478,
-        "n": 23
-      },
-      "NDSL": {
-        "transplant_rate": 61.7021,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 47
-      },
-      "NEUN": {
-        "transplant_rate": 56.2724,
-        "waitlist_death_rate": 1.0753,
-        "delisting_rate": 1.0753,
-        "n": 279
-      },
-      "NHDH": {
-        "transplant_rate": 11.4943,
-        "waitlist_death_rate": 1.1494,
-        "delisting_rate": 1.1494,
-        "n": 87
-      },
-      "NJBI": {
-        "transplant_rate": 50.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 2
-      },
-      "NJHK": {
-        "transplant_rate": 68.7646,
-        "waitlist_death_rate": 0.6993,
-        "delisting_rate": 1.1655,
-        "n": 429
-      },
-      "NJLL": {
-        "transplant_rate": 30.7087,
-        "waitlist_death_rate": 4.7244,
-        "delisting_rate": 2.3622,
-        "n": 127
-      },
       "NJRW": {
-        "transplant_rate": 24.7619,
-        "waitlist_death_rate": 1.4286,
-        "delisting_rate": 2.381,
-        "n": 210
+        "transplant_rate": 25.8216,
+        "waitlist_death_rate": 1.4085,
+        "delisting_rate": 0.4695,
+        "n": 213
       },
       "NJSB": {
-        "transplant_rate": 35.1129,
-        "waitlist_death_rate": 1.6427,
-        "delisting_rate": 0.616,
-        "n": 487
+        "transplant_rate": 37.3444,
+        "waitlist_death_rate": 0.4149,
+        "delisting_rate": 0.6224,
+        "n": 482
       },
       "NMAQ": {
-        "transplant_rate": 45.0704,
+        "transplant_rate": 45.5882,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 2.8169,
-        "n": 71
+        "delisting_rate": 4.4118,
+        "n": 68
       },
       "NMPH": {
-        "transplant_rate": 30.7692,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 78
-      },
-      "NVUM": {
-        "transplant_rate": 53.9568,
-        "waitlist_death_rate": 1.7986,
-        "delisting_rate": 2.518,
-        "n": 278
-      },
-      "NYAM": {
-        "transplant_rate": 20.339,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 1.6949,
-        "n": 59
-      },
-      "NYCC": {
-        "transplant_rate": 43.75,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 16
-      },
-      "NYCP": {
-        "transplant_rate": 43.3566,
-        "waitlist_death_rate": 1.7483,
-        "delisting_rate": 0.6993,
-        "n": 286
-      },
-      "NYDS": {
-        "transplant_rate": 29.4964,
-        "waitlist_death_rate": 2.1583,
-        "delisting_rate": 0.7194,
-        "n": 139
-      },
-      "NYEC": {
-        "transplant_rate": 55.8511,
-        "waitlist_death_rate": 1.5957,
-        "delisting_rate": 2.1277,
-        "n": 188
-      },
-      "NYFL": {
-        "transplant_rate": 22.2892,
-        "waitlist_death_rate": 1.8072,
-        "delisting_rate": 0.6024,
-        "n": 166
-      },
-      "NYMA": {
-        "transplant_rate": 50.0,
-        "waitlist_death_rate": 2.5253,
-        "delisting_rate": 1.0101,
-        "n": 198
-      },
-      "NYMS": {
-        "transplant_rate": 19.7411,
-        "waitlist_death_rate": 3.0744,
-        "delisting_rate": 1.4563,
-        "n": 618
-      },
-      "NYNS": {
-        "transplant_rate": 38.6986,
-        "waitlist_death_rate": 1.3699,
-        "delisting_rate": 1.7123,
-        "n": 292
-      },
-      "NYNY": {
-        "transplant_rate": 47.3389,
-        "waitlist_death_rate": 2.2409,
-        "delisting_rate": 0.0,
-        "n": 357
-      },
-      "NYSB": {
-        "transplant_rate": 31.6667,
-        "waitlist_death_rate": 2.5,
-        "delisting_rate": 0.8333,
-        "n": 120
-      },
-      "NYUC": {
-        "transplant_rate": 59.9542,
-        "waitlist_death_rate": 0.6865,
-        "delisting_rate": 2.0595,
-        "n": 437
-      },
-      "NYUM": {
-        "transplant_rate": 23.3918,
-        "waitlist_death_rate": 1.1696,
-        "delisting_rate": 3.5088,
-        "n": 171
-      },
-      "NYVA": {
         "transplant_rate": 21.4286,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 14
+        "n": 70
       },
-      "NYWC": {
-        "transplant_rate": 34.058,
-        "waitlist_death_rate": 3.6232,
-        "delisting_rate": 2.8986,
-        "n": 138
+      "NVUM": {
+        "transplant_rate": 50.2058,
+        "waitlist_death_rate": 1.6461,
+        "delisting_rate": 2.4691,
+        "n": 243
       },
-      "OHCC": {
-        "transplant_rate": 65.679,
-        "waitlist_death_rate": 2.716,
-        "delisting_rate": 1.4815,
-        "n": 405
+      "NYAM": {
+        "transplant_rate": 19.6721,
+        "waitlist_death_rate": 1.6393,
+        "delisting_rate": 0.0,
+        "n": 61
       },
-      "OHCH": {
-        "transplant_rate": 47.3684,
+      "NYCC": {
+        "transplant_rate": 44.4444,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 19
+        "n": 18
+      },
+      "NYCP": {
+        "transplant_rate": 43.2602,
+        "waitlist_death_rate": 3.1348,
+        "delisting_rate": 2.1944,
+        "n": 319
+      },
+      "NYDS": {
+        "transplant_rate": 20.6897,
+        "waitlist_death_rate": 2.069,
+        "delisting_rate": 2.7586,
+        "n": 145
+      },
+      "NYEC": {
+        "transplant_rate": 57.0681,
+        "waitlist_death_rate": 2.0942,
+        "delisting_rate": 1.5707,
+        "n": 191
+      },
+      "NYFL": {
+        "transplant_rate": 29.6296,
+        "waitlist_death_rate": 2.1164,
+        "delisting_rate": 0.0,
+        "n": 189
+      },
+      "NYMA": {
+        "transplant_rate": 47.807,
+        "waitlist_death_rate": 1.3158,
+        "delisting_rate": 2.193,
+        "n": 228
+      },
+      "NYMS": {
+        "transplant_rate": 23.8267,
+        "waitlist_death_rate": 2.7076,
+        "delisting_rate": 1.444,
+        "n": 554
+      },
+      "NYNS": {
+        "transplant_rate": 41.0596,
+        "waitlist_death_rate": 1.6556,
+        "delisting_rate": 0.9934,
+        "n": 302
+      },
+      "NYNY": {
+        "transplant_rate": 51.7615,
+        "waitlist_death_rate": 2.981,
+        "delisting_rate": 0.0,
+        "n": 369
+      },
+      "NYSB": {
+        "transplant_rate": 28.8889,
+        "waitlist_death_rate": 1.4815,
+        "delisting_rate": 0.0,
+        "n": 135
+      },
+      "NYUC": {
+        "transplant_rate": 59.7345,
+        "waitlist_death_rate": 0.6637,
+        "delisting_rate": 2.2124,
+        "n": 452
+      },
+      "NYUM": {
+        "transplant_rate": 24.3243,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.027,
+        "n": 148
+      },
+      "NYVA": {
+        "transplant_rate": 24.1379,
+        "waitlist_death_rate": 3.4483,
+        "delisting_rate": 0.0,
+        "n": 29
+      },
+      "NYWC": {
+        "transplant_rate": 31.9149,
+        "waitlist_death_rate": 2.8369,
+        "delisting_rate": 1.4184,
+        "n": 141
+      },
+      "OHCC": {
+        "transplant_rate": 65.0759,
+        "waitlist_death_rate": 2.1692,
+        "delisting_rate": 1.5184,
+        "n": 461
+      },
+      "OHCH": {
+        "transplant_rate": 52.9412,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 5.8824,
+        "n": 17
       },
       "OHCM": {
-        "transplant_rate": 89.2857,
+        "transplant_rate": 82.1429,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 28
       },
       "OHCO": {
-        "transplant_rate": 93.4884,
-        "waitlist_death_rate": 0.0,
+        "transplant_rate": 93.7198,
+        "waitlist_death_rate": 0.4831,
         "delisting_rate": 0.0,
-        "n": 215
+        "n": 207
       },
       "OHOU": {
-        "transplant_rate": 39.6181,
-        "waitlist_death_rate": 2.148,
-        "delisting_rate": 3.8186,
-        "n": 419
+        "transplant_rate": 39.6355,
+        "waitlist_death_rate": 2.7335,
+        "delisting_rate": 2.0501,
+        "n": 439
       },
       "OHTC": {
-        "transplant_rate": 55.4217,
-        "waitlist_death_rate": 2.4096,
-        "delisting_rate": 3.6145,
-        "n": 83
+        "transplant_rate": 46.3918,
+        "waitlist_death_rate": 2.0619,
+        "delisting_rate": 2.0619,
+        "n": 97
       },
       "OHUC": {
-        "transplant_rate": 63.9098,
-        "waitlist_death_rate": 1.1278,
-        "delisting_rate": 1.1278,
-        "n": 266
+        "transplant_rate": 64.1667,
+        "waitlist_death_rate": 1.6667,
+        "delisting_rate": 1.6667,
+        "n": 240
       },
       "OHUH": {
-        "transplant_rate": 65.3543,
-        "waitlist_death_rate": 0.7874,
-        "delisting_rate": 3.1496,
-        "n": 127
+        "transplant_rate": 60.4651,
+        "waitlist_death_rate": 2.3256,
+        "delisting_rate": 2.907,
+        "n": 172
       },
       "OKBC": {
-        "transplant_rate": 35.0318,
-        "waitlist_death_rate": 3.1847,
-        "delisting_rate": 2.5478,
-        "n": 157
+        "transplant_rate": 39.8844,
+        "waitlist_death_rate": 1.7341,
+        "delisting_rate": 1.7341,
+        "n": 173
       },
       "OKMD": {
-        "transplant_rate": 57.6923,
-        "waitlist_death_rate": 1.9231,
-        "delisting_rate": 0.0,
-        "n": 52
+        "transplant_rate": 58.5714,
+        "waitlist_death_rate": 1.4286,
+        "delisting_rate": 1.4286,
+        "n": 70
       },
       "OKSJ": {
-        "transplant_rate": 30.1724,
-        "waitlist_death_rate": 1.7241,
-        "delisting_rate": 5.1724,
-        "n": 116
+        "transplant_rate": 24.0385,
+        "waitlist_death_rate": 1.9231,
+        "delisting_rate": 5.7692,
+        "n": 104
       },
       "ORGS": {
-        "transplant_rate": 50.495,
-        "waitlist_death_rate": 0.9901,
-        "delisting_rate": 0.0,
-        "n": 101
+        "transplant_rate": 40.8602,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 1.0753,
+        "n": 93
       },
       "ORUO": {
-        "transplant_rate": 43.4146,
-        "waitlist_death_rate": 0.9756,
-        "delisting_rate": 1.9512,
-        "n": 205
+        "transplant_rate": 36.4035,
+        "waitlist_death_rate": 0.8772,
+        "delisting_rate": 1.7544,
+        "n": 228
       },
       "ORVA": {
-        "transplant_rate": 30.9735,
-        "waitlist_death_rate": 0.885,
-        "delisting_rate": 4.4248,
-        "n": 113
+        "transplant_rate": 34.4444,
+        "waitlist_death_rate": 1.1111,
+        "delisting_rate": 1.1111,
+        "n": 90
       },
       "PAAE": {
-        "transplant_rate": 15.3846,
-        "waitlist_death_rate": 5.7692,
-        "delisting_rate": 3.8462,
-        "n": 208
+        "transplant_rate": 12.069,
+        "waitlist_death_rate": 4.5977,
+        "delisting_rate": 3.4483,
+        "n": 174
       },
       "PAAG": {
-        "transplant_rate": 42.9577,
-        "waitlist_death_rate": 2.8169,
-        "delisting_rate": 1.4085,
-        "n": 142
+        "transplant_rate": 40.3846,
+        "waitlist_death_rate": 3.8462,
+        "delisting_rate": 2.5641,
+        "n": 156
       },
       "PACH": {
-        "transplant_rate": 91.6667,
-        "waitlist_death_rate": 8.3333,
-        "delisting_rate": 0.0,
-        "n": 12
+        "transplant_rate": 85.0,
+        "waitlist_death_rate": 5.0,
+        "delisting_rate": 10.0,
+        "n": 20
       },
       "PACP": {
-        "transplant_rate": 38.2353,
+        "transplant_rate": 43.3333,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 34
+        "n": 30
       },
       "PAGM": {
-        "transplant_rate": 23.9316,
-        "waitlist_death_rate": 4.2735,
-        "delisting_rate": 3.4188,
-        "n": 117
+        "transplant_rate": 25.8621,
+        "waitlist_death_rate": 1.7241,
+        "delisting_rate": 4.3103,
+        "n": 116
       },
       "PAHE": {
-        "transplant_rate": 6.4516,
+        "transplant_rate": 8.8889,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 16.129,
-        "n": 31
+        "delisting_rate": 13.3333,
+        "n": 45
       },
       "PAHH": {
-        "transplant_rate": 20.2186,
-        "waitlist_death_rate": 2.1858,
-        "delisting_rate": 3.2787,
-        "n": 183
-      },
-      "PALH": {
-        "transplant_rate": 0.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 21
+        "transplant_rate": 20.6452,
+        "waitlist_death_rate": 1.2903,
+        "delisting_rate": 2.5806,
+        "n": 155
       },
       "PALV": {
-        "transplant_rate": 50.6977,
-        "waitlist_death_rate": 1.8605,
-        "delisting_rate": 1.3953,
-        "n": 215
+        "transplant_rate": 50.5495,
+        "waitlist_death_rate": 1.6484,
+        "delisting_rate": 1.0989,
+        "n": 182
       },
       "PAPH": {
-        "transplant_rate": 28.9474,
-        "waitlist_death_rate": 2.6316,
-        "delisting_rate": 5.2632,
-        "n": 38
+        "transplant_rate": 30.303,
+        "waitlist_death_rate": 3.0303,
+        "delisting_rate": 0.0,
+        "n": 33
       },
       "PAPT": {
-        "transplant_rate": 35.1974,
-        "waitlist_death_rate": 1.9737,
-        "delisting_rate": 0.9868,
-        "n": 304
-      },
-      "PASC": {
-        "transplant_rate": 50.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 2
-      },
-      "PATJ": {
-        "transplant_rate": 19.9346,
-        "waitlist_death_rate": 1.9608,
-        "delisting_rate": 3.5948,
-        "n": 306
-      },
-      "PATU": {
-        "transplant_rate": 16.129,
-        "waitlist_death_rate": 4.6595,
-        "delisting_rate": 3.2258,
+        "transplant_rate": 32.6165,
+        "waitlist_death_rate": 2.8674,
+        "delisting_rate": 0.3584,
         "n": 279
       },
+      "PATJ": {
+        "transplant_rate": 22.4561,
+        "waitlist_death_rate": 2.1053,
+        "delisting_rate": 4.2105,
+        "n": 285
+      },
+      "PATU": {
+        "transplant_rate": 36.4964,
+        "waitlist_death_rate": 3.6496,
+        "delisting_rate": 3.6496,
+        "n": 137
+      },
       "PAUP": {
-        "transplant_rate": 17.6955,
-        "waitlist_death_rate": 1.6461,
-        "delisting_rate": 1.4403,
-        "n": 486
+        "transplant_rate": 19.958,
+        "waitlist_death_rate": 2.1008,
+        "delisting_rate": 1.6807,
+        "n": 476
       },
       "PAVA": {
-        "transplant_rate": 15.5894,
-        "waitlist_death_rate": 2.2814,
-        "delisting_rate": 1.5209,
-        "n": 263
+        "transplant_rate": 15.9363,
+        "waitlist_death_rate": 2.7888,
+        "delisting_rate": 2.3904,
+        "n": 251
       },
       "PRSJ": {
-        "transplant_rate": 23.0337,
-        "waitlist_death_rate": 1.1236,
-        "delisting_rate": 4.4944,
-        "n": 178
+        "transplant_rate": 24.5714,
+        "waitlist_death_rate": 1.7143,
+        "delisting_rate": 4.0,
+        "n": 175
       },
       "RIRH": {
-        "transplant_rate": 19.2308,
-        "waitlist_death_rate": 2.8846,
+        "transplant_rate": 18.2692,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.9615,
         "n": 104
       },
       "SCLA": {
-        "transplant_rate": 63.6364,
-        "waitlist_death_rate": 0.6993,
-        "delisting_rate": 2.7972,
-        "n": 143
+        "transplant_rate": 67.5,
+        "waitlist_death_rate": 1.6667,
+        "delisting_rate": 0.8333,
+        "n": 120
       },
       "SCMU": {
-        "transplant_rate": 36.9676,
-        "waitlist_death_rate": 2.0443,
-        "delisting_rate": 0.8518,
+        "transplant_rate": 38.8416,
+        "waitlist_death_rate": 2.5554,
+        "delisting_rate": 1.0221,
         "n": 587
       },
       "SCPG": {
-        "transplant_rate": 47.9452,
-        "waitlist_death_rate": 2.7397,
-        "delisting_rate": 0.4566,
-        "n": 219
+        "transplant_rate": 41.7391,
+        "waitlist_death_rate": 1.3043,
+        "delisting_rate": 1.3043,
+        "n": 230
       },
       "SDMK": {
-        "transplant_rate": 15.7895,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.8772,
-        "n": 114
+        "transplant_rate": 14.2857,
+        "waitlist_death_rate": 0.8929,
+        "delisting_rate": 1.7857,
+        "n": 112
       },
       "SDSV": {
         "transplant_rate": 33.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 45
+        "waitlist_death_rate": 2.0833,
+        "delisting_rate": 2.0833,
+        "n": 48
       },
       "TNEM": {
-        "transplant_rate": 26.4901,
-        "waitlist_death_rate": 0.6623,
-        "delisting_rate": 0.6623,
-        "n": 151
+        "transplant_rate": 17.1429,
+        "waitlist_death_rate": 2.8571,
+        "delisting_rate": 0.0,
+        "n": 140
       },
       "TNLB": {
-        "transplant_rate": 85.7143,
+        "transplant_rate": 88.8889,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 7
+        "n": 9
       },
       "TNMH": {
-        "transplant_rate": 38.1503,
-        "waitlist_death_rate": 2.8902,
-        "delisting_rate": 4.0462,
-        "n": 346
+        "transplant_rate": 40.8219,
+        "waitlist_death_rate": 1.9178,
+        "delisting_rate": 4.6575,
+        "n": 365
       },
       "TNST": {
-        "transplant_rate": 43.8735,
-        "waitlist_death_rate": 2.3715,
-        "delisting_rate": 5.9289,
-        "n": 253
+        "transplant_rate": 52.0661,
+        "waitlist_death_rate": 2.0661,
+        "delisting_rate": 4.9587,
+        "n": 242
       },
       "TNUK": {
-        "transplant_rate": 37.5,
-        "waitlist_death_rate": 1.6667,
-        "delisting_rate": 2.5,
-        "n": 120
+        "transplant_rate": 36.2319,
+        "waitlist_death_rate": 2.1739,
+        "delisting_rate": 5.0725,
+        "n": 138
       },
       "TNVU": {
-        "transplant_rate": 36.8696,
-        "waitlist_death_rate": 1.913,
-        "delisting_rate": 1.7391,
-        "n": 575
+        "transplant_rate": 35.828,
+        "waitlist_death_rate": 2.3885,
+        "delisting_rate": 2.5478,
+        "n": 628
       },
       "TXAS": {
-        "transplant_rate": 28.7383,
-        "waitlist_death_rate": 1.8692,
-        "delisting_rate": 3.0374,
-        "n": 428
+        "transplant_rate": 24.6212,
+        "waitlist_death_rate": 3.0303,
+        "delisting_rate": 3.7879,
+        "n": 264
       },
       "TXBC": {
-        "transplant_rate": 37.5,
-        "waitlist_death_rate": 0.9146,
-        "delisting_rate": 2.1341,
-        "n": 328
+        "transplant_rate": 33.0556,
+        "waitlist_death_rate": 1.3889,
+        "delisting_rate": 1.6667,
+        "n": 360
       },
       "TXCF": {
         "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 9
+        "n": 6
       },
       "TXCM": {
-        "transplant_rate": 68.4211,
+        "transplant_rate": 68.75,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 19
+        "delisting_rate": 6.25,
+        "n": 16
       },
       "TXDC": {
-        "transplant_rate": 66.6667,
+        "transplant_rate": 80.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 9
+        "n": 10
       },
       "TXDM": {
-        "transplant_rate": 33.7079,
-        "waitlist_death_rate": 1.1236,
-        "delisting_rate": 1.1236,
-        "n": 89
+        "transplant_rate": 32.6316,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 95
       },
       "TXDR": {
-        "transplant_rate": 29.4118,
-        "waitlist_death_rate": 1.4706,
-        "delisting_rate": 10.2941,
-        "n": 68
+        "transplant_rate": 31.0345,
+        "waitlist_death_rate": 2.2989,
+        "delisting_rate": 6.8966,
+        "n": 87
       },
       "TXDS": {
-        "transplant_rate": 35.9375,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 3.125,
-        "n": 64
+        "transplant_rate": 31.8681,
+        "waitlist_death_rate": 2.1978,
+        "delisting_rate": 1.0989,
+        "n": 91
       },
       "TXFW": {
-        "transplant_rate": 35.443,
-        "waitlist_death_rate": 3.7975,
-        "delisting_rate": 1.2658,
-        "n": 79
+        "transplant_rate": 33.3333,
+        "waitlist_death_rate": 4.4444,
+        "delisting_rate": 5.5556,
+        "n": 90
       },
       "TXHD": {
-        "transplant_rate": 52.1127,
-        "waitlist_death_rate": 1.8779,
-        "delisting_rate": 0.939,
-        "n": 213
+        "transplant_rate": 47.4903,
+        "waitlist_death_rate": 1.5444,
+        "delisting_rate": 1.5444,
+        "n": 259
       },
       "TXHH": {
-        "transplant_rate": 38.8889,
-        "waitlist_death_rate": 2.963,
-        "delisting_rate": 0.3704,
-        "n": 270
+        "transplant_rate": 23.2143,
+        "waitlist_death_rate": 4.1667,
+        "delisting_rate": 0.0,
+        "n": 168
       },
       "TXHI": {
-        "transplant_rate": 23.1405,
-        "waitlist_death_rate": 3.3058,
-        "delisting_rate": 3.3058,
-        "n": 242
+        "transplant_rate": 21.4286,
+        "waitlist_death_rate": 4.0373,
+        "delisting_rate": 2.4845,
+        "n": 322
       },
       "TXHS": {
-        "transplant_rate": 30.7323,
-        "waitlist_death_rate": 1.4406,
-        "delisting_rate": 2.6411,
-        "n": 833
+        "transplant_rate": 30.0129,
+        "waitlist_death_rate": 2.5873,
+        "delisting_rate": 2.458,
+        "n": 773
       },
       "TXJS": {
-        "transplant_rate": 41.0526,
-        "waitlist_death_rate": 1.5789,
-        "delisting_rate": 1.0526,
-        "n": 190
+        "transplant_rate": 38.2075,
+        "waitlist_death_rate": 1.8868,
+        "delisting_rate": 0.4717,
+        "n": 212
       },
       "TXLP": {
-        "transplant_rate": 40.8602,
-        "waitlist_death_rate": 1.0753,
-        "delisting_rate": 1.0753,
-        "n": 93
+        "transplant_rate": 45.122,
+        "waitlist_death_rate": 1.2195,
+        "delisting_rate": 2.439,
+        "n": 82
       },
       "TXMC": {
-        "transplant_rate": 32.381,
-        "waitlist_death_rate": 0.4762,
-        "delisting_rate": 1.4286,
-        "n": 210
+        "transplant_rate": 38.7755,
+        "waitlist_death_rate": 1.6327,
+        "delisting_rate": 2.0408,
+        "n": 245
       },
       "TXMH": {
-        "transplant_rate": 35.248,
-        "waitlist_death_rate": 2.8721,
-        "delisting_rate": 2.3499,
-        "n": 383
+        "transplant_rate": 32.6047,
+        "waitlist_death_rate": 4.1894,
+        "delisting_rate": 2.0036,
+        "n": 549
       },
       "TXPL": {
-        "transplant_rate": 67.5,
-        "waitlist_death_rate": 3.125,
-        "delisting_rate": 2.5,
-        "n": 160
+        "transplant_rate": 66.8571,
+        "waitlist_death_rate": 1.7143,
+        "delisting_rate": 1.7143,
+        "n": 175
       },
       "TXPM": {
-        "transplant_rate": 38.7755,
+        "transplant_rate": 53.4884,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.1224,
-        "n": 49
+        "delisting_rate": 6.9767,
+        "n": 43
       },
       "TXSP": {
-        "transplant_rate": 35.2518,
-        "waitlist_death_rate": 1.199,
-        "delisting_rate": 6.9544,
-        "n": 417
+        "transplant_rate": 33.0396,
+        "waitlist_death_rate": 0.4405,
+        "delisting_rate": 7.2687,
+        "n": 454
       },
       "TXSW": {
-        "transplant_rate": 30.6122,
-        "waitlist_death_rate": 2.0408,
-        "delisting_rate": 2.0408,
-        "n": 147
+        "transplant_rate": 25.5172,
+        "waitlist_death_rate": 1.3793,
+        "delisting_rate": 3.4483,
+        "n": 145
       },
       "TXTC": {
-        "transplant_rate": 60.8696,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 46
+        "transplant_rate": 52.2727,
+        "waitlist_death_rate": 2.2727,
+        "delisting_rate": 2.2727,
+        "n": 44
       },
       "TXTX": {
-        "transplant_rate": 34.0164,
-        "waitlist_death_rate": 2.0492,
-        "delisting_rate": 2.8689,
-        "n": 488
+        "transplant_rate": 33.7778,
+        "waitlist_death_rate": 1.7778,
+        "delisting_rate": 2.4444,
+        "n": 450
       },
       "TXUC": {
-        "transplant_rate": 65.5172,
+        "transplant_rate": 68.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 29
+        "n": 25
       },
       "TXVA": {
-        "transplant_rate": 24.4681,
-        "waitlist_death_rate": 1.0638,
-        "delisting_rate": 5.3191,
-        "n": 94
+        "transplant_rate": 27.2727,
+        "waitlist_death_rate": 2.4793,
+        "delisting_rate": 5.7851,
+        "n": 121
       },
       "UTLD": {
-        "transplant_rate": 55.0459,
-        "waitlist_death_rate": 0.4587,
-        "delisting_rate": 0.9174,
-        "n": 218
+        "transplant_rate": 58.1673,
+        "waitlist_death_rate": 0.3984,
+        "delisting_rate": 2.7888,
+        "n": 251
       },
       "UTMC": {
-        "transplant_rate": 42.1687,
-        "waitlist_death_rate": 3.6145,
-        "delisting_rate": 0.8032,
-        "n": 249
+        "transplant_rate": 35.1613,
+        "waitlist_death_rate": 3.2258,
+        "delisting_rate": 1.2903,
+        "n": 310
       },
       "UTPC": {
-        "transplant_rate": 66.6667,
+        "transplant_rate": 61.5385,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 9
+        "delisting_rate": 7.6923,
+        "n": 13
       },
       "VACH": {
-        "transplant_rate": 60.0,
+        "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 5
       },
       "VAFH": {
-        "transplant_rate": 36.1775,
-        "waitlist_death_rate": 1.3652,
-        "delisting_rate": 1.7065,
-        "n": 293
+        "transplant_rate": 39.4649,
+        "waitlist_death_rate": 1.6722,
+        "delisting_rate": 4.6823,
+        "n": 299
       },
       "VAHD": {
-        "transplant_rate": 39.3939,
-        "waitlist_death_rate": 1.5152,
-        "delisting_rate": 1.5152,
-        "n": 66
+        "transplant_rate": 35.2113,
+        "waitlist_death_rate": 1.4085,
+        "delisting_rate": 1.4085,
+        "n": 71
       },
       "VAMC": {
-        "transplant_rate": 44.3532,
-        "waitlist_death_rate": 2.6694,
-        "delisting_rate": 2.2587,
-        "n": 487
+        "transplant_rate": 40.4007,
+        "waitlist_death_rate": 3.005,
+        "delisting_rate": 2.6711,
+        "n": 599
       },
       "VANG": {
-        "transplant_rate": 25.0,
-        "waitlist_death_rate": 1.7045,
-        "delisting_rate": 2.2727,
-        "n": 176
-      },
-      "VAUV": {
-        "transplant_rate": 40.4145,
-        "waitlist_death_rate": 1.5544,
-        "delisting_rate": 1.0363,
-        "n": 386
-      },
-      "VTMC": {
-        "transplant_rate": 16.2162,
-        "waitlist_death_rate": 5.4054,
-        "delisting_rate": 0.0,
-        "n": 37
-      },
-      "WACH": {
-        "transplant_rate": 53.125,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 32
-      },
-      "WASH": {
-        "transplant_rate": 29.0323,
-        "waitlist_death_rate": 1.6129,
-        "delisting_rate": 1.6129,
-        "n": 62
-      },
-      "WASM": {
-        "transplant_rate": 35.3293,
-        "waitlist_death_rate": 1.1976,
-        "delisting_rate": 2.994,
-        "n": 167
-      },
-      "WAUW": {
-        "transplant_rate": 49.5652,
-        "waitlist_death_rate": 0.8696,
-        "delisting_rate": 3.0435,
-        "n": 230
-      },
-      "WAVM": {
-        "transplant_rate": 26.7241,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 3.4483,
-        "n": 116
-      },
-      "WICH": {
-        "transplant_rate": 63.6364,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 11
-      },
-      "WISE": {
-        "transplant_rate": 34.5455,
-        "waitlist_death_rate": 1.8182,
-        "delisting_rate": 2.2727,
+        "transplant_rate": 23.1818,
+        "waitlist_death_rate": 1.3636,
+        "delisting_rate": 2.7273,
         "n": 220
       },
+      "VAUV": {
+        "transplant_rate": 38.5965,
+        "waitlist_death_rate": 2.2556,
+        "delisting_rate": 1.2531,
+        "n": 399
+      },
+      "VTMC": {
+        "transplant_rate": 11.9048,
+        "waitlist_death_rate": 2.381,
+        "delisting_rate": 0.0,
+        "n": 42
+      },
+      "WACH": {
+        "transplant_rate": 38.7097,
+        "waitlist_death_rate": 6.4516,
+        "delisting_rate": 0.0,
+        "n": 31
+      },
+      "WASH": {
+        "transplant_rate": 31.5789,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 1.7544,
+        "n": 57
+      },
+      "WASM": {
+        "transplant_rate": 36.0,
+        "waitlist_death_rate": 0.5714,
+        "delisting_rate": 1.1429,
+        "n": 175
+      },
+      "WAUW": {
+        "transplant_rate": 50.6173,
+        "waitlist_death_rate": 0.823,
+        "delisting_rate": 3.2922,
+        "n": 243
+      },
+      "WAVM": {
+        "transplant_rate": 29.8246,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 1.7544,
+        "n": 114
+      },
+      "WICH": {
+        "transplant_rate": 58.3333,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 12
+      },
+      "WISE": {
+        "transplant_rate": 40.7258,
+        "waitlist_death_rate": 1.2097,
+        "delisting_rate": 1.2097,
+        "n": 248
+      },
       "WISL": {
-        "transplant_rate": 32.9412,
-        "waitlist_death_rate": 3.5294,
-        "delisting_rate": 7.0588,
-        "n": 85
+        "transplant_rate": 36.9565,
+        "waitlist_death_rate": 2.1739,
+        "delisting_rate": 2.1739,
+        "n": 92
       },
       "WIUW": {
-        "transplant_rate": 52.8967,
-        "waitlist_death_rate": 1.7632,
-        "delisting_rate": 2.0151,
-        "n": 397
+        "transplant_rate": 48.7745,
+        "waitlist_death_rate": 2.2059,
+        "delisting_rate": 1.7157,
+        "n": 408
       },
       "WVCA": {
-        "transplant_rate": 72.7273,
-        "waitlist_death_rate": 1.6529,
-        "delisting_rate": 3.3058,
-        "n": 121
+        "transplant_rate": 62.8788,
+        "waitlist_death_rate": 3.0303,
+        "delisting_rate": 3.0303,
+        "n": 132
       },
       "WVWU": {
-        "transplant_rate": 25.7143,
-        "waitlist_death_rate": 2.8571,
-        "delisting_rate": 8.5714,
-        "n": 35
+        "transplant_rate": 22.2222,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.7778,
+        "n": 36
       }
     },
     "national": {
-      "transplant_rate": 36.7261,
-      "waitlist_death_rate": 1.9407,
-      "delisting_rate": 1.9966
-    }
+      "transplant_rate": 36.6728,
+      "waitlist_death_rate": 1.9288,
+      "delisting_rate": 2.034
+    },
+    "source_sheet": "Table B7"
   },
   "liver": {
     "centers": {
       "ALCH": {
-        "transplant_rate": 57.1429,
-        "waitlist_death_rate": 7.1429,
-        "delisting_rate": 7.1429,
-        "n": 14
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 12.5,
+        "n": 8
       },
       "ALUA": {
-        "transplant_rate": 60.3774,
-        "waitlist_death_rate": 5.6604,
-        "delisting_rate": 8.805,
-        "n": 159
+        "transplant_rate": 58.011,
+        "waitlist_death_rate": 5.5249,
+        "delisting_rate": 5.5249,
+        "n": 181
       },
       "ARUA": {
-        "transplant_rate": 80.8219,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 4.1096,
-        "n": 73
+        "transplant_rate": 85.2459,
+        "waitlist_death_rate": 1.6393,
+        "delisting_rate": 3.2787,
+        "n": 61
       },
       "AZCH": {
-        "transplant_rate": 75.0,
-        "waitlist_death_rate": 8.3333,
-        "delisting_rate": 8.3333,
-        "n": 12
-      },
-      "AZGS": {
-        "transplant_rate": 85.3333,
-        "waitlist_death_rate": 1.3333,
-        "delisting_rate": 4.0,
-        "n": 75
-      },
-      "AZMC": {
-        "transplant_rate": 86.2974,
-        "waitlist_death_rate": 0.8746,
-        "delisting_rate": 4.9563,
-        "n": 343
-      },
-      "AZSJ": {
-        "transplant_rate": 57.6923,
-        "waitlist_death_rate": 3.8462,
-        "delisting_rate": 7.6923,
-        "n": 26
-      },
-      "AZUA": {
-        "transplant_rate": 42.8571,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 14.2857,
-        "n": 21
-      },
-      "CACH": {
-        "transplant_rate": 100.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 2
-      },
-      "CACL": {
-        "transplant_rate": 58.3333,
-        "waitlist_death_rate": 5.5556,
-        "delisting_rate": 19.4444,
-        "n": 36
-      },
-      "CACS": {
-        "transplant_rate": 80.0,
-        "waitlist_death_rate": 5.0,
-        "delisting_rate": 2.5,
-        "n": 120
-      },
-      "CAGH": {
-        "transplant_rate": 51.1111,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.6667,
-        "n": 45
-      },
-      "CALL": {
-        "transplant_rate": 70.0,
-        "waitlist_death_rate": 4.6154,
-        "delisting_rate": 2.3077,
-        "n": 130
-      },
-      "CAMB": {
-        "transplant_rate": 73.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 20.0,
-        "n": 15
-      },
-      "CAPC": {
-        "transplant_rate": 54.0,
-        "waitlist_death_rate": 2.0,
-        "delisting_rate": 20.0,
-        "n": 50
-      },
-      "CAPM": {
-        "transplant_rate": 56.1224,
-        "waitlist_death_rate": 5.102,
-        "delisting_rate": 7.1429,
-        "n": 98
-      },
-      "CARC": {
-        "transplant_rate": 50.0,
-        "waitlist_death_rate": 50.0,
-        "delisting_rate": 0.0,
-        "n": 2
-      },
-      "CASD": {
-        "transplant_rate": 83.4395,
-        "waitlist_death_rate": 2.5478,
-        "delisting_rate": 7.0064,
-        "n": 157
-      },
-      "CASF": {
-        "transplant_rate": 55.0943,
-        "waitlist_death_rate": 6.0377,
-        "delisting_rate": 5.283,
-        "n": 265
-      },
-      "CASM": {
-        "transplant_rate": 72.4138,
-        "waitlist_death_rate": 3.4483,
-        "delisting_rate": 10.3448,
-        "n": 29
-      },
-      "CASU": {
-        "transplant_rate": 67.284,
-        "waitlist_death_rate": 1.8519,
-        "delisting_rate": 8.0247,
-        "n": 162
-      },
-      "CAUC": {
-        "transplant_rate": 42.1751,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 10.0796,
-        "n": 377
-      },
-      "CAUH": {
-        "transplant_rate": 47.8088,
-        "waitlist_death_rate": 5.1793,
-        "delisting_rate": 11.5538,
-        "n": 251
-      },
-      "COCH": {
-        "transplant_rate": 95.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 20
-      },
-      "COPM": {
         "transplant_rate": 42.8571,
         "waitlist_death_rate": 14.2857,
         "delisting_rate": 28.5714,
         "n": 7
       },
+      "AZGS": {
+        "transplant_rate": 85.7143,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 4.2857,
+        "n": 70
+      },
+      "AZMC": {
+        "transplant_rate": 82.8205,
+        "waitlist_death_rate": 0.5128,
+        "delisting_rate": 5.8974,
+        "n": 390
+      },
+      "AZSJ": {
+        "transplant_rate": 60.0,
+        "waitlist_death_rate": 5.0,
+        "delisting_rate": 15.0,
+        "n": 20
+      },
+      "AZUA": {
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 7.1429,
+        "delisting_rate": 7.1429,
+        "n": 14
+      },
+      "CACH": {
+        "transplant_rate": 80.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 5
+      },
+      "CACL": {
+        "transplant_rate": 73.0769,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 15.3846,
+        "n": 26
+      },
+      "CACS": {
+        "transplant_rate": 76.6667,
+        "waitlist_death_rate": 6.0,
+        "delisting_rate": 3.3333,
+        "n": 150
+      },
+      "CAGH": {
+        "transplant_rate": 59.5238,
+        "waitlist_death_rate": 2.381,
+        "delisting_rate": 4.7619,
+        "n": 42
+      },
+      "CALL": {
+        "transplant_rate": 70.7317,
+        "waitlist_death_rate": 5.6911,
+        "delisting_rate": 3.252,
+        "n": 123
+      },
+      "CAMB": {
+        "transplant_rate": 77.7778,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 11.1111,
+        "n": 18
+      },
+      "CAPC": {
+        "transplant_rate": 51.2195,
+        "waitlist_death_rate": 2.439,
+        "delisting_rate": 12.1951,
+        "n": 41
+      },
+      "CAPM": {
+        "transplant_rate": 68.0412,
+        "waitlist_death_rate": 3.0928,
+        "delisting_rate": 7.2165,
+        "n": 97
+      },
+      "CASD": {
+        "transplant_rate": 77.5862,
+        "waitlist_death_rate": 4.023,
+        "delisting_rate": 8.046,
+        "n": 174
+      },
+      "CASF": {
+        "transplant_rate": 54.7529,
+        "waitlist_death_rate": 4.943,
+        "delisting_rate": 4.5627,
+        "n": 263
+      },
+      "CASM": {
+        "transplant_rate": 73.3333,
+        "waitlist_death_rate": 1.6667,
+        "delisting_rate": 11.6667,
+        "n": 60
+      },
+      "CASU": {
+        "transplant_rate": 73.5294,
+        "waitlist_death_rate": 1.7647,
+        "delisting_rate": 9.4118,
+        "n": 170
+      },
+      "CAUC": {
+        "transplant_rate": 42.5974,
+        "waitlist_death_rate": 6.4935,
+        "delisting_rate": 8.8312,
+        "n": 385
+      },
+      "CAUH": {
+        "transplant_rate": 48.6239,
+        "waitlist_death_rate": 5.9633,
+        "delisting_rate": 11.4679,
+        "n": 218
+      },
+      "COCH": {
+        "transplant_rate": 90.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 10.0,
+        "n": 20
+      },
+      "COPM": {
+        "transplant_rate": 58.3333,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 16.6667,
+        "n": 12
+      },
       "COSL": {
-        "transplant_rate": 33.3333,
-        "waitlist_death_rate": 11.1111,
-        "delisting_rate": 19.0476,
-        "n": 63
+        "transplant_rate": 30.0,
+        "waitlist_death_rate": 18.3333,
+        "delisting_rate": 13.3333,
+        "n": 60
       },
       "COUC": {
-        "transplant_rate": 73.4043,
-        "waitlist_death_rate": 3.1915,
+        "transplant_rate": 72.3404,
+        "waitlist_death_rate": 2.1277,
         "delisting_rate": 3.7234,
         "n": 188
       },
       "CTHH": {
-        "transplant_rate": 45.1613,
-        "waitlist_death_rate": 3.2258,
-        "delisting_rate": 0.0,
-        "n": 62
+        "transplant_rate": 50.8197,
+        "waitlist_death_rate": 3.2787,
+        "delisting_rate": 3.2787,
+        "n": 61
       },
       "CTYN": {
-        "transplant_rate": 30.0,
-        "waitlist_death_rate": 13.3333,
-        "delisting_rate": 8.3333,
-        "n": 60
+        "transplant_rate": 23.0769,
+        "waitlist_death_rate": 6.1538,
+        "delisting_rate": 6.1538,
+        "n": 65
       },
       "DCGU": {
-        "transplant_rate": 64.7619,
-        "waitlist_death_rate": 4.2857,
-        "delisting_rate": 2.381,
-        "n": 210
+        "transplant_rate": 65.6716,
+        "waitlist_death_rate": 4.9751,
+        "delisting_rate": 4.4776,
+        "n": 201
       },
       "DCGW": {
-        "transplant_rate": 64.5161,
-        "waitlist_death_rate": 3.2258,
-        "delisting_rate": 6.4516,
-        "n": 31
+        "transplant_rate": 62.8571,
+        "waitlist_death_rate": 5.7143,
+        "delisting_rate": 11.4286,
+        "n": 35
       },
       "DEAI": {
-        "transplant_rate": 57.1429,
-        "waitlist_death_rate": 28.5714,
-        "delisting_rate": 0.0,
-        "n": 7
+        "transplant_rate": 60.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 20.0,
+        "n": 5
       },
       "FLCC": {
-        "transplant_rate": 58.8235,
-        "waitlist_death_rate": 4.7059,
-        "delisting_rate": 11.7647,
-        "n": 85
+        "transplant_rate": 62.2642,
+        "waitlist_death_rate": 3.7736,
+        "delisting_rate": 8.4906,
+        "n": 106
       },
       "FLFH": {
-        "transplant_rate": 77.9221,
-        "waitlist_death_rate": 6.4935,
-        "delisting_rate": 2.5974,
-        "n": 77
+        "transplant_rate": 74.3243,
+        "waitlist_death_rate": 8.1081,
+        "delisting_rate": 2.7027,
+        "n": 74
       },
       "FLJM": {
-        "transplant_rate": 68.9655,
-        "waitlist_death_rate": 5.4187,
-        "delisting_rate": 6.4039,
-        "n": 203
+        "transplant_rate": 61.6162,
+        "waitlist_death_rate": 4.0404,
+        "delisting_rate": 9.596,
+        "n": 198
       },
       "FLLM": {
-        "transplant_rate": 78.125,
+        "transplant_rate": 73.913,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 9.375,
-        "n": 32
+        "delisting_rate": 15.2174,
+        "n": 46
       },
       "FLSL": {
-        "transplant_rate": 79.0598,
-        "waitlist_death_rate": 1.2821,
-        "delisting_rate": 4.2735,
-        "n": 234
+        "transplant_rate": 78.7611,
+        "waitlist_death_rate": 0.885,
+        "delisting_rate": 5.3097,
+        "n": 226
       },
       "FLTG": {
-        "transplant_rate": 79.1367,
-        "waitlist_death_rate": 3.9568,
-        "delisting_rate": 5.036,
-        "n": 278
+        "transplant_rate": 78.5124,
+        "waitlist_death_rate": 2.7548,
+        "delisting_rate": 3.8567,
+        "n": 363
       },
       "FLUF": {
-        "transplant_rate": 87.6238,
-        "waitlist_death_rate": 0.9901,
-        "delisting_rate": 4.4554,
-        "n": 202
+        "transplant_rate": 89.4444,
+        "waitlist_death_rate": 0.5556,
+        "delisting_rate": 2.7778,
+        "n": 180
       },
       "GAEH": {
-        "transplant_rate": 36.3636,
-        "waitlist_death_rate": 9.0909,
+        "transplant_rate": 16.6667,
+        "waitlist_death_rate": 16.6667,
         "delisting_rate": 0.0,
-        "n": 11
+        "n": 6
       },
       "GAEM": {
-        "transplant_rate": 77.9817,
-        "waitlist_death_rate": 5.5046,
-        "delisting_rate": 5.5046,
-        "n": 109
+        "transplant_rate": 82.2368,
+        "waitlist_death_rate": 2.6316,
+        "delisting_rate": 7.2368,
+        "n": 152
       },
       "GAPH": {
-        "transplant_rate": 62.5551,
-        "waitlist_death_rate": 6.1674,
-        "delisting_rate": 6.6079,
-        "n": 227
+        "transplant_rate": 63.4783,
+        "waitlist_death_rate": 6.087,
+        "delisting_rate": 7.3913,
+        "n": 230
       },
       "HIQM": {
-        "transplant_rate": 66.6667,
-        "waitlist_death_rate": 14.8148,
-        "delisting_rate": 3.7037,
-        "n": 27
+        "transplant_rate": 68.5714,
+        "waitlist_death_rate": 17.1429,
+        "delisting_rate": 0.0,
+        "n": 35
       },
       "IAIV": {
-        "transplant_rate": 30.303,
-        "waitlist_death_rate": 12.1212,
-        "delisting_rate": 27.2727,
+        "transplant_rate": 33.3333,
+        "waitlist_death_rate": 9.0909,
+        "delisting_rate": 24.2424,
         "n": 33
       },
       "ILCM": {
-        "transplant_rate": 75.0,
-        "waitlist_death_rate": 12.5,
-        "delisting_rate": 6.25,
-        "n": 16
+        "transplant_rate": 82.3529,
+        "waitlist_death_rate": 11.7647,
+        "delisting_rate": 0.0,
+        "n": 17
       },
       "ILLU": {
-        "transplant_rate": 77.0115,
-        "waitlist_death_rate": 3.4483,
-        "delisting_rate": 8.046,
-        "n": 87
+        "transplant_rate": 72.0,
+        "waitlist_death_rate": 6.0,
+        "delisting_rate": 8.0,
+        "n": 100
       },
       "ILNM": {
-        "transplant_rate": 78.7879,
-        "waitlist_death_rate": 1.2121,
-        "delisting_rate": 5.4545,
-        "n": 165
+        "transplant_rate": 75.4601,
+        "waitlist_death_rate": 2.454,
+        "delisting_rate": 4.908,
+        "n": 163
       },
       "ILPL": {
-        "transplant_rate": 69.5652,
-        "waitlist_death_rate": 1.087,
-        "delisting_rate": 11.9565,
-        "n": 92
+        "transplant_rate": 71.875,
+        "waitlist_death_rate": 2.0833,
+        "delisting_rate": 12.5,
+        "n": 96
       },
       "ILUC": {
-        "transplant_rate": 67.9104,
-        "waitlist_death_rate": 5.9701,
-        "delisting_rate": 8.9552,
-        "n": 134
+        "transplant_rate": 69.0647,
+        "waitlist_death_rate": 4.3165,
+        "delisting_rate": 10.0719,
+        "n": 139
       },
       "ILUI": {
-        "transplant_rate": 75.8065,
-        "waitlist_death_rate": 1.6129,
-        "delisting_rate": 3.2258,
-        "n": 62
+        "transplant_rate": 77.5,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 5.0,
+        "n": 80
       },
       "INIM": {
-        "transplant_rate": 79.4393,
-        "waitlist_death_rate": 3.271,
-        "delisting_rate": 5.1402,
-        "n": 214
+        "transplant_rate": 79.6537,
+        "waitlist_death_rate": 3.4632,
+        "delisting_rate": 3.8961,
+        "n": 231
       },
       "KSUK": {
-        "transplant_rate": 48.0769,
-        "waitlist_death_rate": 4.8077,
-        "delisting_rate": 2.8846,
-        "n": 104
+        "transplant_rate": 46.4567,
+        "waitlist_death_rate": 3.937,
+        "delisting_rate": 3.937,
+        "n": 127
       },
       "KYJH": {
-        "transplant_rate": 82.1429,
-        "waitlist_death_rate": 3.5714,
+        "transplant_rate": 81.8182,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 28
+        "n": 22
       },
       "KYUK": {
-        "transplant_rate": 51.4851,
-        "waitlist_death_rate": 14.8515,
-        "delisting_rate": 3.9604,
-        "n": 101
+        "transplant_rate": 47.8632,
+        "waitlist_death_rate": 17.094,
+        "delisting_rate": 4.2735,
+        "n": 117
       },
       "LACH": {
         "transplant_rate": 50.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
+        "delisting_rate": 50.0,
         "n": 2
       },
       "LAOF": {
-        "transplant_rate": 67.5824,
-        "waitlist_death_rate": 5.4945,
-        "delisting_rate": 7.6923,
-        "n": 182
+        "transplant_rate": 71.875,
+        "waitlist_death_rate": 5.0,
+        "delisting_rate": 6.25,
+        "n": 160
       },
       "LATU": {
-        "transplant_rate": 75.0,
+        "transplant_rate": 76.4706,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.25,
-        "n": 16
+        "delisting_rate": 0.0,
+        "n": 17
       },
       "LAWK": {
-        "transplant_rate": 45.4545,
-        "waitlist_death_rate": 4.5455,
-        "delisting_rate": 4.5455,
-        "n": 22
+        "transplant_rate": 53.3333,
+        "waitlist_death_rate": 6.6667,
+        "delisting_rate": 0.0,
+        "n": 15
       },
       "MABI": {
-        "transplant_rate": 87.0,
+        "transplant_rate": 95.283,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 4.0,
-        "n": 100
+        "delisting_rate": 2.8302,
+        "n": 106
       },
       "MACH": {
-        "transplant_rate": 73.913,
+        "transplant_rate": 69.2308,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 23
+        "delisting_rate": 7.6923,
+        "n": 13
       },
       "MALC": {
-        "transplant_rate": 71.1268,
-        "waitlist_death_rate": 2.8169,
-        "delisting_rate": 6.338,
-        "n": 142
+        "transplant_rate": 75.0,
+        "waitlist_death_rate": 3.6765,
+        "delisting_rate": 7.3529,
+        "n": 136
       },
       "MAMG": {
-        "transplant_rate": 53.8462,
-        "waitlist_death_rate": 5.1282,
-        "delisting_rate": 5.9829,
-        "n": 117
+        "transplant_rate": 58.7719,
+        "waitlist_death_rate": 7.8947,
+        "delisting_rate": 7.0175,
+        "n": 114
       },
       "MANM": {
-        "transplant_rate": 41.6667,
-        "waitlist_death_rate": 4.1667,
-        "delisting_rate": 29.1667,
-        "n": 24
+        "transplant_rate": 40.0,
+        "waitlist_death_rate": 5.0,
+        "delisting_rate": 27.5,
+        "n": 40
       },
       "MAUM": {
-        "transplant_rate": 54.4304,
-        "waitlist_death_rate": 15.1899,
-        "delisting_rate": 5.0633,
-        "n": 79
+        "transplant_rate": 53.9326,
+        "waitlist_death_rate": 5.618,
+        "delisting_rate": 5.618,
+        "n": 89
       },
       "MDJH": {
-        "transplant_rate": 56.0,
-        "waitlist_death_rate": 8.0,
-        "delisting_rate": 5.1429,
-        "n": 175
+        "transplant_rate": 57.2139,
+        "waitlist_death_rate": 9.4527,
+        "delisting_rate": 3.9801,
+        "n": 201
       },
       "MDUM": {
-        "transplant_rate": 51.2195,
-        "waitlist_death_rate": 4.878,
-        "delisting_rate": 6.5041,
-        "n": 123
+        "transplant_rate": 56.25,
+        "waitlist_death_rate": 6.25,
+        "delisting_rate": 2.3438,
+        "n": 128
       },
       "MIBH": {
-        "transplant_rate": 63.7931,
-        "waitlist_death_rate": 1.7241,
-        "delisting_rate": 10.3448,
-        "n": 58
+        "transplant_rate": 51.9231,
+        "waitlist_death_rate": 1.9231,
+        "delisting_rate": 17.3077,
+        "n": 52
       },
       "MICH": {
-        "transplant_rate": 75.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 4
-      },
-      "MIHF": {
-        "transplant_rate": 70.7317,
-        "waitlist_death_rate": 3.0488,
-        "delisting_rate": 3.0488,
-        "n": 164
-      },
-      "MIUM": {
-        "transplant_rate": 83.871,
-        "waitlist_death_rate": 3.2258,
-        "delisting_rate": 5.6452,
-        "n": 124
-      },
-      "MNMC": {
-        "transplant_rate": 74.1463,
-        "waitlist_death_rate": 3.9024,
-        "delisting_rate": 4.878,
-        "n": 205
-      },
-      "MNUM": {
-        "transplant_rate": 80.0,
-        "waitlist_death_rate": 6.0,
-        "delisting_rate": 5.3333,
-        "n": 150
-      },
-      "MOBH": {
-        "transplant_rate": 78.5311,
-        "waitlist_death_rate": 1.6949,
-        "delisting_rate": 7.3446,
-        "n": 177
-      },
-      "MOCG": {
-        "transplant_rate": 50.0,
+        "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 2
       },
+      "MIHF": {
+        "transplant_rate": 69.375,
+        "waitlist_death_rate": 3.75,
+        "delisting_rate": 5.0,
+        "n": 160
+      },
+      "MIUM": {
+        "transplant_rate": 85.8065,
+        "waitlist_death_rate": 2.5806,
+        "delisting_rate": 4.5161,
+        "n": 155
+      },
+      "MNMC": {
+        "transplant_rate": 68.5567,
+        "waitlist_death_rate": 4.1237,
+        "delisting_rate": 7.2165,
+        "n": 194
+      },
+      "MNUM": {
+        "transplant_rate": 78.2609,
+        "waitlist_death_rate": 7.2464,
+        "delisting_rate": 6.5217,
+        "n": 138
+      },
+      "MOBH": {
+        "transplant_rate": 82.4859,
+        "waitlist_death_rate": 1.6949,
+        "delisting_rate": 5.6497,
+        "n": 177
+      },
       "MOCH": {
-        "transplant_rate": 81.25,
-        "waitlist_death_rate": 6.25,
+        "transplant_rate": 87.5,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 16
       },
       "MOCM": {
-        "transplant_rate": 90.9091,
+        "transplant_rate": 80.9524,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 22
+        "delisting_rate": 9.5238,
+        "n": 21
       },
       "MOLH": {
-        "transplant_rate": 43.3333,
+        "transplant_rate": 60.7143,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 16.6667,
-        "n": 30
+        "delisting_rate": 7.1429,
+        "n": 28
       },
       "MOSL": {
-        "transplant_rate": 48.2143,
-        "waitlist_death_rate": 5.3571,
-        "delisting_rate": 19.6429,
-        "n": 56
+        "transplant_rate": 50.7042,
+        "waitlist_death_rate": 7.0423,
+        "delisting_rate": 12.6761,
+        "n": 71
       },
       "MSUM": {
-        "transplant_rate": 68.8525,
-        "waitlist_death_rate": 3.2787,
-        "delisting_rate": 6.5574,
-        "n": 61
+        "transplant_rate": 74.3243,
+        "waitlist_death_rate": 2.7027,
+        "delisting_rate": 5.4054,
+        "n": 74
       },
       "NCCM": {
-        "transplant_rate": 83.3333,
-        "waitlist_death_rate": 8.8235,
-        "delisting_rate": 1.9608,
-        "n": 102
+        "transplant_rate": 82.3529,
+        "waitlist_death_rate": 7.563,
+        "delisting_rate": 1.6807,
+        "n": 119
       },
       "NCDU": {
-        "transplant_rate": 88.2682,
-        "waitlist_death_rate": 1.1173,
-        "delisting_rate": 5.5866,
-        "n": 179
+        "transplant_rate": 88.6139,
+        "waitlist_death_rate": 1.9802,
+        "delisting_rate": 4.4554,
+        "n": 202
       },
       "NCMH": {
-        "transplant_rate": 55.5556,
-        "waitlist_death_rate": 4.7619,
-        "delisting_rate": 17.4603,
-        "n": 63
+        "transplant_rate": 54.5455,
+        "waitlist_death_rate": 3.6364,
+        "delisting_rate": 18.1818,
+        "n": 55
       },
       "NEUN": {
-        "transplant_rate": 69.2308,
-        "waitlist_death_rate": 6.1538,
-        "delisting_rate": 5.641,
-        "n": 195
+        "transplant_rate": 70.4918,
+        "waitlist_death_rate": 6.0109,
+        "delisting_rate": 6.5574,
+        "n": 183
       },
       "NJLL": {
-        "transplant_rate": 52.6316,
-        "waitlist_death_rate": 15.7895,
-        "delisting_rate": 14.0351,
-        "n": 57
+        "transplant_rate": 53.2258,
+        "waitlist_death_rate": 12.9032,
+        "delisting_rate": 16.129,
+        "n": 62
       },
       "NJUH": {
-        "transplant_rate": 60.2941,
-        "waitlist_death_rate": 1.4706,
-        "delisting_rate": 10.2941,
-        "n": 68
+        "transplant_rate": 55.4217,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 12.0482,
+        "n": 83
       },
       "NYCP": {
-        "transplant_rate": 74.6667,
-        "waitlist_death_rate": 3.3333,
-        "delisting_rate": 3.3333,
-        "n": 150
+        "transplant_rate": 74.8387,
+        "waitlist_death_rate": 1.9355,
+        "delisting_rate": 7.0968,
+        "n": 155
       },
       "NYFL": {
-        "transplant_rate": 54.7619,
-        "waitlist_death_rate": 8.7302,
-        "delisting_rate": 14.2857,
-        "n": 126
+        "transplant_rate": 59.434,
+        "waitlist_death_rate": 12.2642,
+        "delisting_rate": 11.3208,
+        "n": 106
       },
       "NYMA": {
-        "transplant_rate": 70.1754,
-        "waitlist_death_rate": 1.7544,
-        "delisting_rate": 5.2632,
-        "n": 57
+        "transplant_rate": 66.0714,
+        "waitlist_death_rate": 3.5714,
+        "delisting_rate": 8.9286,
+        "n": 56
       },
       "NYMS": {
-        "transplant_rate": 68.3544,
-        "waitlist_death_rate": 8.0169,
-        "delisting_rate": 8.0169,
-        "n": 237
+        "transplant_rate": 68.0672,
+        "waitlist_death_rate": 7.9832,
+        "delisting_rate": 8.4034,
+        "n": 238
       },
       "NYNS": {
-        "transplant_rate": 73.8255,
-        "waitlist_death_rate": 3.3557,
-        "delisting_rate": 8.7248,
-        "n": 149
+        "transplant_rate": 71.8954,
+        "waitlist_death_rate": 2.6144,
+        "delisting_rate": 10.4575,
+        "n": 153
       },
       "NYNY": {
-        "transplant_rate": 61.8182,
-        "waitlist_death_rate": 4.5455,
-        "delisting_rate": 6.3636,
-        "n": 110
+        "transplant_rate": 64.9573,
+        "waitlist_death_rate": 4.2735,
+        "delisting_rate": 7.6923,
+        "n": 117
       },
       "NYUC": {
-        "transplant_rate": 84.0708,
-        "waitlist_death_rate": 1.7699,
-        "delisting_rate": 6.1947,
-        "n": 113
+        "transplant_rate": 82.9787,
+        "waitlist_death_rate": 0.7092,
+        "delisting_rate": 6.383,
+        "n": 141
       },
       "NYWC": {
-        "transplant_rate": 62.069,
-        "waitlist_death_rate": 8.046,
-        "delisting_rate": 11.4943,
-        "n": 87
+        "transplant_rate": 62.3377,
+        "waitlist_death_rate": 9.0909,
+        "delisting_rate": 12.987,
+        "n": 77
       },
       "OHCC": {
-        "transplant_rate": 81.3953,
-        "waitlist_death_rate": 4.6512,
-        "delisting_rate": 5.814,
+        "transplant_rate": 83.3333,
+        "waitlist_death_rate": 3.4884,
+        "delisting_rate": 8.5271,
         "n": 258
       },
       "OHCH": {
-        "transplant_rate": 50.0,
+        "transplant_rate": 22.2222,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 10
+        "n": 9
       },
       "OHCM": {
-        "transplant_rate": 72.4138,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.8966,
-        "n": 29
+        "transplant_rate": 65.7895,
+        "waitlist_death_rate": 2.6316,
+        "delisting_rate": 5.2632,
+        "n": 38
       },
       "OHOU": {
-        "transplant_rate": 78.5,
-        "waitlist_death_rate": 0.5,
-        "delisting_rate": 6.0,
-        "n": 200
+        "transplant_rate": 76.2115,
+        "waitlist_death_rate": 1.7621,
+        "delisting_rate": 5.2863,
+        "n": 227
       },
       "OHUC": {
-        "transplant_rate": 90.7609,
-        "waitlist_death_rate": 1.087,
-        "delisting_rate": 4.3478,
-        "n": 184
+        "transplant_rate": 88.8235,
+        "waitlist_death_rate": 2.9412,
+        "delisting_rate": 4.7059,
+        "n": 170
       },
       "OHUH": {
-        "transplant_rate": 72.973,
-        "waitlist_death_rate": 10.8108,
-        "delisting_rate": 10.8108,
-        "n": 37
+        "transplant_rate": 77.551,
+        "waitlist_death_rate": 10.2041,
+        "delisting_rate": 2.0408,
+        "n": 49
       },
       "OKBC": {
-        "transplant_rate": 70.7692,
+        "transplant_rate": 76.1538,
         "waitlist_death_rate": 2.3077,
         "delisting_rate": 2.3077,
         "n": 130
       },
       "OKMD": {
-        "transplant_rate": 79.1045,
-        "waitlist_death_rate": 2.9851,
-        "delisting_rate": 2.9851,
-        "n": 67
+        "transplant_rate": 95.9184,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.0408,
+        "n": 49
       },
       "ORUO": {
-        "transplant_rate": 68.8525,
+        "transplant_rate": 72.4409,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 9.8361,
-        "n": 122
-      },
-      "ORVA": {
-        "transplant_rate": 59.0909,
-        "waitlist_death_rate": 9.0909,
-        "delisting_rate": 4.5455,
-        "n": 22
-      },
-      "PAAE": {
-        "transplant_rate": 60.2041,
-        "waitlist_death_rate": 10.2041,
-        "delisting_rate": 10.2041,
-        "n": 98
-      },
-      "PAAG": {
-        "transplant_rate": 80.2469,
-        "waitlist_death_rate": 4.9383,
-        "delisting_rate": 4.9383,
-        "n": 81
-      },
-      "PACH": {
-        "transplant_rate": 77.1429,
-        "waitlist_death_rate": 5.7143,
-        "delisting_rate": 0.0,
-        "n": 35
-      },
-      "PACP": {
-        "transplant_rate": 76.1905,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 14.2857,
-        "n": 21
-      },
-      "PAGM": {
-        "transplant_rate": 40.0,
-        "waitlist_death_rate": 6.6667,
-        "delisting_rate": 3.3333,
-        "n": 30
-      },
-      "PAHE": {
-        "transplant_rate": 29.1667,
-        "waitlist_death_rate": 12.5,
-        "delisting_rate": 16.6667,
-        "n": 24
-      },
-      "PAPT": {
-        "transplant_rate": 73.1844,
-        "waitlist_death_rate": 2.7933,
-        "delisting_rate": 7.2626,
-        "n": 179
-      },
-      "PATJ": {
-        "transplant_rate": 58.6538,
-        "waitlist_death_rate": 9.6154,
-        "delisting_rate": 6.7308,
-        "n": 104
-      },
-      "PATU": {
-        "transplant_rate": 53.3333,
-        "waitlist_death_rate": 13.3333,
-        "delisting_rate": 20.0,
-        "n": 15
-      },
-      "PAUP": {
-        "transplant_rate": 59.9156,
-        "waitlist_death_rate": 4.6414,
-        "delisting_rate": 7.5949,
-        "n": 237
-      },
-      "PAVA": {
-        "transplant_rate": 47.3684,
-        "waitlist_death_rate": 2.6316,
-        "delisting_rate": 7.8947,
-        "n": 38
-      },
-      "PRSJ": {
-        "transplant_rate": 74.2857,
-        "waitlist_death_rate": 2.8571,
-        "delisting_rate": 8.5714,
-        "n": 35
-      },
-      "SCMU": {
-        "transplant_rate": 43.2692,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 2.8846,
-        "n": 104
-      },
-      "SDMK": {
-        "transplant_rate": 0.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 3
-      },
-      "TNLB": {
-        "transplant_rate": 83.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 16.6667,
-        "n": 6
-      },
-      "TNMH": {
-        "transplant_rate": 69.9115,
-        "waitlist_death_rate": 0.885,
-        "delisting_rate": 14.1593,
-        "n": 113
-      },
-      "TNVU": {
-        "transplant_rate": 75.6345,
-        "waitlist_death_rate": 2.0305,
-        "delisting_rate": 8.1218,
-        "n": 197
-      },
-      "TXAS": {
-        "transplant_rate": 81.1024,
-        "waitlist_death_rate": 3.937,
-        "delisting_rate": 6.2992,
+        "delisting_rate": 11.811,
         "n": 127
       },
+      "ORVA": {
+        "transplant_rate": 66.6667,
+        "waitlist_death_rate": 4.1667,
+        "delisting_rate": 4.1667,
+        "n": 24
+      },
+      "PAAE": {
+        "transplant_rate": 55.9633,
+        "waitlist_death_rate": 12.844,
+        "delisting_rate": 10.0917,
+        "n": 109
+      },
+      "PAAG": {
+        "transplant_rate": 87.1795,
+        "waitlist_death_rate": 1.2821,
+        "delisting_rate": 5.1282,
+        "n": 78
+      },
+      "PACH": {
+        "transplant_rate": 65.1163,
+        "waitlist_death_rate": 6.9767,
+        "delisting_rate": 2.3256,
+        "n": 43
+      },
+      "PACP": {
+        "transplant_rate": 78.2609,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 13.0435,
+        "n": 23
+      },
+      "PAGM": {
+        "transplant_rate": 42.4242,
+        "waitlist_death_rate": 6.0606,
+        "delisting_rate": 9.0909,
+        "n": 33
+      },
+      "PAHE": {
+        "transplant_rate": 31.4286,
+        "waitlist_death_rate": 11.4286,
+        "delisting_rate": 17.1429,
+        "n": 35
+      },
+      "PAPT": {
+        "transplant_rate": 69.9422,
+        "waitlist_death_rate": 4.6243,
+        "delisting_rate": 5.7803,
+        "n": 173
+      },
+      "PATJ": {
+        "transplant_rate": 57.1429,
+        "waitlist_death_rate": 8.5714,
+        "delisting_rate": 9.5238,
+        "n": 105
+      },
+      "PATU": {
+        "transplant_rate": 55.5556,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 27.7778,
+        "n": 18
+      },
+      "PAUP": {
+        "transplant_rate": 62.2318,
+        "waitlist_death_rate": 4.721,
+        "delisting_rate": 7.2961,
+        "n": 233
+      },
+      "PAVA": {
+        "transplant_rate": 47.5,
+        "waitlist_death_rate": 2.5,
+        "delisting_rate": 5.0,
+        "n": 40
+      },
+      "PRSJ": {
+        "transplant_rate": 84.6154,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.5641,
+        "n": 39
+      },
+      "SCMU": {
+        "transplant_rate": 60.1562,
+        "waitlist_death_rate": 7.8125,
+        "delisting_rate": 5.4688,
+        "n": 128
+      },
+      "TNLB": {
+        "transplant_rate": 100.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 5
+      },
+      "TNMH": {
+        "transplant_rate": 75.7282,
+        "waitlist_death_rate": 0.9709,
+        "delisting_rate": 11.6505,
+        "n": 103
+      },
+      "TNVU": {
+        "transplant_rate": 76.7241,
+        "waitlist_death_rate": 2.5862,
+        "delisting_rate": 5.1724,
+        "n": 232
+      },
+      "TXAS": {
+        "transplant_rate": 79.1667,
+        "waitlist_death_rate": 5.5556,
+        "delisting_rate": 2.7778,
+        "n": 72
+      },
       "TXBC": {
-        "transplant_rate": 59.1667,
-        "waitlist_death_rate": 3.75,
-        "delisting_rate": 5.8333,
-        "n": 240
+        "transplant_rate": 57.6512,
+        "waitlist_death_rate": 5.694,
+        "delisting_rate": 8.8968,
+        "n": 281
       },
       "TXCM": {
-        "transplant_rate": 50.0,
+        "transplant_rate": 47.0588,
+        "waitlist_death_rate": 5.8824,
+        "delisting_rate": 0.0,
+        "n": 17
+      },
+      "TXHD": {
+        "transplant_rate": 73.1707,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 7.3171,
+        "n": 41
+      },
+      "TXHH": {
+        "transplant_rate": 46.4286,
+        "waitlist_death_rate": 10.7143,
+        "delisting_rate": 3.5714,
+        "n": 28
+      },
+      "TXHI": {
+        "transplant_rate": 44.2857,
+        "waitlist_death_rate": 9.5238,
+        "delisting_rate": 10.4762,
+        "n": 210
+      },
+      "TXHS": {
+        "transplant_rate": 58.3333,
+        "waitlist_death_rate": 2.0833,
+        "delisting_rate": 11.4583,
+        "n": 96
+      },
+      "TXMC": {
+        "transplant_rate": 61.4679,
+        "waitlist_death_rate": 3.6697,
+        "delisting_rate": 9.1743,
+        "n": 109
+      },
+      "TXMH": {
+        "transplant_rate": 57.8283,
+        "waitlist_death_rate": 10.6061,
+        "delisting_rate": 8.3333,
+        "n": 396
+      },
+      "TXSP": {
+        "transplant_rate": 47.2081,
+        "waitlist_death_rate": 4.5685,
+        "delisting_rate": 10.1523,
+        "n": 197
+      },
+      "TXTC": {
+        "transplant_rate": 81.8182,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 9.0909,
+        "n": 33
+      },
+      "TXTX": {
+        "transplant_rate": 79.2793,
+        "waitlist_death_rate": 1.8018,
+        "delisting_rate": 7.2072,
+        "n": 111
+      },
+      "TXUC": {
+        "transplant_rate": 72.2222,
         "waitlist_death_rate": 5.5556,
         "delisting_rate": 5.5556,
         "n": 18
       },
-      "TXHD": {
-        "transplant_rate": 60.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 5.7143,
-        "n": 35
-      },
-      "TXHH": {
-        "transplant_rate": 46.1538,
-        "waitlist_death_rate": 15.3846,
-        "delisting_rate": 9.6154,
-        "n": 52
-      },
-      "TXHI": {
-        "transplant_rate": 41.7582,
-        "waitlist_death_rate": 6.5934,
-        "delisting_rate": 12.6374,
-        "n": 182
-      },
-      "TXHS": {
-        "transplant_rate": 53.7634,
-        "waitlist_death_rate": 1.0753,
-        "delisting_rate": 15.0538,
-        "n": 93
-      },
-      "TXMC": {
-        "transplant_rate": 68.0,
-        "waitlist_death_rate": 2.0,
-        "delisting_rate": 8.0,
-        "n": 100
-      },
-      "TXMH": {
-        "transplant_rate": 57.8667,
-        "waitlist_death_rate": 6.9333,
-        "delisting_rate": 9.3333,
-        "n": 375
-      },
-      "TXSP": {
-        "transplant_rate": 42.7948,
-        "waitlist_death_rate": 2.6201,
-        "delisting_rate": 8.2969,
-        "n": 229
-      },
-      "TXTC": {
-        "transplant_rate": 82.7586,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.8966,
-        "n": 29
-      },
-      "TXTX": {
-        "transplant_rate": 76.1589,
-        "waitlist_death_rate": 3.3113,
-        "delisting_rate": 8.6093,
-        "n": 151
-      },
-      "TXUC": {
-        "transplant_rate": 77.7778,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 11.1111,
-        "n": 9
-      },
       "TXVA": {
-        "transplant_rate": 40.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 10.0,
-        "n": 30
+        "transplant_rate": 46.3415,
+        "waitlist_death_rate": 2.439,
+        "delisting_rate": 9.7561,
+        "n": 41
       },
       "UTLD": {
-        "transplant_rate": 87.037,
-        "waitlist_death_rate": 3.7037,
-        "delisting_rate": 4.321,
-        "n": 162
+        "transplant_rate": 92.5714,
+        "waitlist_death_rate": 1.7143,
+        "delisting_rate": 2.8571,
+        "n": 175
       },
       "UTMC": {
-        "transplant_rate": 57.4468,
-        "waitlist_death_rate": 6.383,
-        "delisting_rate": 18.0851,
-        "n": 94
+        "transplant_rate": 58.9744,
+        "waitlist_death_rate": 6.4103,
+        "delisting_rate": 14.1026,
+        "n": 78
       },
       "UTPC": {
-        "transplant_rate": 42.8571,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 14.2857,
-        "n": 14
-      },
-      "VAMC": {
-        "transplant_rate": 63.5088,
-        "waitlist_death_rate": 5.2632,
-        "delisting_rate": 1.7544,
-        "n": 285
-      },
-      "VAUV": {
-        "transplant_rate": 79.1209,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 4.3956,
-        "n": 91
-      },
-      "WACH": {
-        "transplant_rate": 80.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 13.3333,
+        "transplant_rate": 60.0,
+        "waitlist_death_rate": 6.6667,
+        "delisting_rate": 6.6667,
         "n": 15
       },
+      "VAMC": {
+        "transplant_rate": 63.4483,
+        "waitlist_death_rate": 5.8621,
+        "delisting_rate": 2.4138,
+        "n": 290
+      },
+      "VAUV": {
+        "transplant_rate": 85.1064,
+        "waitlist_death_rate": 2.1277,
+        "delisting_rate": 1.0638,
+        "n": 94
+      },
+      "WACH": {
+        "transplant_rate": 76.9231,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 15.3846,
+        "n": 13
+      },
       "WASM": {
-        "transplant_rate": 65.1685,
-        "waitlist_death_rate": 6.7416,
-        "delisting_rate": 10.1124,
-        "n": 89
+        "transplant_rate": 67.5926,
+        "waitlist_death_rate": 4.6296,
+        "delisting_rate": 9.2593,
+        "n": 108
       },
       "WAUW": {
-        "transplant_rate": 74.1176,
-        "waitlist_death_rate": 4.1176,
-        "delisting_rate": 3.5294,
-        "n": 170
+        "transplant_rate": 69.4805,
+        "waitlist_death_rate": 2.5974,
+        "delisting_rate": 5.1948,
+        "n": 154
       },
       "WICH": {
-        "transplant_rate": 100.0,
+        "transplant_rate": 75.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 2
+        "delisting_rate": 25.0,
+        "n": 4
       },
       "WISE": {
-        "transplant_rate": 39.2857,
-        "waitlist_death_rate": 5.9524,
-        "delisting_rate": 25.0,
-        "n": 84
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 8.1395,
+        "delisting_rate": 23.2558,
+        "n": 86
       },
       "WISL": {
-        "transplant_rate": 41.0256,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 12.8205,
-        "n": 39
+        "transplant_rate": 38.8889,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 22.2222,
+        "n": 36
       },
       "WIUW": {
-        "transplant_rate": 69.4118,
-        "waitlist_death_rate": 3.5294,
-        "delisting_rate": 10.0,
-        "n": 170
+        "transplant_rate": 72.0238,
+        "waitlist_death_rate": 2.381,
+        "delisting_rate": 8.3333,
+        "n": 168
       }
     },
     "national": {
-      "transplant_rate": 67.1873,
-      "waitlist_death_rate": 4.4742,
-      "delisting_rate": 7.1204
-    }
+      "transplant_rate": 68.0008,
+      "waitlist_death_rate": 4.4919,
+      "delisting_rate": 7.072
+    },
+    "source_sheet": "Table B7"
   },
   "heart": {
     "centers": {
       "ALCH": {
-        "transplant_rate": 50.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 50.0,
-        "n": 4
+        "transplant_rate": 60.0,
+        "waitlist_death_rate": 20.0,
+        "delisting_rate": 10.0,
+        "n": 10
       },
       "ALUA": {
-        "transplant_rate": 71.875,
-        "waitlist_death_rate": 3.125,
+        "transplant_rate": 80.0,
+        "waitlist_death_rate": 2.8571,
         "delisting_rate": 0.0,
-        "n": 32
+        "n": 35
       },
       "ARBH": {
-        "transplant_rate": 80.0,
+        "transplant_rate": 91.6667,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 8.0,
-        "n": 25
+        "delisting_rate": 0.0,
+        "n": 24
       },
       "ARCH": {
-        "transplant_rate": 72.7273,
+        "transplant_rate": 80.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 27.2727,
-        "n": 11
+        "delisting_rate": 10.0,
+        "n": 10
       },
       "AZCH": {
-        "transplant_rate": 66.6667,
+        "transplant_rate": 73.3333,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 15
       },
       "AZGS": {
-        "transplant_rate": 77.7778,
-        "waitlist_death_rate": 1.8519,
-        "delisting_rate": 1.8519,
-        "n": 54
+        "transplant_rate": 76.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 50
       },
       "AZMC": {
-        "transplant_rate": 70.2128,
-        "waitlist_death_rate": 4.2553,
-        "delisting_rate": 10.6383,
-        "n": 47
+        "transplant_rate": 73.4694,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 6.1224,
+        "n": 49
+      },
+      "AZUA": {
+        "transplant_rate": 100.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 1
       },
       "CACH": {
-        "transplant_rate": 40.0,
-        "waitlist_death_rate": 10.0,
-        "delisting_rate": 10.0,
-        "n": 10
+        "transplant_rate": 33.3333,
+        "waitlist_death_rate": 22.2222,
+        "delisting_rate": 11.1111,
+        "n": 9
       },
       "CACL": {
-        "transplant_rate": 55.5556,
-        "waitlist_death_rate": 11.1111,
+        "transplant_rate": 43.75,
+        "waitlist_death_rate": 12.5,
         "delisting_rate": 0.0,
-        "n": 18
+        "n": 16
       },
       "CACS": {
-        "transplant_rate": 75.9259,
-        "waitlist_death_rate": 2.4691,
-        "delisting_rate": 5.5556,
-        "n": 162
+        "transplant_rate": 77.3006,
+        "waitlist_death_rate": 3.681,
+        "delisting_rate": 3.681,
+        "n": 163
       },
       "CALL": {
-        "transplant_rate": 69.4444,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 11.1111,
-        "n": 36
+        "transplant_rate": 69.2308,
+        "waitlist_death_rate": 2.5641,
+        "delisting_rate": 5.1282,
+        "n": 39
       },
       "CAMB": {
-        "transplant_rate": 50.0,
+        "transplant_rate": 40.0,
         "waitlist_death_rate": 20.0,
         "delisting_rate": 0.0,
-        "n": 10
+        "n": 5
       },
       "CAPC": {
-        "transplant_rate": 80.0,
-        "waitlist_death_rate": 4.0,
-        "delisting_rate": 4.0,
-        "n": 25
+        "transplant_rate": 70.3704,
+        "waitlist_death_rate": 3.7037,
+        "delisting_rate": 11.1111,
+        "n": 27
       },
       "CAPM": {
-        "transplant_rate": 86.6667,
-        "waitlist_death_rate": 10.0,
-        "delisting_rate": 3.3333,
-        "n": 30
-      },
-      "CASD": {
-        "transplant_rate": 90.4348,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 1.7391,
-        "n": 115
-      },
-      "CASF": {
-        "transplant_rate": 75.2381,
-        "waitlist_death_rate": 0.9524,
-        "delisting_rate": 3.8095,
-        "n": 105
-      },
-      "CASG": {
-        "transplant_rate": 88.8889,
+        "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
+        "n": 27
+      },
+      "CASD": {
+        "transplant_rate": 82.5,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 5.8333,
+        "n": 120
+      },
+      "CASF": {
+        "transplant_rate": 75.0,
+        "waitlist_death_rate": 0.9615,
+        "delisting_rate": 2.8846,
+        "n": 104
+      },
+      "CASG": {
+        "transplant_rate": 77.7778,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 11.1111,
         "n": 9
       },
       "CASH": {
-        "transplant_rate": 88.8889,
-        "waitlist_death_rate": 11.1111,
+        "transplant_rate": 87.5,
+        "waitlist_death_rate": 12.5,
         "delisting_rate": 0.0,
-        "n": 18
+        "n": 16
       },
       "CASU": {
-        "transplant_rate": 78.9474,
-        "waitlist_death_rate": 2.1053,
+        "transplant_rate": 81.0526,
+        "waitlist_death_rate": 3.1579,
         "delisting_rate": 2.1053,
         "n": 95
       },
       "CAUC": {
-        "transplant_rate": 87.5,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.25,
-        "n": 80
+        "transplant_rate": 87.0588,
+        "waitlist_death_rate": 2.3529,
+        "delisting_rate": 4.7059,
+        "n": 85
       },
       "CAUH": {
-        "transplant_rate": 63.4615,
+        "transplant_rate": 64.7059,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 3.8462,
-        "n": 52
+        "delisting_rate": 5.8824,
+        "n": 51
       },
       "COCH": {
-        "transplant_rate": 68.1818,
+        "transplant_rate": 57.1429,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 18.1818,
-        "n": 22
+        "delisting_rate": 14.2857,
+        "n": 21
       },
       "COUC": {
-        "transplant_rate": 87.5,
-        "waitlist_death_rate": 2.7778,
-        "delisting_rate": 5.5556,
-        "n": 72
+        "transplant_rate": 86.25,
+        "waitlist_death_rate": 2.5,
+        "delisting_rate": 2.5,
+        "n": 80
       },
       "CTHH": {
-        "transplant_rate": 79.4118,
-        "waitlist_death_rate": 5.8824,
+        "transplant_rate": 67.6471,
+        "waitlist_death_rate": 8.8235,
         "delisting_rate": 5.8824,
         "n": 34
       },
       "CTYN": {
-        "transplant_rate": 82.7586,
-        "waitlist_death_rate": 3.4483,
+        "transplant_rate": 84.0,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 29
+        "n": 25
       },
       "DCCH": {
         "transplant_rate": 62.5,
-        "waitlist_death_rate": 12.5,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 8
       },
       "DCWH": {
-        "transplant_rate": 71.1538,
-        "waitlist_death_rate": 3.8462,
-        "delisting_rate": 11.5385,
-        "n": 52
+        "transplant_rate": 76.4706,
+        "waitlist_death_rate": 1.9608,
+        "delisting_rate": 7.8431,
+        "n": 51
       },
       "DEAI": {
-        "transplant_rate": 100.0,
+        "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 1
@@ -2467,1003 +2439,998 @@
         "n": 8
       },
       "FLCC": {
-        "transplant_rate": 80.0,
-        "waitlist_death_rate": 1.4286,
-        "delisting_rate": 7.1429,
-        "n": 70
+        "transplant_rate": 78.6885,
+        "waitlist_death_rate": 1.6393,
+        "delisting_rate": 4.918,
+        "n": 61
       },
       "FLFH": {
-        "transplant_rate": 73.4694,
-        "waitlist_death_rate": 2.0408,
-        "delisting_rate": 8.1633,
-        "n": 49
-      },
-      "FLJD": {
-        "transplant_rate": 45.4545,
-        "waitlist_death_rate": 9.0909,
-        "delisting_rate": 18.1818,
-        "n": 11
-      },
-      "FLJM": {
-        "transplant_rate": 27.2727,
-        "waitlist_death_rate": 18.1818,
-        "delisting_rate": 9.0909,
-        "n": 11
-      },
-      "FLLM": {
-        "transplant_rate": 79.4118,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 8.8235,
-        "n": 34
-      },
-      "FLMR": {
-        "transplant_rate": 76.6667,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.6667,
-        "n": 30
-      },
-      "FLSL": {
-        "transplant_rate": 88.75,
-        "waitlist_death_rate": 2.5,
-        "delisting_rate": 0.0,
-        "n": 80
-      },
-      "FLTG": {
-        "transplant_rate": 77.2727,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.8182,
-        "n": 44
-      },
-      "FLUF": {
-        "transplant_rate": 45.7627,
-        "waitlist_death_rate": 1.6949,
-        "delisting_rate": 13.5593,
-        "n": 59
-      },
-      "GAEH": {
-        "transplant_rate": 76.1905,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 21
-      },
-      "GAEM": {
-        "transplant_rate": 69.1489,
-        "waitlist_death_rate": 6.383,
-        "delisting_rate": 3.1915,
-        "n": 94
-      },
-      "GAPH": {
-        "transplant_rate": 81.6327,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 9.1837,
-        "n": 98
-      },
-      "IAIV": {
-        "transplant_rate": 61.1111,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 11.1111,
-        "n": 18
-      },
-      "ILCH": {
-        "transplant_rate": 48.1481,
-        "waitlist_death_rate": 3.7037,
-        "delisting_rate": 11.1111,
-        "n": 27
-      },
-      "ILCM": {
-        "transplant_rate": 78.7879,
-        "waitlist_death_rate": 3.0303,
-        "delisting_rate": 0.0,
-        "n": 33
-      },
-      "ILLU": {
-        "transplant_rate": 38.0952,
-        "waitlist_death_rate": 4.7619,
-        "delisting_rate": 4.7619,
-        "n": 21
-      },
-      "ILNM": {
-        "transplant_rate": 70.9091,
-        "waitlist_death_rate": 1.8182,
-        "delisting_rate": 7.2727,
-        "n": 55
-      },
-      "ILSF": {
-        "transplant_rate": 38.4615,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 38.4615,
-        "n": 13
-      },
-      "ILUC": {
-        "transplant_rate": 76.25,
-        "waitlist_death_rate": 1.25,
-        "delisting_rate": 2.5,
-        "n": 80
-      },
-      "INIM": {
-        "transplant_rate": 43.5897,
-        "waitlist_death_rate": 10.2564,
-        "delisting_rate": 10.2564,
-        "n": 39
-      },
-      "INLH": {
-        "transplant_rate": 25.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 4
-      },
-      "INSV": {
-        "transplant_rate": 73.5294,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 5.8824,
-        "n": 34
-      },
-      "KSUK": {
-        "transplant_rate": 67.3913,
-        "waitlist_death_rate": 2.1739,
-        "delisting_rate": 8.6957,
-        "n": 46
-      },
-      "KYJH": {
-        "transplant_rate": 55.5556,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 33.3333,
-        "n": 27
-      },
-      "KYKC": {
-        "transplant_rate": 28.5714,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 14.2857,
-        "n": 7
-      },
-      "KYUK": {
-        "transplant_rate": 85.2941,
-        "waitlist_death_rate": 2.9412,
-        "delisting_rate": 5.8824,
-        "n": 34
-      },
-      "LAOF": {
-        "transplant_rate": 51.4286,
-        "waitlist_death_rate": 11.4286,
-        "delisting_rate": 17.1429,
-        "n": 35
-      },
-      "MABI": {
-        "transplant_rate": 100.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 12
-      },
-      "MACH": {
-        "transplant_rate": 47.0588,
-        "waitlist_death_rate": 11.7647,
-        "delisting_rate": 11.7647,
-        "n": 17
-      },
-      "MAMG": {
-        "transplant_rate": 93.1034,
-        "waitlist_death_rate": 1.7241,
-        "delisting_rate": 1.7241,
-        "n": 58
-      },
-      "MANM": {
-        "transplant_rate": 56.0,
-        "waitlist_death_rate": 8.0,
-        "delisting_rate": 0.0,
-        "n": 75
-      },
-      "MAPB": {
-        "transplant_rate": 58.3333,
-        "waitlist_death_rate": 8.3333,
-        "delisting_rate": 0.0,
-        "n": 24
-      },
-      "MDJH": {
-        "transplant_rate": 58.3333,
-        "waitlist_death_rate": 2.7778,
-        "delisting_rate": 19.4444,
-        "n": 36
-      },
-      "MDUM": {
-        "transplant_rate": 54.5455,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 9.0909,
-        "n": 22
-      },
-      "MICH": {
-        "transplant_rate": 100.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 2
-      },
-      "MIHF": {
-        "transplant_rate": 61.2903,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 19.3548,
-        "n": 31
-      },
-      "MISH": {
-        "transplant_rate": 63.6364,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 4.5455,
-        "n": 22
-      },
-      "MIUM": {
-        "transplant_rate": 62.963,
-        "waitlist_death_rate": 9.8765,
-        "delisting_rate": 2.4691,
-        "n": 81
-      },
-      "MNAN": {
-        "transplant_rate": 89.4737,
-        "waitlist_death_rate": 5.2632,
-        "delisting_rate": 0.0,
-        "n": 19
-      },
-      "MNCM": {
-        "transplant_rate": 42.8571,
-        "waitlist_death_rate": 14.2857,
-        "delisting_rate": 0.0,
-        "n": 7
-      },
-      "MNMC": {
-        "transplant_rate": 74.6988,
-        "waitlist_death_rate": 1.2048,
-        "delisting_rate": 2.4096,
-        "n": 83
-      },
-      "MNUM": {
-        "transplant_rate": 75.4386,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 57
-      },
-      "MOBH": {
-        "transplant_rate": 74.5763,
-        "waitlist_death_rate": 3.3898,
-        "delisting_rate": 5.0847,
-        "n": 59
-      },
-      "MOCG": {
-        "transplant_rate": 33.3333,
-        "waitlist_death_rate": 16.6667,
-        "delisting_rate": 16.6667,
-        "n": 6
-      },
-      "MOCH": {
-        "transplant_rate": 57.1429,
-        "waitlist_death_rate": 4.7619,
-        "delisting_rate": 0.0,
-        "n": 21
-      },
-      "MOCM": {
-        "transplant_rate": 80.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 15
-      },
-      "MOLH": {
-        "transplant_rate": 88.8889,
-        "waitlist_death_rate": 2.2222,
-        "delisting_rate": 2.2222,
-        "n": 45
-      },
-      "MSUM": {
-        "transplant_rate": 61.1111,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 18
-      },
-      "NCBG": {
-        "transplant_rate": 90.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 10.0,
-        "n": 10
-      },
-      "NCCM": {
-        "transplant_rate": 81.8182,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 7.7922,
-        "n": 77
-      },
-      "NCDU": {
-        "transplant_rate": 84.9711,
-        "waitlist_death_rate": 4.0462,
-        "delisting_rate": 1.1561,
-        "n": 173
-      },
-      "NCMH": {
-        "transplant_rate": 42.8571,
-        "waitlist_death_rate": 9.5238,
-        "delisting_rate": 23.8095,
-        "n": 21
-      },
-      "NEUN": {
-        "transplant_rate": 76.7442,
-        "waitlist_death_rate": 4.6512,
-        "delisting_rate": 0.0,
-        "n": 43
-      },
-      "NJBI": {
-        "transplant_rate": 71.875,
-        "waitlist_death_rate": 3.125,
-        "delisting_rate": 12.5,
-        "n": 32
-      },
-      "NJRW": {
-        "transplant_rate": 40.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 10.0,
-        "n": 10
-      },
-      "NYCP": {
-        "transplant_rate": 69.0909,
-        "waitlist_death_rate": 1.8182,
-        "delisting_rate": 3.6364,
-        "n": 110
-      },
-      "NYFL": {
-        "transplant_rate": 53.0612,
-        "waitlist_death_rate": 4.0816,
-        "delisting_rate": 4.0816,
-        "n": 49
-      },
-      "NYMA": {
-        "transplant_rate": 80.6452,
-        "waitlist_death_rate": 6.4516,
-        "delisting_rate": 0.0,
-        "n": 31
-      },
-      "NYMS": {
-        "transplant_rate": 81.25,
-        "waitlist_death_rate": 4.1667,
-        "delisting_rate": 0.0,
-        "n": 48
-      },
-      "NYNS": {
-        "transplant_rate": 84.375,
+        "transplant_rate": 70.8333,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 6.25,
-        "n": 32
+        "n": 48
       },
-      "NYNY": {
-        "transplant_rate": 42.8571,
-        "waitlist_death_rate": 3.5714,
-        "delisting_rate": 0.0,
-        "n": 28
-      },
-      "NYUC": {
-        "transplant_rate": 73.2673,
-        "waitlist_death_rate": 5.9406,
-        "delisting_rate": 0.9901,
-        "n": 101
-      },
-      "NYWC": {
-        "transplant_rate": 69.5652,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 19.5652,
-        "n": 46
-      },
-      "OHCC": {
-        "transplant_rate": 45.1923,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 5.7692,
-        "n": 104
-      },
-      "OHCH": {
-        "transplant_rate": 66.6667,
-        "waitlist_death_rate": 0.0,
+      "FLJD": {
+        "transplant_rate": 44.4444,
+        "waitlist_death_rate": 22.2222,
         "delisting_rate": 11.1111,
         "n": 9
       },
-      "OHCM": {
-        "transplant_rate": 52.6316,
-        "waitlist_death_rate": 5.2632,
+      "FLJM": {
+        "transplant_rate": 25.0,
+        "waitlist_death_rate": 8.3333,
+        "delisting_rate": 8.3333,
+        "n": 12
+      },
+      "FLLM": {
+        "transplant_rate": 74.0741,
+        "waitlist_death_rate": 3.7037,
+        "delisting_rate": 7.4074,
+        "n": 27
+      },
+      "FLMR": {
+        "transplant_rate": 85.7143,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.0408,
+        "n": 49
+      },
+      "FLSL": {
+        "transplant_rate": 91.4286,
+        "waitlist_death_rate": 1.4286,
         "delisting_rate": 0.0,
-        "n": 19
+        "n": 70
       },
-      "OHOU": {
-        "transplant_rate": 74.2857,
-        "waitlist_death_rate": 2.8571,
-        "delisting_rate": 8.5714,
-        "n": 35
+      "FLTG": {
+        "transplant_rate": 85.7143,
+        "waitlist_death_rate": 1.5873,
+        "delisting_rate": 3.1746,
+        "n": 63
       },
-      "OHTC": {
-        "transplant_rate": 86.3636,
+      "FLUF": {
+        "transplant_rate": 56.8627,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 4.5455,
-        "n": 22
+        "delisting_rate": 9.8039,
+        "n": 51
       },
-      "OHUC": {
-        "transplant_rate": 46.6667,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.6667,
+      "GAEH": {
+        "transplant_rate": 66.6667,
+        "waitlist_death_rate": 6.6667,
+        "delisting_rate": 0.0,
         "n": 15
       },
-      "OHUH": {
-        "transplant_rate": 55.5556,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 11.1111,
-        "n": 18
+      "GAEM": {
+        "transplant_rate": 70.1031,
+        "waitlist_death_rate": 4.1237,
+        "delisting_rate": 4.1237,
+        "n": 97
       },
-      "OKBC": {
-        "transplant_rate": 52.9412,
+      "GAPH": {
+        "transplant_rate": 84.8485,
+        "waitlist_death_rate": 1.0101,
+        "delisting_rate": 3.0303,
+        "n": 99
+      },
+      "IAIV": {
+        "transplant_rate": 75.0,
         "waitlist_death_rate": 0.0,
+        "delisting_rate": 12.5,
+        "n": 8
+      },
+      "ILCH": {
+        "transplant_rate": 62.069,
+        "waitlist_death_rate": 6.8966,
+        "delisting_rate": 6.8966,
+        "n": 29
+      },
+      "ILCM": {
+        "transplant_rate": 78.125,
+        "waitlist_death_rate": 3.125,
         "delisting_rate": 0.0,
-        "n": 17
+        "n": 32
       },
-      "ORSV": {
-        "transplant_rate": 85.0,
+      "ILLU": {
+        "transplant_rate": 30.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 20
       },
-      "ORUO": {
-        "transplant_rate": 66.6667,
+      "ILNM": {
+        "transplant_rate": 69.4915,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
+        "delisting_rate": 5.0847,
+        "n": 59
+      },
+      "ILSF": {
+        "transplant_rate": 60.0,
+        "waitlist_death_rate": 6.6667,
+        "delisting_rate": 13.3333,
         "n": 15
       },
-      "PAAG": {
-        "transplant_rate": 79.4118,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 2.9412,
-        "n": 34
+      "ILUC": {
+        "transplant_rate": 75.3086,
+        "waitlist_death_rate": 1.2346,
+        "delisting_rate": 3.7037,
+        "n": 81
       },
-      "PACH": {
+      "INIM": {
+        "transplant_rate": 40.9091,
+        "waitlist_death_rate": 4.5455,
+        "delisting_rate": 11.3636,
+        "n": 44
+      },
+      "INSV": {
+        "transplant_rate": 58.3333,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.7778,
+        "n": 36
+      },
+      "KSUK": {
+        "transplant_rate": 78.125,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 32
+      },
+      "KYJH": {
+        "transplant_rate": 63.6364,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 21.2121,
+        "n": 33
+      },
+      "KYKC": {
+        "transplant_rate": 41.6667,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 8.3333,
+        "n": 12
+      },
+      "KYUK": {
+        "transplant_rate": 63.1579,
+        "waitlist_death_rate": 5.2632,
+        "delisting_rate": 7.8947,
+        "n": 38
+      },
+      "LAOF": {
+        "transplant_rate": 51.7241,
+        "waitlist_death_rate": 3.4483,
+        "delisting_rate": 6.8966,
+        "n": 29
+      },
+      "MABI": {
+        "transplant_rate": 96.875,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 32
+      },
+      "MACH": {
+        "transplant_rate": 57.1429,
+        "waitlist_death_rate": 28.5714,
+        "delisting_rate": 0.0,
+        "n": 14
+      },
+      "MAMG": {
+        "transplant_rate": 87.3016,
+        "waitlist_death_rate": 4.7619,
+        "delisting_rate": 1.5873,
+        "n": 63
+      },
+      "MANM": {
+        "transplant_rate": 70.1493,
+        "waitlist_death_rate": 2.9851,
+        "delisting_rate": 0.0,
+        "n": 67
+      },
+      "MAPB": {
+        "transplant_rate": 78.125,
+        "waitlist_death_rate": 3.125,
+        "delisting_rate": 3.125,
+        "n": 32
+      },
+      "MDJH": {
+        "transplant_rate": 82.1429,
+        "waitlist_death_rate": 1.7857,
+        "delisting_rate": 10.7143,
+        "n": 56
+      },
+      "MDUM": {
         "transplant_rate": 55.1724,
         "waitlist_death_rate": 6.8966,
         "delisting_rate": 3.4483,
         "n": 29
       },
-      "PACP": {
-        "transplant_rate": 52.381,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 9.5238,
-        "n": 21
-      },
-      "PAHE": {
-        "transplant_rate": 52.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 16.0,
-        "n": 25
-      },
-      "PAPT": {
-        "transplant_rate": 87.234,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 4.2553,
-        "n": 47
-      },
-      "PATJ": {
-        "transplant_rate": 56.6667,
-        "waitlist_death_rate": 6.6667,
-        "delisting_rate": 6.6667,
-        "n": 30
-      },
-      "PATU": {
-        "transplant_rate": 83.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 18
-      },
-      "PAUP": {
-        "transplant_rate": 61.5385,
-        "waitlist_death_rate": 3.8462,
-        "delisting_rate": 1.9231,
-        "n": 52
-      },
-      "PRCC": {
-        "transplant_rate": 75.0,
+      "MICH": {
+        "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 4
       },
-      "SCCH": {
+      "MIHF": {
+        "transplant_rate": 60.8696,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 15.2174,
+        "n": 46
+      },
+      "MISH": {
+        "transplant_rate": 75.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 28
+      },
+      "MIUM": {
+        "transplant_rate": 60.6061,
+        "waitlist_death_rate": 13.6364,
+        "delisting_rate": 3.0303,
+        "n": 66
+      },
+      "MNAN": {
+        "transplant_rate": 84.6154,
+        "waitlist_death_rate": 7.6923,
+        "delisting_rate": 0.0,
+        "n": 13
+      },
+      "MNCM": {
+        "transplant_rate": 28.5714,
+        "waitlist_death_rate": 28.5714,
+        "delisting_rate": 14.2857,
+        "n": 7
+      },
+      "MNMC": {
+        "transplant_rate": 76.4706,
+        "waitlist_death_rate": 1.1765,
+        "delisting_rate": 2.3529,
+        "n": 85
+      },
+      "MNUM": {
+        "transplant_rate": 68.0,
+        "waitlist_death_rate": 2.0,
+        "delisting_rate": 4.0,
+        "n": 50
+      },
+      "MOBH": {
+        "transplant_rate": 74.5763,
+        "waitlist_death_rate": 5.0847,
+        "delisting_rate": 6.7797,
+        "n": 59
+      },
+      "MOCG": {
+        "transplant_rate": 80.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 5
+      },
+      "MOCH": {
+        "transplant_rate": 57.1429,
+        "waitlist_death_rate": 4.7619,
+        "delisting_rate": 4.7619,
+        "n": 21
+      },
+      "MOCM": {
+        "transplant_rate": 66.6667,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 11.1111,
+        "n": 9
+      },
+      "MOLH": {
+        "transplant_rate": 94.1176,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.9412,
+        "n": 34
+      },
+      "MSUM": {
+        "transplant_rate": 52.6316,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 19
+      },
+      "NCBG": {
+        "transplant_rate": 95.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 5.0,
+        "n": 20
+      },
+      "NCCM": {
+        "transplant_rate": 82.1429,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 8.3333,
+        "n": 84
+      },
+      "NCDU": {
+        "transplant_rate": 82.6347,
+        "waitlist_death_rate": 4.1916,
+        "delisting_rate": 0.5988,
+        "n": 167
+      },
+      "NCMH": {
+        "transplant_rate": 40.0,
+        "waitlist_death_rate": 8.0,
+        "delisting_rate": 12.0,
+        "n": 25
+      },
+      "NEUN": {
+        "transplant_rate": 73.6842,
+        "waitlist_death_rate": 5.2632,
+        "delisting_rate": 0.0,
+        "n": 38
+      },
+      "NJBI": {
+        "transplant_rate": 54.5455,
+        "waitlist_death_rate": 9.0909,
+        "delisting_rate": 13.6364,
+        "n": 22
+      },
+      "NJRW": {
         "transplant_rate": 50.0,
-        "waitlist_death_rate": 6.25,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 6.25,
         "n": 16
       },
-      "SCMU": {
-        "transplant_rate": 73.6111,
-        "waitlist_death_rate": 1.3889,
-        "delisting_rate": 2.7778,
-        "n": 72
+      "NYCP": {
+        "transplant_rate": 68.2171,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.3256,
+        "n": 129
       },
-      "TNBM": {
-        "transplant_rate": 68.9655,
-        "waitlist_death_rate": 6.8966,
+      "NYFL": {
+        "transplant_rate": 40.0,
+        "waitlist_death_rate": 1.8182,
+        "delisting_rate": 9.0909,
+        "n": 55
+      },
+      "NYMA": {
+        "transplant_rate": 68.4211,
+        "waitlist_death_rate": 2.6316,
+        "delisting_rate": 2.6316,
+        "n": 38
+      },
+      "NYMS": {
+        "transplant_rate": 78.5714,
+        "waitlist_death_rate": 7.1429,
         "delisting_rate": 0.0,
-        "n": 29
+        "n": 42
       },
-      "TNLB": {
-        "transplant_rate": 76.9231,
+      "NYNS": {
+        "transplant_rate": 70.5882,
+        "waitlist_death_rate": 2.9412,
+        "delisting_rate": 11.7647,
+        "n": 34
+      },
+      "NYNY": {
+        "transplant_rate": 46.4286,
+        "waitlist_death_rate": 3.5714,
+        "delisting_rate": 0.0,
+        "n": 28
+      },
+      "NYUC": {
+        "transplant_rate": 69.2308,
+        "waitlist_death_rate": 4.8077,
+        "delisting_rate": 0.9615,
+        "n": 104
+      },
+      "NYWC": {
+        "transplant_rate": 75.7576,
+        "waitlist_death_rate": 3.0303,
+        "delisting_rate": 12.1212,
+        "n": 33
+      },
+      "OHCC": {
+        "transplant_rate": 48.2143,
+        "waitlist_death_rate": 9.8214,
+        "delisting_rate": 1.7857,
+        "n": 112
+      },
+      "OHCH": {
+        "transplant_rate": 70.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 20.0,
+        "n": 10
+      },
+      "OHCM": {
+        "transplant_rate": 70.0,
+        "waitlist_death_rate": 10.0,
+        "delisting_rate": 10.0,
+        "n": 20
+      },
+      "OHOU": {
+        "transplant_rate": 75.0,
+        "waitlist_death_rate": 4.5455,
+        "delisting_rate": 9.0909,
+        "n": 44
+      },
+      "OHTC": {
+        "transplant_rate": 95.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 20
+      },
+      "OHUC": {
+        "transplant_rate": 53.3333,
+        "waitlist_death_rate": 6.6667,
+        "delisting_rate": 0.0,
+        "n": 15
+      },
+      "OHUH": {
+        "transplant_rate": 45.8333,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 8.3333,
+        "n": 24
+      },
+      "OKBC": {
+        "transplant_rate": 42.8571,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 4.7619,
+        "n": 21
+      },
+      "OKCM": {
+        "transplant_rate": 40.0,
+        "waitlist_death_rate": 20.0,
+        "delisting_rate": 0.0,
+        "n": 5
+      },
+      "ORSV": {
+        "transplant_rate": 68.4211,
+        "waitlist_death_rate": 5.2632,
+        "delisting_rate": 10.5263,
+        "n": 19
+      },
+      "ORUO": {
+        "transplant_rate": 73.913,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 23
+      },
+      "PAAG": {
+        "transplant_rate": 74.0741,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 27
+      },
+      "PACH": {
+        "transplant_rate": 57.6923,
+        "waitlist_death_rate": 7.6923,
+        "delisting_rate": 0.0,
+        "n": 26
+      },
+      "PACP": {
+        "transplant_rate": 42.8571,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 21
+      },
+      "PAHE": {
+        "transplant_rate": 38.4615,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 7.6923,
         "n": 13
       },
-      "TNST": {
-        "transplant_rate": 94.7368,
+      "PAPT": {
+        "transplant_rate": 87.5,
+        "waitlist_death_rate": 2.5,
+        "delisting_rate": 5.0,
+        "n": 40
+      },
+      "PATJ": {
+        "transplant_rate": 33.3333,
+        "waitlist_death_rate": 19.0476,
+        "delisting_rate": 14.2857,
+        "n": 21
+      },
+      "PATU": {
+        "transplant_rate": 80.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 1.7544,
-        "n": 57
+        "delisting_rate": 0.0,
+        "n": 10
+      },
+      "PAUP": {
+        "transplant_rate": 63.7931,
+        "waitlist_death_rate": 3.4483,
+        "delisting_rate": 1.7241,
+        "n": 58
+      },
+      "PRCC": {
+        "transplant_rate": 0.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 1
+      },
+      "SCCH": {
+        "transplant_rate": 57.1429,
+        "waitlist_death_rate": 4.7619,
+        "delisting_rate": 0.0,
+        "n": 21
+      },
+      "SCMU": {
+        "transplant_rate": 69.863,
+        "waitlist_death_rate": 1.3699,
+        "delisting_rate": 4.1096,
+        "n": 73
+      },
+      "TNBM": {
+        "transplant_rate": 76.0,
+        "waitlist_death_rate": 4.0,
+        "delisting_rate": 0.0,
+        "n": 25
+      },
+      "TNLB": {
+        "transplant_rate": 71.4286,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 21.4286,
+        "n": 14
+      },
+      "TNST": {
+        "transplant_rate": 89.3617,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 4.2553,
+        "n": 47
       },
       "TNVU": {
-        "transplant_rate": 81.2865,
-        "waitlist_death_rate": 2.924,
-        "delisting_rate": 3.5088,
-        "n": 171
+        "transplant_rate": 80.9045,
+        "waitlist_death_rate": 2.5126,
+        "delisting_rate": 3.5176,
+        "n": 199
       },
       "TXCM": {
         "transplant_rate": 65.9574,
         "waitlist_death_rate": 4.2553,
-        "delisting_rate": 6.383,
+        "delisting_rate": 2.1277,
         "n": 47
       },
       "TXCT": {
-        "transplant_rate": 55.5556,
+        "transplant_rate": 61.5385,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 9
+        "n": 13
       },
       "TXDL": {
-        "transplant_rate": 46.6667,
-        "waitlist_death_rate": 20.0,
-        "delisting_rate": 6.6667,
-        "n": 15
+        "transplant_rate": 62.5,
+        "waitlist_death_rate": 6.25,
+        "delisting_rate": 6.25,
+        "n": 16
       },
       "TXHD": {
-        "transplant_rate": 66.6667,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.6667,
-        "n": 15
-      },
-      "TXHH": {
-        "transplant_rate": 58.5366,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 7.3171,
-        "n": 41
-      },
-      "TXHI": {
-        "transplant_rate": 67.6471,
-        "waitlist_death_rate": 8.8235,
-        "delisting_rate": 0.0,
-        "n": 34
-      },
-      "TXHS": {
-        "transplant_rate": 56.1644,
-        "waitlist_death_rate": 4.1096,
-        "delisting_rate": 8.2192,
-        "n": 73
-      },
-      "TXJS": {
-        "transplant_rate": 16.6667,
-        "waitlist_death_rate": 16.6667,
-        "delisting_rate": 0.0,
-        "n": 6
-      },
-      "TXMH": {
-        "transplant_rate": 69.2308,
-        "waitlist_death_rate": 1.2821,
-        "delisting_rate": 6.4103,
-        "n": 78
-      },
-      "TXSP": {
-        "transplant_rate": 73.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 5.0,
-        "n": 60
-      },
-      "TXSW": {
-        "transplant_rate": 91.4286,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 2.8571,
-        "n": 35
-      },
-      "TXTC": {
-        "transplant_rate": 64.5161,
-        "waitlist_death_rate": 6.4516,
-        "delisting_rate": 3.2258,
-        "n": 31
-      },
-      "TXTX": {
-        "transplant_rate": 80.8824,
-        "waitlist_death_rate": 1.4706,
-        "delisting_rate": 2.9412,
-        "n": 68
-      },
-      "TXVA": {
-        "transplant_rate": 85.7143,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 7
-      },
-      "UTLD": {
-        "transplant_rate": 73.5294,
-        "waitlist_death_rate": 2.9412,
-        "delisting_rate": 0.0,
-        "n": 34
-      },
-      "UTMC": {
-        "transplant_rate": 63.4146,
-        "waitlist_death_rate": 2.439,
-        "delisting_rate": 4.878,
-        "n": 41
-      },
-      "UTPC": {
-        "transplant_rate": 20.0,
-        "waitlist_death_rate": 5.0,
-        "delisting_rate": 5.0,
-        "n": 20
-      },
-      "VAFH": {
-        "transplant_rate": 79.3651,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 3.1746,
-        "n": 63
-      },
-      "VAMC": {
-        "transplant_rate": 70.4918,
-        "waitlist_death_rate": 1.6393,
-        "delisting_rate": 0.0,
-        "n": 61
-      },
-      "VAMV": {
-        "transplant_rate": 44.4444,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 9
-      },
-      "VANG": {
-        "transplant_rate": 82.1429,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 3.5714,
-        "n": 28
-      },
-      "VAUV": {
-        "transplant_rate": 82.9268,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 2.439,
-        "n": 41
-      },
-      "WACH": {
-        "transplant_rate": 45.8333,
-        "waitlist_death_rate": 4.1667,
-        "delisting_rate": 4.1667,
-        "n": 24
-      },
-      "WASH": {
-        "transplant_rate": 58.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 16.6667,
-        "n": 12
-      },
-      "WAUW": {
-        "transplant_rate": 95.0,
-        "waitlist_death_rate": 1.25,
-        "delisting_rate": 0.0,
-        "n": 80
-      },
-      "WICH": {
-        "transplant_rate": 66.6667,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 8.3333,
-        "n": 12
-      },
-      "WISE": {
-        "transplant_rate": 73.6842,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 10.5263,
-        "n": 38
-      },
-      "WISL": {
-        "transplant_rate": 68.5714,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 2.8571,
-        "n": 35
-      },
-      "WIUW": {
-        "transplant_rate": 83.871,
-        "waitlist_death_rate": 3.2258,
-        "delisting_rate": 6.4516,
-        "n": 31
-      },
-      "WVWU": {
-        "transplant_rate": 83.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 12
-      }
-    },
-    "national": {
-      "transplant_rate": 72.0049,
-      "waitlist_death_rate": 2.8816,
-      "delisting_rate": 5.117
-    }
-  },
-  "lung": {
-    "centers": {
-      "ALUA": {
-        "transplant_rate": 62.069,
-        "waitlist_death_rate": 6.8966,
-        "delisting_rate": 0.0,
-        "n": 29
-      },
-      "AZSJ": {
-        "transplant_rate": 94.5652,
-        "waitlist_death_rate": 1.087,
-        "delisting_rate": 1.087,
-        "n": 92
-      },
-      "AZUA": {
         "transplant_rate": 82.3529,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 17
       },
-      "CACS": {
-        "transplant_rate": 90.4762,
-        "waitlist_death_rate": 2.381,
-        "delisting_rate": 0.0,
-        "n": 84
-      },
-      "CAPC": {
-        "transplant_rate": 50.0,
+      "TXHH": {
+        "transplant_rate": 53.3333,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 50.0,
-        "n": 2
+        "delisting_rate": 4.4444,
+        "n": 45
       },
-      "CASD": {
-        "transplant_rate": 89.2857,
-        "waitlist_death_rate": 5.3571,
-        "delisting_rate": 0.0,
-        "n": 56
-      },
-      "CASF": {
-        "transplant_rate": 92.0792,
-        "waitlist_death_rate": 0.9901,
-        "delisting_rate": 1.9802,
-        "n": 101
-      },
-      "CASU": {
-        "transplant_rate": 77.7778,
-        "waitlist_death_rate": 1.3889,
-        "delisting_rate": 1.3889,
-        "n": 72
-      },
-      "CAUC": {
-        "transplant_rate": 91.0112,
-        "waitlist_death_rate": 3.3708,
-        "delisting_rate": 0.0,
-        "n": 89
-      },
-      "CAUH": {
-        "transplant_rate": 73.0769,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 7.6923,
-        "n": 26
-      },
-      "COUC": {
-        "transplant_rate": 92.4528,
-        "waitlist_death_rate": 3.7736,
-        "delisting_rate": 1.8868,
-        "n": 53
-      },
-      "FLFH": {
-        "transplant_rate": 72.7273,
-        "waitlist_death_rate": 4.5455,
-        "delisting_rate": 4.5455,
-        "n": 22
-      },
-      "FLJM": {
-        "transplant_rate": 89.0411,
-        "waitlist_death_rate": 2.7397,
-        "delisting_rate": 6.8493,
-        "n": 73
-      },
-      "FLSL": {
-        "transplant_rate": 87.5,
-        "waitlist_death_rate": 1.5625,
-        "delisting_rate": 6.25,
-        "n": 64
-      },
-      "FLTG": {
-        "transplant_rate": 78.0,
-        "waitlist_death_rate": 4.0,
-        "delisting_rate": 8.0,
+      "TXHI": {
+        "transplant_rate": 70.0,
+        "waitlist_death_rate": 6.0,
+        "delisting_rate": 2.0,
         "n": 50
       },
-      "FLUF": {
-        "transplant_rate": 95.0,
+      "TXHS": {
+        "transplant_rate": 60.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 2.5,
-        "n": 40
+        "delisting_rate": 11.4286,
+        "n": 70
+      },
+      "TXJS": {
+        "transplant_rate": 33.3333,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 6
+      },
+      "TXMH": {
+        "transplant_rate": 65.0602,
+        "waitlist_death_rate": 3.6145,
+        "delisting_rate": 4.8193,
+        "n": 83
+      },
+      "TXSP": {
+        "transplant_rate": 72.4138,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 6.8966,
+        "n": 58
+      },
+      "TXSW": {
+        "transplant_rate": 84.375,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 6.25,
+        "n": 32
+      },
+      "TXTC": {
+        "transplant_rate": 52.381,
+        "waitlist_death_rate": 4.7619,
+        "delisting_rate": 0.0,
+        "n": 42
+      },
+      "TXTX": {
+        "transplant_rate": 78.125,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 1.5625,
+        "n": 64
+      },
+      "TXVA": {
+        "transplant_rate": 60.0,
+        "waitlist_death_rate": 10.0,
+        "delisting_rate": 10.0,
+        "n": 10
+      },
+      "UTLD": {
+        "transplant_rate": 71.4286,
+        "waitlist_death_rate": 2.8571,
+        "delisting_rate": 0.0,
+        "n": 35
+      },
+      "UTMC": {
+        "transplant_rate": 66.6667,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 5.5556,
+        "n": 36
+      },
+      "UTPC": {
+        "transplant_rate": 26.3158,
+        "waitlist_death_rate": 10.5263,
+        "delisting_rate": 5.2632,
+        "n": 19
+      },
+      "VAFH": {
+        "transplant_rate": 75.0,
+        "waitlist_death_rate": 2.0833,
+        "delisting_rate": 10.4167,
+        "n": 48
+      },
+      "VAMC": {
+        "transplant_rate": 69.2308,
+        "waitlist_death_rate": 1.9231,
+        "delisting_rate": 1.9231,
+        "n": 52
+      },
+      "VANG": {
+        "transplant_rate": 76.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 8.0,
+        "n": 25
+      },
+      "VAUV": {
+        "transplant_rate": 76.4706,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 8.8235,
+        "n": 34
+      },
+      "WACH": {
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 9.0909,
+        "delisting_rate": 9.0909,
+        "n": 22
+      },
+      "WASH": {
+        "transplant_rate": 61.1111,
+        "waitlist_death_rate": 5.5556,
+        "delisting_rate": 11.1111,
+        "n": 18
+      },
+      "WAUW": {
+        "transplant_rate": 88.0952,
+        "waitlist_death_rate": 1.1905,
+        "delisting_rate": 2.381,
+        "n": 84
+      },
+      "WICH": {
+        "transplant_rate": 100.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 4
+      },
+      "WISE": {
+        "transplant_rate": 75.8621,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 10.3448,
+        "n": 29
+      },
+      "WISL": {
+        "transplant_rate": 60.7143,
+        "waitlist_death_rate": 3.5714,
+        "delisting_rate": 3.5714,
+        "n": 28
+      },
+      "WIUW": {
+        "transplant_rate": 66.6667,
+        "waitlist_death_rate": 4.1667,
+        "delisting_rate": 4.1667,
+        "n": 24
+      },
+      "WVWU": {
+        "transplant_rate": 81.8182,
+        "waitlist_death_rate": 9.0909,
+        "delisting_rate": 0.0,
+        "n": 11
+      }
+    },
+    "national": {
+      "transplant_rate": 71.503,
+      "waitlist_death_rate": 2.9677,
+      "delisting_rate": 4.4255
+    },
+    "source_sheet": "Table B7"
+  },
+  "lung": {
+    "centers": {
+      "ALUA": {
+        "transplant_rate": 64.0,
+        "waitlist_death_rate": 20.0,
+        "delisting_rate": 0.0,
+        "n": 25
+      },
+      "AZSJ": {
+        "transplant_rate": 95.1456,
+        "waitlist_death_rate": 0.9709,
+        "delisting_rate": 1.9417,
+        "n": 103
+      },
+      "AZUA": {
+        "transplant_rate": 88.2353,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 17
+      },
+      "CACS": {
+        "transplant_rate": 92.7711,
+        "waitlist_death_rate": 2.4096,
+        "delisting_rate": 0.0,
+        "n": 83
+      },
+      "CAPC": {
+        "transplant_rate": 100.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 1
+      },
+      "CASD": {
+        "transplant_rate": 94.7368,
+        "waitlist_death_rate": 1.7544,
+        "delisting_rate": 1.7544,
+        "n": 57
+      },
+      "CASF": {
+        "transplant_rate": 90.0901,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 3.6036,
+        "n": 111
+      },
+      "CASU": {
+        "transplant_rate": 80.2326,
+        "waitlist_death_rate": 2.3256,
+        "delisting_rate": 1.1628,
+        "n": 86
+      },
+      "CAUC": {
+        "transplant_rate": 93.4066,
+        "waitlist_death_rate": 1.0989,
+        "delisting_rate": 2.1978,
+        "n": 91
+      },
+      "CAUH": {
+        "transplant_rate": 80.0,
+        "waitlist_death_rate": 4.0,
+        "delisting_rate": 8.0,
+        "n": 25
+      },
+      "COUC": {
+        "transplant_rate": 95.8333,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.0833,
+        "n": 48
+      },
+      "FLFH": {
+        "transplant_rate": 66.6667,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 13.3333,
+        "n": 15
+      },
+      "FLJM": {
+        "transplant_rate": 92.2078,
+        "waitlist_death_rate": 2.5974,
+        "delisting_rate": 3.8961,
+        "n": 77
+      },
+      "FLSL": {
+        "transplant_rate": 84.9315,
+        "waitlist_death_rate": 1.3699,
+        "delisting_rate": 9.589,
+        "n": 73
+      },
+      "FLTG": {
+        "transplant_rate": 74.6032,
+        "waitlist_death_rate": 3.1746,
+        "delisting_rate": 6.3492,
+        "n": 63
+      },
+      "FLUF": {
+        "transplant_rate": 95.1613,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 1.6129,
+        "n": 62
       },
       "GAEM": {
-        "transplant_rate": 88.0,
+        "transplant_rate": 86.9565,
         "waitlist_death_rate": 0.0,
+        "delisting_rate": 4.3478,
+        "n": 23
+      },
+      "IAIV": {
+        "transplant_rate": 72.0,
+        "waitlist_death_rate": 4.0,
         "delisting_rate": 4.0,
         "n": 25
       },
-      "IAIV": {
-        "transplant_rate": 82.6087,
-        "waitlist_death_rate": 4.3478,
-        "delisting_rate": 0.0,
-        "n": 23
-      },
       "ILLU": {
         "transplant_rate": 80.0,
-        "waitlist_death_rate": 2.2222,
+        "waitlist_death_rate": 8.8889,
         "delisting_rate": 2.2222,
         "n": 45
       },
       "ILNM": {
-        "transplant_rate": 94.6429,
-        "waitlist_death_rate": 1.7857,
-        "delisting_rate": 2.6786,
-        "n": 112
+        "transplant_rate": 96.2687,
+        "waitlist_death_rate": 1.4925,
+        "delisting_rate": 1.4925,
+        "n": 134
       },
       "ILUC": {
-        "transplant_rate": 44.4444,
+        "transplant_rate": 50.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 9
+        "n": 6
       },
       "INIM": {
         "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 54
+        "n": 37
       },
       "KYJH": {
-        "transplant_rate": 95.8333,
+        "transplant_rate": 96.6667,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 4.1667,
-        "n": 24
-      },
-      "KYUK": {
-        "transplant_rate": 93.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
+        "delisting_rate": 3.3333,
         "n": 30
       },
-      "LAOF": {
-        "transplant_rate": 11.1111,
-        "waitlist_death_rate": 11.1111,
-        "delisting_rate": 0.0,
-        "n": 9
-      },
-      "MACH": {
-        "transplant_rate": 50.0,
-        "waitlist_death_rate": 25.0,
+      "KYUK": {
+        "transplant_rate": 100.0,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 4
       },
+      "LAOF": {
+        "transplant_rate": 69.2308,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 7.6923,
+        "n": 13
+      },
+      "MACH": {
+        "transplant_rate": 60.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 20.0,
+        "n": 5
+      },
       "MAMG": {
-        "transplant_rate": 91.0714,
-        "waitlist_death_rate": 1.7857,
+        "transplant_rate": 95.5224,
+        "waitlist_death_rate": 1.4925,
+        "delisting_rate": 1.4925,
+        "n": 67
+      },
+      "MAPB": {
+        "transplant_rate": 84.9057,
+        "waitlist_death_rate": 11.3208,
+        "delisting_rate": 0.0,
+        "n": 53
+      },
+      "MDJH": {
+        "transplant_rate": 88.3721,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 2.3256,
+        "n": 43
+      },
+      "MDUM": {
+        "transplant_rate": 83.7209,
+        "waitlist_death_rate": 2.3256,
+        "delisting_rate": 2.3256,
+        "n": 43
+      },
+      "MIHF": {
+        "transplant_rate": 42.2222,
+        "waitlist_death_rate": 4.4444,
+        "delisting_rate": 8.8889,
+        "n": 45
+      },
+      "MISH": {
+        "transplant_rate": 79.2453,
+        "waitlist_death_rate": 7.5472,
+        "delisting_rate": 1.8868,
+        "n": 53
+      },
+      "MIUM": {
+        "transplant_rate": 70.8333,
+        "waitlist_death_rate": 8.3333,
+        "delisting_rate": 0.0,
+        "n": 24
+      },
+      "MNMC": {
+        "transplant_rate": 88.2353,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 1.1765,
+        "n": 85
+      },
+      "MNUM": {
+        "transplant_rate": 98.2143,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 56
       },
-      "MAPB": {
-        "transplant_rate": 90.9091,
-        "waitlist_death_rate": 4.5455,
-        "delisting_rate": 0.0,
-        "n": 44
+      "MOBH": {
+        "transplant_rate": 93.3333,
+        "waitlist_death_rate": 2.2222,
+        "delisting_rate": 2.2222,
+        "n": 45
       },
-      "MDJH": {
-        "transplant_rate": 85.7143,
+      "MOCH": {
+        "transplant_rate": 75.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 42
+        "n": 4
       },
-      "MDUM": {
-        "transplant_rate": 86.4865,
-        "waitlist_death_rate": 5.4054,
+      "NCDU": {
+        "transplant_rate": 92.2222,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 1.1111,
+        "n": 90
+      },
+      "NCMH": {
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 37
+        "n": 6
       },
-      "MIHF": {
-        "transplant_rate": 54.7619,
-        "waitlist_death_rate": 4.7619,
-        "delisting_rate": 7.1429,
-        "n": 42
+      "NEUN": {
+        "transplant_rate": 78.5714,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 21.4286,
+        "n": 14
       },
-      "MISH": {
-        "transplant_rate": 82.6923,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 1.9231,
-        "n": 52
+      "NJBI": {
+        "transplant_rate": 94.4444,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 18
       },
-      "MIUM": {
-        "transplant_rate": 64.2857,
+      "NYCP": {
+        "transplant_rate": 85.6,
+        "waitlist_death_rate": 1.6,
+        "delisting_rate": 3.2,
+        "n": 125
+      },
+      "NYMA": {
+        "transplant_rate": 78.5714,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 3.5714,
         "n": 28
       },
-      "MNMC": {
-        "transplant_rate": 91.0256,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 1.2821,
-        "n": 78
-      },
-      "MNUM": {
-        "transplant_rate": 97.4359,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 39
-      },
-      "MOBH": {
-        "transplant_rate": 85.0,
-        "waitlist_death_rate": 3.3333,
-        "delisting_rate": 3.3333,
-        "n": 60
-      },
-      "MOCH": {
-        "transplant_rate": 83.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 16.6667,
-        "n": 6
-      },
-      "NCDU": {
-        "transplant_rate": 89.7727,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 1.1364,
-        "n": 88
-      },
-      "NCMH": {
-        "transplant_rate": 61.5385,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 15.3846,
-        "n": 13
-      },
-      "NEUN": {
-        "transplant_rate": 73.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 20.0,
-        "n": 15
-      },
-      "NJBI": {
-        "transplant_rate": 85.7143,
-        "waitlist_death_rate": 7.1429,
-        "delisting_rate": 0.0,
-        "n": 14
-      },
-      "NYCP": {
-        "transplant_rate": 86.4865,
-        "waitlist_death_rate": 4.5045,
-        "delisting_rate": 2.7027,
-        "n": 111
-      },
-      "NYMA": {
-        "transplant_rate": 61.9048,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 9.5238,
-        "n": 21
-      },
       "NYMS": {
-        "transplant_rate": 73.5294,
-        "waitlist_death_rate": 2.9412,
-        "delisting_rate": 5.8824,
-        "n": 34
+        "transplant_rate": 78.125,
+        "waitlist_death_rate": 3.125,
+        "delisting_rate": 0.0,
+        "n": 32
       },
       "NYNS": {
-        "transplant_rate": 47.3684,
-        "waitlist_death_rate": 10.5263,
-        "delisting_rate": 10.5263,
-        "n": 19
+        "transplant_rate": 55.5556,
+        "waitlist_death_rate": 11.1111,
+        "delisting_rate": 16.6667,
+        "n": 18
       },
       "NYUC": {
-        "transplant_rate": 92.2078,
-        "waitlist_death_rate": 2.5974,
+        "transplant_rate": 90.1099,
+        "waitlist_death_rate": 3.2967,
         "delisting_rate": 0.0,
-        "n": 77
+        "n": 91
       },
       "OHCC": {
-        "transplant_rate": 80.5882,
-        "waitlist_death_rate": 2.9412,
-        "delisting_rate": 6.4706,
-        "n": 170
+        "transplant_rate": 81.0458,
+        "waitlist_death_rate": 3.268,
+        "delisting_rate": 7.1895,
+        "n": 153
       },
       "OHCH": {
         "transplant_rate": 100.0,
@@ -3472,161 +3439,162 @@
         "n": 1
       },
       "OHCM": {
-        "transplant_rate": 0.0,
+        "transplant_rate": 20.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 4
+        "n": 5
       },
       "OHOU": {
-        "transplant_rate": 94.8276,
+        "transplant_rate": 95.5224,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 3.4483,
-        "n": 58
+        "delisting_rate": 2.9851,
+        "n": 67
       },
       "OHUH": {
-        "transplant_rate": 78.5714,
-        "waitlist_death_rate": 7.1429,
+        "transplant_rate": 70.5882,
+        "waitlist_death_rate": 5.8824,
         "delisting_rate": 0.0,
-        "n": 14
+        "n": 17
       },
       "OKBC": {
-        "transplant_rate": 75.0,
-        "waitlist_death_rate": 3.125,
+        "transplant_rate": 80.0,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 32
+        "n": 30
       },
       "PACH": {
-        "transplant_rate": 50.0,
+        "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 50.0,
-        "n": 2
+        "delisting_rate": 100.0,
+        "n": 1
       },
       "PACP": {
-        "transplant_rate": 75.0,
+        "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 4
       },
       "PAPT": {
-        "transplant_rate": 92.3077,
-        "waitlist_death_rate": 3.0769,
-        "delisting_rate": 1.5385,
-        "n": 65
+        "transplant_rate": 96.0,
+        "waitlist_death_rate": 4.0,
+        "delisting_rate": 0.0,
+        "n": 50
       },
       "PATU": {
-        "transplant_rate": 79.5276,
-        "waitlist_death_rate": 4.7244,
-        "delisting_rate": 1.5748,
+        "transplant_rate": 83.4646,
+        "waitlist_death_rate": 2.3622,
+        "delisting_rate": 0.7874,
         "n": 127
       },
       "PAUP": {
-        "transplant_rate": 80.0,
-        "waitlist_death_rate": 1.5385,
-        "delisting_rate": 10.7692,
-        "n": 65
+        "transplant_rate": 78.8732,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 11.2676,
+        "n": 71
       },
       "SCMU": {
-        "transplant_rate": 100.0,
+        "transplant_rate": 94.7368,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 16
+        "n": 19
       },
       "TNVU": {
-        "transplant_rate": 93.9394,
+        "transplant_rate": 92.7083,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 1.0101,
-        "n": 99
+        "delisting_rate": 2.0833,
+        "n": 96
       },
       "TXBC": {
-        "transplant_rate": 84.8485,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 6.0606,
-        "n": 33
+        "transplant_rate": 84.375,
+        "waitlist_death_rate": 9.375,
+        "delisting_rate": 0.0,
+        "n": 32
       },
       "TXHH": {
-        "transplant_rate": 66.6667,
+        "transplant_rate": 76.9231,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 5.5556,
-        "n": 18
+        "delisting_rate": 7.6923,
+        "n": 13
       },
       "TXHI": {
-        "transplant_rate": 88.3721,
-        "waitlist_death_rate": 2.3256,
-        "delisting_rate": 6.9767,
-        "n": 86
+        "transplant_rate": 93.1373,
+        "waitlist_death_rate": 1.9608,
+        "delisting_rate": 3.9216,
+        "n": 102
       },
       "TXHS": {
+        "transplant_rate": 33.3333,
+        "waitlist_death_rate": 16.6667,
+        "delisting_rate": 0.0,
+        "n": 6
+      },
+      "TXMH": {
+        "transplant_rate": 83.7209,
+        "waitlist_death_rate": 4.6512,
+        "delisting_rate": 1.1628,
+        "n": 86
+      },
+      "TXSP": {
+        "transplant_rate": 81.8182,
+        "waitlist_death_rate": 6.8182,
+        "delisting_rate": 4.5455,
+        "n": 88
+      },
+      "TXTC": {
+        "transplant_rate": 80.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 20.0,
+        "n": 10
+      },
+      "TXTX": {
+        "transplant_rate": 85.0,
+        "waitlist_death_rate": 2.5,
+        "delisting_rate": 0.0,
+        "n": 40
+      },
+      "UTMC": {
+        "transplant_rate": 90.2439,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 41
+      },
+      "VAFH": {
+        "transplant_rate": 87.7193,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 3.5088,
+        "n": 57
+      },
+      "VAUV": {
+        "transplant_rate": 93.1034,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 3.4483,
+        "n": 29
+      },
+      "WAUW": {
+        "transplant_rate": 70.2703,
+        "waitlist_death_rate": 2.7027,
+        "delisting_rate": 1.3514,
+        "n": 74
+      },
+      "WISE": {
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 25.0,
+        "n": 4
+      },
+      "WIUW": {
         "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 1
-      },
-      "TXMH": {
-        "transplant_rate": 81.7204,
-        "waitlist_death_rate": 5.3763,
-        "delisting_rate": 4.3011,
-        "n": 93
-      },
-      "TXSP": {
-        "transplant_rate": 82.5,
-        "waitlist_death_rate": 7.5,
-        "delisting_rate": 1.25,
-        "n": 80
-      },
-      "TXTC": {
-        "transplant_rate": 83.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 16.6667,
-        "n": 6
-      },
-      "TXTX": {
-        "transplant_rate": 84.2105,
-        "waitlist_death_rate": 2.6316,
-        "delisting_rate": 2.6316,
-        "n": 38
-      },
-      "UTMC": {
-        "transplant_rate": 88.8889,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 36
-      },
-      "VAFH": {
-        "transplant_rate": 78.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 5.0,
         "n": 60
-      },
-      "VAUV": {
-        "transplant_rate": 88.8889,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 27
-      },
-      "WAUW": {
-        "transplant_rate": 76.1194,
-        "waitlist_death_rate": 2.9851,
-        "delisting_rate": 1.4925,
-        "n": 67
-      },
-      "WISE": {
-        "transplant_rate": 55.5556,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 11.1111,
-        "n": 9
-      },
-      "WIUW": {
-        "transplant_rate": 98.3607,
-        "waitlist_death_rate": 1.6393,
-        "delisting_rate": 0.0,
-        "n": 61
       }
     },
     "national": {
-      "transplant_rate": 85.1178,
-      "waitlist_death_rate": 2.5947,
-      "delisting_rate": 2.9526
-    }
+      "transplant_rate": 86.4159,
+      "waitlist_death_rate": 2.2975,
+      "delisting_rate": 2.9294
+    },
+    "source_sheet": "Table B7"
   },
   "pancreas": {
     "centers": {
@@ -3646,7 +3614,7 @@
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 3
       },
       "CAGH": {
         "transplant_rate": 0.0,
@@ -3655,16 +3623,22 @@
         "n": 1
       },
       "CALL": {
-        "transplant_rate": 33.3333,
+        "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 16.6667,
-        "n": 6
+        "delisting_rate": 33.3333,
+        "n": 3
       },
       "CAPC": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 4
+      },
+      "CAPM": {
+        "transplant_rate": 0.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 1
       },
       "CASF": {
         "transplant_rate": 0.0,
@@ -3678,23 +3652,17 @@
         "delisting_rate": 0.0,
         "n": 1
       },
-      "CASU": {
-        "transplant_rate": 100.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 1
-      },
       "CAUC": {
-        "transplant_rate": 33.3333,
+        "transplant_rate": 50.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 3
+        "n": 2
       },
       "CAUH": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 3
+        "n": 2
       },
       "COUC": {
         "transplant_rate": 0.0,
@@ -3703,22 +3671,28 @@
         "n": 4
       },
       "DCGU": {
-        "transplant_rate": 0.0,
+        "transplant_rate": 25.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 22.2222,
-        "n": 9
-      },
-      "FLJM": {
-        "transplant_rate": 41.6667,
-        "waitlist_death_rate": 8.3333,
         "delisting_rate": 8.3333,
         "n": 12
+      },
+      "FLJM": {
+        "transplant_rate": 41.1765,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 5.8824,
+        "n": 17
       },
       "FLSL": {
         "transplant_rate": 12.5,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 8
+      },
+      "FLUF": {
+        "transplant_rate": 0.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 1
       },
       "GAEM": {
         "transplant_rate": 0.0,
@@ -3730,13 +3704,13 @@
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 1
       },
       "IAIV": {
-        "transplant_rate": 0.0,
+        "transplant_rate": 33.3333,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 5
+        "n": 3
       },
       "ILLU": {
         "transplant_rate": 0.0,
@@ -3747,44 +3721,44 @@
       "ILNM": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 9
+        "delisting_rate": 20.0,
+        "n": 5
       },
       "ILPL": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 1
       },
       "ILUC": {
-        "transplant_rate": 0.0,
+        "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 1
       },
       "ILUI": {
-        "transplant_rate": 75.0,
+        "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 4
+        "n": 1
       },
       "INIM": {
-        "transplant_rate": 43.75,
-        "waitlist_death_rate": 6.25,
-        "delisting_rate": 0.0,
-        "n": 16
+        "transplant_rate": 45.0,
+        "waitlist_death_rate": 5.0,
+        "delisting_rate": 5.0,
+        "n": 20
       },
       "KYJH": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 3
       },
       "LAOF": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 1
       },
       "LATU": {
         "transplant_rate": 0.0,
@@ -3796,43 +3770,37 @@
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 1
+        "n": 2
       },
       "MABI": {
-        "transplant_rate": 0.0,
+        "transplant_rate": 10.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 4
-      },
-      "MACH": {
-        "transplant_rate": 0.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 1
+        "n": 10
       },
       "MAMG": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 7
+        "n": 2
       },
       "MAPB": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 3
       },
       "MDJH": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 3
       },
       "MDUM": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 1
+        "delisting_rate": 50.0,
+        "n": 2
       },
       "MIHF": {
         "transplant_rate": 50.0,
@@ -3843,26 +3811,20 @@
       "MIUM": {
         "transplant_rate": 12.5,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 25.0,
+        "delisting_rate": 12.5,
         "n": 8
       },
       "MNMC": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 4
+        "n": 5
       },
       "MNUM": {
         "transplant_rate": 0.0,
-        "waitlist_death_rate": 6.25,
-        "delisting_rate": 12.5,
-        "n": 16
-      },
-      "MOBH": {
-        "transplant_rate": 0.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 1
+        "waitlist_death_rate": 8.3333,
+        "delisting_rate": 25.0,
+        "n": 12
       },
       "NCBG": {
         "transplant_rate": 0.0,
@@ -3871,10 +3833,10 @@
         "n": 3
       },
       "NCDU": {
-        "transplant_rate": 33.3333,
-        "waitlist_death_rate": 0.0,
+        "transplant_rate": 25.0,
+        "waitlist_death_rate": 12.5,
         "delisting_rate": 0.0,
-        "n": 3
+        "n": 8
       },
       "NCMH": {
         "transplant_rate": 0.0,
@@ -3883,16 +3845,16 @@
         "n": 1
       },
       "NEUN": {
-        "transplant_rate": 55.5556,
-        "waitlist_death_rate": 11.1111,
-        "delisting_rate": 11.1111,
-        "n": 9
+        "transplant_rate": 66.6667,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 6
       },
       "NJHK": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 25.0,
-        "n": 4
+        "delisting_rate": 33.3333,
+        "n": 3
       },
       "NJRW": {
         "transplant_rate": 0.0,
@@ -3906,41 +3868,35 @@
         "delisting_rate": 0.0,
         "n": 2
       },
-      "NVUM": {
-        "transplant_rate": 100.0,
+      "NYCP": {
+        "transplant_rate": 41.6667,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 3
-      },
-      "NYCP": {
-        "transplant_rate": 50.0,
-        "waitlist_death_rate": 16.6667,
-        "delisting_rate": 0.0,
-        "n": 6
+        "n": 12
       },
       "NYEC": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 100.0,
-        "n": 1
+        "delisting_rate": 50.0,
+        "n": 2
       },
       "NYFL": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 100.0,
-        "n": 1
+        "delisting_rate": 50.0,
+        "n": 2
       },
       "NYMA": {
         "transplant_rate": 0.0,
-        "waitlist_death_rate": 50.0,
+        "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 1
       },
       "NYMS": {
-        "transplant_rate": 23.0769,
-        "waitlist_death_rate": 7.6923,
+        "transplant_rate": 13.3333,
+        "waitlist_death_rate": 6.6667,
         "delisting_rate": 0.0,
-        "n": 13
+        "n": 15
       },
       "NYNY": {
         "transplant_rate": 0.0,
@@ -3951,8 +3907,8 @@
       "NYUC": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 10.0,
-        "n": 10
+        "delisting_rate": 16.6667,
+        "n": 6
       },
       "NYUM": {
         "transplant_rate": 0.0,
@@ -3961,18 +3917,30 @@
         "n": 1
       },
       "OHCC": {
-        "transplant_rate": 0.0,
-        "waitlist_death_rate": 0.0,
+        "transplant_rate": 14.2857,
+        "waitlist_death_rate": 14.2857,
         "delisting_rate": 0.0,
-        "n": 5
+        "n": 7
       },
       "OHCM": {
-        "transplant_rate": 66.6667,
+        "transplant_rate": 50.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 3
+        "n": 2
+      },
+      "OHOU": {
+        "transplant_rate": 100.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 1
       },
       "OHUC": {
+        "transplant_rate": 0.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 33.3333,
+        "n": 3
+      },
+      "ORUO": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 50.0,
@@ -3988,7 +3956,7 @@
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 1
+        "n": 2
       },
       "PALV": {
         "transplant_rate": 0.0,
@@ -3997,16 +3965,16 @@
         "n": 2
       },
       "PAPT": {
-        "transplant_rate": 11.1111,
-        "waitlist_death_rate": 0.0,
+        "transplant_rate": 6.6667,
+        "waitlist_death_rate": 6.6667,
         "delisting_rate": 0.0,
-        "n": 9
+        "n": 15
       },
       "PATJ": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 33.3333,
-        "n": 3
+        "delisting_rate": 0.0,
+        "n": 2
       },
       "PAUP": {
         "transplant_rate": 0.0,
@@ -4015,52 +3983,46 @@
         "n": 8
       },
       "SCMU": {
-        "transplant_rate": 14.2857,
+        "transplant_rate": 20.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 7
+        "n": 10
       },
-      "SDMK": {
+      "TNMH": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 1
-      },
-      "TNMH": {
-        "transplant_rate": 16.6667,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 6
+        "n": 5
       },
       "TNVU": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 3
+        "n": 1
       },
-      "TXHD": {
-        "transplant_rate": 33.3333,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 3
-      },
-      "TXHS": {
+      "TXAS": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 2
       },
-      "TXJS": {
-        "transplant_rate": 0.0,
+      "TXHD": {
+        "transplant_rate": 25.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 100.0,
-        "n": 1
+        "delisting_rate": 0.0,
+        "n": 4
+      },
+      "TXHS": {
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 2
       },
       "TXMH": {
-        "transplant_rate": 12.5,
-        "waitlist_death_rate": 12.5,
+        "transplant_rate": 20.0,
+        "waitlist_death_rate": 20.0,
         "delisting_rate": 0.0,
-        "n": 8
+        "n": 5
       },
       "TXSW": {
         "transplant_rate": 0.0,
@@ -4068,11 +4030,17 @@
         "delisting_rate": 0.0,
         "n": 1
       },
+      "TXTX": {
+        "transplant_rate": 0.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 50.0,
+        "n": 2
+      },
       "UTMC": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 1
+        "n": 2
       },
       "VAFH": {
         "transplant_rate": 0.0,
@@ -4096,136 +4064,138 @@
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
+        "n": 1
+      },
+      "WISE": {
+        "transplant_rate": 100.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 1
       },
       "WISL": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 50.0,
-        "n": 2
+        "delisting_rate": 100.0,
+        "n": 1
       },
       "WIUW": {
         "transplant_rate": 75.0,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 8.3333,
-        "n": 12
+        "delisting_rate": 12.5,
+        "n": 16
       }
     },
     "national": {
-      "transplant_rate": 17.3375,
-      "waitlist_death_rate": 2.7864,
-      "delisting_rate": 6.192
-    }
+      "transplant_rate": 19.2878,
+      "waitlist_death_rate": 2.3739,
+      "delisting_rate": 6.5282
+    },
+    "source_sheet": "Table B7"
   },
   "intestine": {
     "centers": {
       "CAPC": {
-        "transplant_rate": 33.3333,
+        "transplant_rate": 20.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 6
+        "n": 5
       },
       "CAUC": {
-        "transplant_rate": 16.6667,
+        "transplant_rate": 40.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 6
+        "n": 5
       },
       "DCGU": {
-        "transplant_rate": 70.0,
+        "transplant_rate": 66.6667,
         "waitlist_death_rate": 0.0,
-        "delisting_rate": 5.0,
-        "n": 20
+        "delisting_rate": 11.1111,
+        "n": 18
       },
       "FLJM": {
-        "transplant_rate": 50.0,
-        "waitlist_death_rate": 5.5556,
-        "delisting_rate": 5.5556,
-        "n": 18
+        "transplant_rate": 59.0909,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 4.5455,
+        "n": 22
       },
       "ILCM": {
         "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 2
-      },
-      "ILUI": {
-        "transplant_rate": 66.6667,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 6
-      },
-      "INIM": {
-        "transplant_rate": 54.5455,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
-        "n": 11
-      },
-      "MACH": {
-        "transplant_rate": 0.0,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 0.0,
         "n": 1
       },
-      "MIHF": {
+      "ILUI": {
         "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 2
       },
-      "NCDU": {
-        "transplant_rate": 33.3333,
+      "INIM": {
+        "transplant_rate": 63.6364,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
-        "n": 3
-      },
-      "NEUN": {
-        "transplant_rate": 63.6364,
-        "waitlist_death_rate": 9.0909,
-        "delisting_rate": 9.0909,
         "n": 11
       },
-      "NYCP": {
-        "transplant_rate": 66.6667,
-        "waitlist_death_rate": 16.6667,
-        "delisting_rate": 0.0,
-        "n": 6
-      },
-      "NYMS": {
-        "transplant_rate": 61.5385,
-        "waitlist_death_rate": 7.6923,
-        "delisting_rate": 7.6923,
-        "n": 13
-      },
-      "OHCC": {
-        "transplant_rate": 64.2857,
-        "waitlist_death_rate": 0.0,
-        "delisting_rate": 7.1429,
-        "n": 14
-      },
-      "OHCM": {
+      "MIHF": {
         "transplant_rate": 50.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 4
       },
-      "PACH": {
-        "transplant_rate": 0.0,
+      "NCDU": {
+        "transplant_rate": 30.0,
+        "waitlist_death_rate": 10.0,
+        "delisting_rate": 0.0,
+        "n": 10
+      },
+      "NEUN": {
+        "transplant_rate": 70.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 10
+      },
+      "NYCP": {
+        "transplant_rate": 71.4286,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 7
+      },
+      "NYMS": {
+        "transplant_rate": 55.5556,
+        "waitlist_death_rate": 11.1111,
+        "delisting_rate": 0.0,
+        "n": 9
+      },
+      "OHCC": {
+        "transplant_rate": 50.0,
+        "waitlist_death_rate": 0.0,
+        "delisting_rate": 0.0,
+        "n": 12
+      },
+      "OHCM": {
+        "transplant_rate": 100.0,
         "waitlist_death_rate": 0.0,
         "delisting_rate": 0.0,
         "n": 1
       },
-      "PAPT": {
-        "transplant_rate": 27.2727,
+      "PACH": {
+        "transplant_rate": 0.0,
         "waitlist_death_rate": 0.0,
+        "delisting_rate": 25.0,
+        "n": 4
+      },
+      "PAPT": {
+        "transplant_rate": 13.3333,
+        "waitlist_death_rate": 6.6667,
         "delisting_rate": 0.0,
-        "n": 11
+        "n": 15
       }
     },
     "national": {
-      "transplant_rate": 53.3333,
-      "waitlist_death_rate": 2.963,
-      "delisting_rate": 3.7037
-    }
+      "transplant_rate": 50.0,
+      "waitlist_death_rate": 2.2059,
+      "delisting_rate": 2.9412
+    },
+    "source_sheet": "Table B7"
   }
 }

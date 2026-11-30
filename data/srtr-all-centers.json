@@ -54,9 +54,10 @@
         "heart",
         "lung"
       ],
-      "lat": 30.6983,
-      "lon": -88.0775,
-      "geocode_source": "nominatim"
+      "lat": 33.5067,
+      "lon": -86.8032,
+      "geocode_source": "nominatim",
+      "geocode_prev": "nominatim (30.6983, -88.0775), corrected 2026-11-30 (F-07)"
     },
     "ALVA": {
       "code": "ALVA",
@@ -706,9 +707,10 @@
         "lung",
         "pancreas"
       ],
-      "lat": 28.9151,
-      "lon": -81.2852,
-      "geocode_source": "nominatim"
+      "lat": 28.5751,
+      "lon": -81.3698,
+      "geocode_source": "nominatim",
+      "geocode_prev": "nominatim (28.9151, -81.2852), corrected 2026-11-30 (F-07)"
     },
     "FLHM": {
       "code": "FLHM",
@@ -892,9 +894,10 @@
         "heart",
         "pancreas"
       ],
-      "lat": 33.4527,
-      "lon": -84.5082,
-      "geocode_source": "nominatim"
+      "lat": 33.8094,
+      "lon": -84.3954,
+      "geocode_source": "nominatim",
+      "geocode_prev": "nominatim (33.4527, -84.5082), corrected 2026-11-30 (F-07)"
     },
     "HIQM": {
       "code": "HIQM",
@@ -1093,10 +1096,11 @@
       "organs": [
         "kidney"
       ],
-      "lat": 40.0797,
-      "lon": -89.4337,
+      "lat": 41.8575,
+      "lon": -87.84,
       "geocode_source": "nominatim",
-      "city": "Hines"
+      "city": "Hines",
+      "geocode_prev": "nominatim (40.0797, -89.4337), corrected 2026-11-30 (F-07)"
     },
     "INIM": {
       "code": "INIM",
@@ -1561,9 +1565,11 @@
       "organs": [
         "heart"
       ],
-      "lat": 45.5392,
-      "lon": -94.1561,
-      "geocode_source": "nominatim"
+      "lat": 44.9713,
+      "lon": -93.2613,
+      "geocode_source": "city_median_corrected",
+      "geocode_prev": "nominatim (45.5392, -94.1561), corrected 2026-11-30 (F-07)",
+      "geocode_note": "Nominatim returns only a street centroid for 2525 Chicago Ave S; corrected to the median of verified Minneapolis centers (MNAN, MNHC, MNUM). Approximation: the campus is ~1.2 mi south of this point. Corrected 2026-11-30 (F-07)."
     },
     "MNHC": {
       "code": "MNHC",
@@ -2762,9 +2768,10 @@
       "organs": [
         "kidney"
       ],
-      "lat": 42.8857,
-      "lon": -97.3905,
-      "geocode_source": "manual_verified"
+      "lat": 43.534,
+      "lon": -96.7431,
+      "geocode_source": "nominatim",
+      "geocode_prev": "manual_verified (42.8857, -97.3905), corrected 2026-11-30 (F-07)"
     },
     "TNBM": {
       "code": "TNBM",
@@ -2774,9 +2781,10 @@
       "organs": [
         "heart"
       ],
-      "lat": 36.023,
-      "lon": -88.4124,
-      "geocode_source": "nominatim"
+      "lat": 35.1303,
+      "lon": -89.8609,
+      "geocode_source": "nominatim",
+      "geocode_prev": "nominatim (36.023, -88.4124), corrected 2026-11-30 (F-07)"
     },
     "TNEM": {
       "code": "TNEM",

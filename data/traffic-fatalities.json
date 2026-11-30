@@ -1,7 +1,8 @@
 {
   "_meta": {
     "fetchedAt": "2026-11-30T18:06:15.630Z",
-    "source": "NHTSA FARS 2024 CSV bulk download"
+    "source": "NHTSA FARS 2024 CSV bulk download",
+    "vintage": 2024
   },
   "stateFatalityRates": {
     "Montana": 1.76,

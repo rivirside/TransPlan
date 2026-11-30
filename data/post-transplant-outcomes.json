@@ -1,47 +1,47 @@
 {
   "_meta": {
-    "source": "SRTR PSR National Center-Level Summary Data (January 2025 release)",
+    "source": "SRTR PSR National Center-Level Summary Data (release 2605, July 2026)",
     "method": "Center-level post-transplant graft survival (Tables C5-C12) and patient survival (Tables C11-C20). Adult (18+) estimates only.",
     "references": [
       "https://www.srtr.org/reports/program-specific-reports/"
     ],
-    "fetchedAt": "2026-03-20T20:19:57Z",
+    "fetchedAt": "2026-11-30T16:41:36Z",
     "notes": "Risk-adjusted Bayesian hierarchical estimates. Performance ratings derived from 1-year hazard ratio 95% credible intervals vs expected. (#293: the legacy 22-city block was retired 2026-08-25 \u2014 per-center data lives in the *-centers.json files.)"
   },
   "kidney": {
-    "national_graft_survival_1yr": 95.0,
-    "national_graft_survival_3yr": 87.5,
+    "national_graft_survival_1yr": 94.9,
+    "national_graft_survival_3yr": 88.0,
     "national_patient_survival_1yr": 97.3,
-    "national_patient_survival_3yr": 91.6
+    "national_patient_survival_3yr": 92.0
   },
   "liver": {
-    "national_graft_survival_1yr": 92.4,
-    "national_graft_survival_3yr": 86.0,
+    "national_graft_survival_1yr": 92.3,
+    "national_graft_survival_3yr": 86.5,
     "national_patient_survival_1yr": 94.3,
-    "national_patient_survival_3yr": 88.3
+    "national_patient_survival_3yr": 88.8
   },
   "heart": {
-    "national_graft_survival_1yr": 92.2,
-    "national_graft_survival_3yr": 85.0,
+    "national_graft_survival_1yr": 92.1,
+    "national_graft_survival_3yr": 85.5,
     "national_patient_survival_1yr": 92.4,
-    "national_patient_survival_3yr": 85.6
+    "national_patient_survival_3yr": 86.1
   },
   "lung": {
-    "national_graft_survival_1yr": 89.6,
-    "national_graft_survival_3yr": 72.7,
-    "national_patient_survival_1yr": 90.2,
-    "national_patient_survival_3yr": 74.1
+    "national_graft_survival_1yr": 89.8,
+    "national_graft_survival_3yr": 73.7,
+    "national_patient_survival_1yr": 90.3,
+    "national_patient_survival_3yr": 75.1
   },
   "pancreas": {
     "national_graft_survival_1yr": null,
     "national_graft_survival_3yr": null,
-    "national_patient_survival_1yr": 96.6,
+    "national_patient_survival_1yr": 96.7,
     "national_patient_survival_3yr": 93.9
   },
   "intestine": {
-    "national_graft_survival_1yr": 76.3,
-    "national_graft_survival_3yr": 55.3,
-    "national_patient_survival_1yr": 82.8,
-    "national_patient_survival_3yr": 62.6
+    "national_graft_survival_1yr": 74.5,
+    "national_graft_survival_3yr": 59.0,
+    "national_patient_survival_1yr": 79.9,
+    "national_patient_survival_3yr": 67.2
   }
 }

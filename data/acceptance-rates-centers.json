@@ -3,39 +3,39 @@
     "source": "Derived from SRTR n_1yr volumes (post-transplant-outcomes-centers.json) and competing risks (competing-risks-centers.json)",
     "method": "Composite: 0.6*volume_factor + 0.4*utilization_factor, clamped to [0.3, 3.0]. volume_factor = n_1yr / organ_median_n_1yr. utilization_factor = (1 / (mortality_factor * delisting_factor)) / organ_median_utilization. Falls back to pure volume_factor when competing-risks data unavailable.",
     "volume_medians": {
-      "kidney": 249.5,
-      "liver": 180.5,
-      "heart": 64,
-      "lung": 113.5,
-      "pancreas": 22,
-      "intestine": 20
+      "kidney": 253,
+      "liver": 191,
+      "heart": 66,
+      "lung": 112.0,
+      "pancreas": 20,
+      "intestine": 16
     },
     "utilization_medians": {
-      "kidney": 1.598,
-      "liver": 1.436,
-      "heart": 1.412,
-      "lung": 1.372,
+      "kidney": 1.161,
+      "liver": 1.417,
+      "heart": 1.587,
+      "lung": 1.73,
       "pancreas": 11.111,
-      "intestine": 4.902
+      "intestine": 2.705
     },
     "centers_per_organ": {
-      "kidney": 194,
-      "liver": 116,
-      "heart": 111,
+      "kidney": 191,
+      "liver": 117,
+      "heart": 109,
       "lung": 64,
-      "pancreas": 67,
+      "pancreas": 63,
       "intestine": 5
     },
     "utilization_centers_per_organ": {
-      "kidney": 232,
-      "liver": 146,
+      "kidney": 229,
+      "liver": 143,
       "heart": 147,
       "lung": 73,
-      "pancreas": 80,
-      "intestine": 17
+      "pancreas": 81,
+      "intestine": 16
     },
-    "composite_entries": 540,
-    "volume_only_entries": 17,
+    "composite_entries": 539,
+    "volume_only_entries": 10,
     "notes": "Factor > 1.0 = more aggressive acceptor than median. Factor < 1.0 = more selective than median. National acceptance rates from SRTR/literature."
   },
   "national_acceptance_rates": {
@@ -48,971 +48,955 @@
   },
   "center_acceptance_factors": {
     "ALUA": {
-      "kidney": 1.655,
-      "liver": 1.111,
-      "heart": 0.926,
-      "lung": 0.369,
-      "pancreas": 0.636
-    },
-    "ALVA": {
-      "kidney": 0.842
+      "kidney": 1.688,
+      "liver": 1.25,
+      "heart": 0.832,
+      "lung": 0.353,
+      "pancreas": 0.65
     },
     "ARBH": {
-      "heart": 1.339
+      "heart": 3.0
     },
     "ARUA": {
-      "kidney": 1.375,
-      "liver": 1.792
+      "kidney": 1.27,
+      "liver": 1.895
     },
     "AZGS": {
-      "kidney": 1.287,
-      "liver": 1.461,
-      "heart": 2.225
+      "kidney": 0.847,
+      "liver": 1.359,
+      "heart": 3.0
     },
     "AZMC": {
       "kidney": 3.0,
       "liver": 3.0,
-      "heart": 0.873,
-      "pancreas": 2.009
+      "heart": 1.259,
+      "pancreas": 2.74
     },
     "AZSJ": {
-      "kidney": 1.119,
-      "liver": 0.394,
-      "lung": 2.461
+      "kidney": 0.609,
+      "liver": 0.3,
+      "lung": 2.056
     },
     "AZUA": {
-      "kidney": 0.758,
-      "liver": 0.487,
-      "lung": 3.0,
-      "pancreas": 0.636
+      "kidney": 0.585,
+      "liver": 0.3,
+      "lung": 2.747,
+      "pancreas": 0.7
     },
     "CACS": {
-      "kidney": 1.928,
-      "liver": 1.667,
-      "heart": 2.783,
-      "lung": 1.312
+      "kidney": 2.245,
+      "liver": 1.29,
+      "heart": 2.622,
+      "lung": 1.365
     },
     "CAGH": {
-      "kidney": 0.969,
-      "liver": 0.812
+      "kidney": 1.298,
+      "liver": 0.709
     },
     "CAIM": {
-      "kidney": 1.583
+      "kidney": 2.437
     },
     "CALA": {
-      "kidney": 3.0
+      "kidney": 1.45
     },
     "CALL": {
-      "kidney": 1.556,
-      "liver": 0.996,
-      "heart": 0.83,
-      "pancreas": 1.543
+      "kidney": 1.657,
+      "liver": 0.851,
+      "heart": 0.713,
+      "pancreas": 1.468
     },
     "CAPM": {
-      "kidney": 1.382,
-      "liver": 0.829,
-      "heart": 0.605,
-      "pancreas": 1.182
-    },
-    "CARC": {
-      "kidney": 1.245
+      "kidney": 1.642,
+      "liver": 1.018,
+      "heart": 3.0,
+      "pancreas": 1.21
     },
     "CASD": {
-      "kidney": 2.429,
-      "liver": 1.489,
-      "heart": 3.0,
-      "lung": 0.882
+      "kidney": 1.303,
+      "liver": 1.348,
+      "heart": 2.345,
+      "lung": 1.161
     },
     "CASF": {
-      "kidney": 2.769,
-      "liver": 1.672,
-      "heart": 2.522,
-      "lung": 2.382,
-      "pancreas": 1.109
+      "kidney": 2.742,
+      "liver": 1.776,
+      "heart": 2.21,
+      "lung": 1.956,
+      "pancreas": 1.0
     },
     "CASG": {
-      "heart": 0.915
+      "heart": 0.804
     },
     "CASH": {
-      "kidney": 1.887,
-      "heart": 0.633
+      "kidney": 1.232,
+      "heart": 0.553
     },
     "CASJ": {
-      "kidney": 1.625
+      "kidney": 1.176
     },
     "CASM": {
-      "kidney": 2.947,
-      "liver": 0.461
+      "kidney": 3.0,
+      "liver": 0.715
     },
     "CASU": {
-      "kidney": 1.688,
-      "liver": 1.576,
-      "heart": 1.983,
-      "lung": 1.052
+      "kidney": 2.135,
+      "liver": 1.612,
+      "heart": 1.753,
+      "lung": 1.01
     },
     "CAUC": {
-      "kidney": 2.413,
-      "liver": 1.475,
-      "heart": 2.397,
-      "lung": 1.658
+      "kidney": 2.554,
+      "liver": 1.413,
+      "heart": 1.845,
+      "lung": 1.955
     },
     "CAUH": {
-      "kidney": 1.191,
-      "liver": 1.166,
-      "heart": 1.547,
-      "lung": 0.394
+      "kidney": 1.23,
+      "liver": 1.094,
+      "heart": 1.423,
+      "lung": 0.423
     },
     "COPM": {
-      "kidney": 0.756
+      "kidney": 0.87,
+      "liver": 0.607
     },
     "COSL": {
-      "kidney": 0.853,
+      "kidney": 0.745,
       "liver": 0.3
     },
     "COUC": {
-      "kidney": 2.014,
-      "liver": 1.679,
-      "heart": 1.881,
-      "lung": 0.954,
-      "pancreas": 0.383
+      "kidney": 2.319,
+      "liver": 1.853,
+      "heart": 1.846,
+      "lung": 1.62,
+      "pancreas": 0.437
     },
     "CTHH": {
-      "kidney": 1.052,
-      "liver": 0.883,
-      "heart": 0.662
+      "kidney": 1.131,
+      "liver": 0.723,
+      "heart": 0.605
     },
     "CTYN": {
-      "kidney": 1.292,
-      "liver": 0.3,
-      "heart": 1.546
+      "kidney": 1.54,
+      "liver": 0.372,
+      "heart": 2.136
     },
     "DCGU": {
-      "kidney": 2.104,
-      "liver": 1.35,
-      "pancreas": 1.465,
-      "intestine": 1.0
+      "kidney": 2.161,
+      "liver": 1.357,
+      "pancreas": 2.335,
+      "intestine": 1.185
     },
     "DCGW": {
-      "kidney": 0.486,
-      "liver": 0.581
+      "kidney": 1.002,
+      "liver": 0.305
     },
     "DCWH": {
-      "heart": 1.295
+      "heart": 1.29
     },
     "DCWR": {
-      "kidney": 3.0
+      "kidney": 0.823
     },
     "DECC": {
-      "kidney": 1.16
+      "kidney": 0.677
     },
     "FLCC": {
-      "kidney": 1.105,
-      "liver": 0.692,
-      "heart": 1.576
+      "kidney": 1.162,
+      "liver": 0.796,
+      "heart": 1.692
     },
     "FLFH": {
-      "kidney": 1.423,
-      "liver": 0.685,
-      "heart": 1.119,
-      "lung": 0.3,
-      "pancreas": 0.909
+      "kidney": 1.207,
+      "liver": 0.707,
+      "heart": 1.429,
+      "lung": 0.503,
+      "pancreas": 1.3
     },
     "FLHM": {
       "kidney": 0.3
     },
     "FLJM": {
-      "kidney": 2.057,
-      "liver": 1.27,
-      "heart": 0.3,
-      "lung": 1.176,
-      "pancreas": 1.808,
-      "intestine": 0.539
+      "kidney": 1.873,
+      "liver": 1.119,
+      "lung": 1.115,
+      "pancreas": 1.879,
+      "intestine": 1.04
     },
     "FLLM": {
-      "kidney": 0.536,
-      "liver": 0.838,
-      "heart": 1.241
+      "kidney": 0.553,
+      "liver": 0.729,
+      "heart": 0.734
     },
     "FLMR": {
-      "kidney": 1.247,
-      "heart": 1.765
+      "kidney": 1.302,
+      "heart": 3.0
     },
     "FLSH": {
-      "kidney": 0.371
+      "kidney": 0.479
     },
     "FLSL": {
-      "kidney": 1.524,
-      "liver": 2.73,
-      "heart": 2.473,
-      "lung": 1.174,
-      "pancreas": 0.494
+      "kidney": 1.59,
+      "liver": 2.382,
+      "heart": 3.0,
+      "lung": 1.022,
+      "pancreas": 0.79
     },
     "FLTG": {
       "kidney": 3.0,
-      "liver": 2.139,
-      "heart": 1.844,
-      "lung": 0.688,
-      "pancreas": 1.227
+      "liver": 2.429,
+      "heart": 1.999,
+      "lung": 0.641,
+      "pancreas": 1.4
     },
     "FLUF": {
-      "kidney": 1.594,
-      "liver": 2.558,
-      "heart": 0.589,
+      "kidney": 1.254,
+      "liver": 3.0,
+      "heart": 0.882,
       "lung": 3.0,
-      "pancreas": 1.318
+      "pancreas": 1.18
     },
     "GAEM": {
-      "kidney": 2.347,
-      "liver": 1.195,
-      "heart": 1.537,
-      "lung": 1.021,
-      "pancreas": 1.027
+      "kidney": 2.585,
+      "liver": 1.542,
+      "heart": 1.483,
+      "lung": 1.34,
+      "pancreas": 1.15
     },
     "GAMC": {
-      "kidney": 0.74
+      "kidney": 0.931
     },
     "GAPH": {
-      "kidney": 2.635,
-      "liver": 1.448,
-      "heart": 2.655,
-      "pancreas": 0.86
+      "kidney": 2.497,
+      "liver": 1.421,
+      "heart": 3.0,
+      "pancreas": 1.24
     },
     "HIQM": {
-      "kidney": 0.543,
-      "liver": 0.427
+      "kidney": 0.615,
+      "liver": 0.486
     },
     "IAIM": {
-      "kidney": 0.858
+      "kidney": 0.952
     },
     "IAIV": {
-      "kidney": 0.645,
+      "kidney": 0.71,
       "liver": 0.3,
-      "heart": 0.573,
-      "lung": 0.843,
-      "pancreas": 0.595
+      "heart": 0.688,
+      "lung": 0.412,
+      "pancreas": 0.79
     },
     "IAVA": {
-      "kidney": 0.38
+      "kidney": 0.3
     },
     "ILCH": {
-      "kidney": 0.443,
-      "heart": 0.716
+      "kidney": 0.546,
+      "heart": 0.549
     },
     "ILLU": {
-      "kidney": 1.554,
-      "liver": 0.895,
-      "heart": 0.502,
-      "lung": 1.049,
-      "pancreas": 1.027
+      "kidney": 1.624,
+      "liver": 0.728,
+      "heart": 2.982,
+      "lung": 0.734,
+      "pancreas": 1.03
     },
     "ILMM": {
-      "kidney": 0.681
+      "kidney": 0.374
     },
     "ILNM": {
-      "kidney": 2.241,
-      "liver": 1.968,
-      "heart": 1.088,
-      "lung": 2.136,
-      "pancreas": 1.955
+      "kidney": 2.17,
+      "liver": 1.65,
+      "heart": 1.258,
+      "lung": 2.416,
+      "pancreas": 1.746
     },
     "ILPL": {
-      "kidney": 1.042,
-      "liver": 1.013,
-      "pancreas": 0.7
+      "kidney": 1.027,
+      "liver": 0.783,
+      "pancreas": 0.73
     },
     "ILSF": {
-      "kidney": 1.174,
+      "kidney": 1.058,
       "heart": 0.3
     },
     "ILUC": {
-      "kidney": 1.218,
-      "liver": 0.818,
-      "heart": 2.186,
-      "lung": 0.588,
-      "pancreas": 1.355
+      "kidney": 1.427,
+      "liver": 0.87,
+      "heart": 1.652,
+      "lung": 0.38,
+      "pancreas": 1.51
     },
     "ILUI": {
-      "kidney": 1.832,
-      "liver": 1.289,
-      "pancreas": 2.745
+      "kidney": 2.072,
+      "liver": 1.371,
+      "pancreas": 2.92
     },
     "ILVA": {
-      "kidney": 0.984
+      "kidney": 1.039
     },
     "INIM": {
-      "kidney": 1.473,
-      "liver": 2.046,
-      "heart": 0.389,
+      "kidney": 1.438,
+      "liver": 2.016,
+      "heart": 0.438,
       "lung": 3.0,
-      "pancreas": 1.49,
-      "intestine": 1.567
+      "pancreas": 1.728,
+      "intestine": 2.206
     },
     "INSV": {
-      "kidney": 0.884,
-      "heart": 1.855
+      "kidney": 0.9,
+      "heart": 2.747
     },
     "KSUK": {
-      "kidney": 1.685,
-      "liver": 0.874,
-      "heart": 1.241,
-      "pancreas": 0.727
+      "kidney": 1.303,
+      "liver": 1.042,
+      "heart": 1.868,
+      "pancreas": 0.75
     },
     "KYJH": {
-      "kidney": 0.904,
-      "liver": 1.3,
-      "heart": 0.727,
-      "lung": 1.623
+      "kidney": 0.677,
+      "liver": 3.0,
+      "heart": 0.688,
+      "lung": 1.542,
+      "pancreas": 0.7
     },
     "KYUK": {
-      "kidney": 0.741,
-      "liver": 0.639,
-      "heart": 0.836,
-      "lung": 1.188
+      "kidney": 0.807,
+      "liver": 0.608,
+      "heart": 0.567,
+      "lung": 2.859
     },
     "LAOF": {
-      "kidney": 1.34,
-      "liver": 1.166,
-      "heart": 0.432,
-      "lung": 0.3,
-      "pancreas": 1.245
+      "kidney": 1.916,
+      "liver": 1.185,
+      "heart": 0.533,
+      "lung": 0.388,
+      "pancreas": 1.3
     },
     "LATU": {
-      "kidney": 0.981,
-      "liver": 0.907,
-      "pancreas": 0.836
+      "kidney": 1.228,
+      "liver": 1.758,
+      "pancreas": 0.88
     },
     "LAWK": {
-      "kidney": 0.834,
-      "liver": 0.3,
-      "pancreas": 0.695
+      "kidney": 0.623,
+      "liver": 0.363,
+      "pancreas": 0.73
     },
     "MABI": {
-      "kidney": 0.682,
-      "liver": 2.037,
-      "heart": 3.0,
-      "pancreas": 0.945
+      "kidney": 0.666,
+      "liver": 3.0,
+      "heart": 2.563,
+      "pancreas": 0.97
     },
     "MABS": {
-      "kidney": 0.677
+      "kidney": 0.647
     },
     "MABU": {
-      "kidney": 0.855
+      "kidney": 0.845
     },
     "MALC": {
-      "kidney": 3.0,
-      "liver": 1.423
+      "kidney": 1.319,
+      "liver": 1.229
     },
     "MAMG": {
-      "kidney": 1.385,
-      "liver": 0.84,
-      "heart": 2.249,
-      "lung": 2.122
+      "kidney": 1.515,
+      "liver": 0.961,
+      "heart": 1.449,
+      "lung": 2.054
     },
     "MANM": {
-      "kidney": 0.502,
+      "kidney": 0.472,
       "liver": 0.3,
-      "heart": 1.68
+      "heart": 2.159
     },
     "MAPB": {
-      "kidney": 0.41,
-      "heart": 0.805,
-      "lung": 1.259
+      "kidney": 0.607,
+      "heart": 0.904,
+      "lung": 1.103
     },
     "MAUM": {
-      "kidney": 0.565,
-      "liver": 0.668
+      "kidney": 1.349,
+      "liver": 0.833
     },
     "MDJH": {
-      "kidney": 2.271,
-      "liver": 1.14,
-      "heart": 0.924,
-      "lung": 2.847,
-      "pancreas": 0.836
+      "kidney": 1.761,
+      "liver": 1.088,
+      "heart": 1.271,
+      "lung": 1.405,
+      "pancreas": 0.85
     },
     "MDUM": {
-      "kidney": 1.204,
-      "liver": 0.955,
-      "heart": 0.916,
-      "lung": 0.832,
-      "pancreas": 1.136
+      "kidney": 1.641,
+      "liver": 1.007,
+      "heart": 0.442,
+      "lung": 0.634,
+      "pancreas": 0.82
     },
     "MEMC": {
-      "kidney": 0.62
+      "kidney": 0.655
     },
     "MIBH": {
-      "kidney": 1.334,
-      "liver": 0.626
+      "kidney": 1.024,
+      "liver": 0.484
     },
     "MIHF": {
-      "kidney": 1.801,
-      "liver": 1.647,
-      "heart": 0.991,
-      "lung": 0.433
+      "kidney": 1.275,
+      "liver": 1.482,
+      "heart": 0.927,
+      "lung": 0.401
     },
     "MISH": {
-      "heart": 1.159,
-      "lung": 0.77
+      "heart": 2.451,
+      "lung": 0.896
     },
     "MISJ": {
-      "kidney": 0.699
+      "kidney": 0.327
     },
     "MISM": {
-      "kidney": 0.849
+      "kidney": 0.935
     },
     "MIUM": {
-      "kidney": 1.756,
-      "liver": 1.468,
+      "kidney": 1.85,
+      "liver": 1.553,
       "heart": 0.8,
-      "lung": 1.9
+      "lung": 0.589
     },
     "MNAN": {
-      "kidney": 0.935,
-      "heart": 0.532
+      "kidney": 0.952,
+      "heart": 0.597
     },
     "MNHC": {
-      "kidney": 3.0
+      "kidney": 1.212
     },
     "MNMC": {
-      "kidney": 1.93,
-      "liver": 1.381,
-      "heart": 1.537,
-      "lung": 1.651,
+      "kidney": 2.157,
+      "liver": 1.278,
+      "heart": 1.471,
+      "lung": 1.321,
       "pancreas": 1.0
     },
     "MNUM": {
-      "kidney": 1.572,
-      "liver": 1.271,
-      "heart": 3.0,
-      "lung": 2.854,
-      "pancreas": 1.566
+      "kidney": 1.488,
+      "liver": 1.126,
+      "heart": 1.293,
+      "lung": 3.0,
+      "pancreas": 1.596
     },
     "MOBH": {
-      "kidney": 2.287,
-      "liver": 1.819,
-      "heart": 1.124,
-      "lung": 1.093,
-      "pancreas": 1.109
-    },
-    "MOCH": {
-      "heart": 0.685
+      "kidney": 2.386,
+      "liver": 1.873,
+      "heart": 0.99,
+      "lung": 1.135,
+      "pancreas": 1.25
     },
     "MOLH": {
-      "kidney": 0.67,
-      "liver": 0.469,
-      "heart": 1.459
+      "kidney": 0.655,
+      "liver": 1.038,
+      "heart": 2.794
     },
     "MORH": {
-      "kidney": 0.786
+      "kidney": 0.719
     },
     "MOSL": {
-      "kidney": 0.557,
-      "liver": 0.395
+      "kidney": 0.908,
+      "liver": 0.385
     },
     "MOUM": {
-      "kidney": 0.59
+      "kidney": 0.462
     },
     "MSUM": {
-      "kidney": 0.981,
-      "liver": 0.807,
-      "heart": 0.793
+      "kidney": 1.092,
+      "liver": 1.056,
+      "heart": 1.269
     },
     "NCBG": {
-      "kidney": 2.189,
-      "heart": 1.102,
-      "pancreas": 1.109
+      "kidney": 2.241,
+      "heart": 1.645,
+      "pancreas": 1.12
     },
     "NCCM": {
-      "kidney": 0.945,
-      "liver": 1.216,
-      "heart": 2.041
+      "kidney": 1.222,
+      "liver": 1.248,
+      "heart": 1.905
     },
     "NCDU": {
-      "kidney": 1.232,
-      "liver": 2.335,
-      "heart": 3.0,
-      "lung": 1.716,
-      "pancreas": 0.853
+      "kidney": 1.524,
+      "liver": 2.082,
+      "heart": 2.89,
+      "lung": 1.663,
+      "pancreas": 0.908
     },
     "NCEC": {
-      "kidney": 0.946,
-      "pancreas": 0.545
+      "kidney": 1.17
     },
     "NCMH": {
-      "kidney": 1.159,
-      "liver": 0.429,
-      "heart": 0.3,
-      "lung": 0.3
+      "kidney": 1.337,
+      "liver": 0.479,
+      "heart": 0.32,
+      "lung": 2.682
     },
     "NDMC": {
-      "kidney": 0.3
+      "kidney": 0.378
     },
     "NDSL": {
-      "kidney": 3.0
+      "kidney": 0.8
     },
     "NEUN": {
-      "kidney": 1.6,
-      "liver": 1.164,
-      "heart": 1.458,
-      "lung": 0.483
+      "kidney": 1.267,
+      "liver": 1.137,
+      "heart": 1.365,
+      "lung": 0.418
     },
     "NHDH": {
-      "kidney": 0.654
+      "kidney": 0.478
     },
     "NJBI": {
-      "heart": 0.716,
-      "lung": 0.3
+      "heart": 0.597,
+      "lung": 0.962
     },
     "NJHK": {
-      "kidney": 2.719,
-      "pancreas": 0.411
+      "kidney": 2.499,
+      "pancreas": 0.478
     },
     "NJLL": {
-      "kidney": 0.56,
-      "liver": 0.306,
-      "pancreas": 0.636
+      "kidney": 0.82,
+      "liver": 0.317,
+      "pancreas": 0.65
     },
     "NJRW": {
-      "kidney": 0.691,
-      "heart": 0.568,
-      "pancreas": 0.913
+      "kidney": 0.792,
+      "heart": 0.562,
+      "pancreas": 1.03
     },
     "NJSB": {
-      "kidney": 2.602,
-      "pancreas": 0.7
+      "kidney": 2.955,
+      "pancreas": 0.76
     },
     "NJUH": {
-      "liver": 1.065
+      "liver": 0.924
     },
     "NMAQ": {
-      "kidney": 1.13
+      "kidney": 0.59
     },
     "NMPH": {
-      "kidney": 1.174
+      "kidney": 0.928
     },
     "NVUM": {
-      "kidney": 1.284
+      "kidney": 1.529,
+      "pancreas": 0.5
     },
     "NYAM": {
-      "kidney": 1.238
+      "kidney": 0.763
     },
     "NYCP": {
-      "kidney": 1.602,
-      "liver": 1.66,
-      "heart": 2.02,
-      "lung": 1.797,
-      "pancreas": 0.443
+      "kidney": 1.515,
+      "liver": 1.573,
+      "heart": 2.121,
+      "lung": 1.731,
+      "pancreas": 0.535
     },
     "NYDS": {
-      "kidney": 0.981
+      "kidney": 0.71
     },
     "NYEC": {
-      "kidney": 1.242,
-      "pancreas": 0.585
+      "kidney": 1.284,
+      "pancreas": 0.55
     },
     "NYFL": {
-      "kidney": 1.491,
-      "liver": 0.633,
-      "heart": 0.885
+      "kidney": 1.712,
+      "liver": 0.643,
+      "heart": 0.83
     },
     "NYMA": {
-      "kidney": 1.543,
-      "liver": 0.828,
-      "heart": 1.068,
-      "lung": 0.67,
-      "pancreas": 0.713
+      "kidney": 1.607,
+      "liver": 0.515,
+      "heart": 0.823,
+      "lung": 0.877,
+      "pancreas": 0.64
     },
     "NYMS": {
-      "kidney": 1.673,
-      "liver": 1.389,
-      "heart": 1.617,
-      "lung": 0.549,
-      "pancreas": 0.425,
-      "intestine": 0.42
+      "kidney": 1.85,
+      "liver": 1.34,
+      "heart": 1.412,
+      "lung": 0.62,
+      "pancreas": 0.553,
+      "intestine": 0.614
     },
     "NYNS": {
-      "kidney": 1.591,
-      "liver": 1.132,
-      "heart": 1.842,
+      "kidney": 2.255,
+      "liver": 1.234,
+      "heart": 0.725,
       "lung": 0.3
     },
     "NYNY": {
-      "kidney": 2.435,
-      "liver": 0.836,
-      "heart": 0.996
+      "kidney": 2.569,
+      "liver": 0.888,
+      "heart": 1.009
     },
     "NYSB": {
-      "kidney": 1.034
+      "kidney": 1.554
     },
     "NYUC": {
-      "kidney": 2.81,
-      "liver": 1.544,
-      "heart": 1.57,
-      "lung": 1.262
+      "kidney": 2.568,
+      "liver": 1.541,
+      "heart": 1.465,
+      "lung": 1.153
     },
     "NYUM": {
-      "kidney": 0.904
+      "kidney": 1.018
     },
     "NYVA": {
-      "kidney": 0.571
+      "kidney": 0.681
     },
     "NYWC": {
-      "kidney": 0.5,
-      "liver": 0.608,
-      "heart": 1.022
+      "kidney": 0.664,
+      "liver": 0.601,
+      "heart": 0.721
     },
     "OHCC": {
-      "kidney": 2.109,
-      "liver": 2.071,
-      "heart": 1.347,
-      "lung": 1.844,
-      "pancreas": 0.34,
-      "intestine": 1.153
+      "kidney": 2.282,
+      "liver": 2.075,
+      "heart": 1.352,
+      "lung": 1.862,
+      "intestine": 1.252
     },
     "OHCO": {
-      "kidney": 3.0
+      "kidney": 2.6
     },
     "OHOU": {
-      "kidney": 1.88,
-      "liver": 2.592,
-      "heart": 0.928,
-      "lung": 1.913,
-      "pancreas": 1.136
+      "kidney": 2.174,
+      "liver": 2.246,
+      "heart": 0.768,
+      "lung": 2.263,
+      "pancreas": 1.12
     },
     "OHTC": {
-      "kidney": 0.571,
-      "heart": 2.082
-    },
-    "OHUC": {
-      "kidney": 1.954,
-      "liver": 2.468,
-      "heart": 1.315,
-      "pancreas": 0.478
-    },
-    "OHUH": {
-      "kidney": 1.679,
-      "liver": 0.382,
-      "heart": 0.774,
-      "lung": 0.523
-    },
-    "OKBC": {
-      "kidney": 0.846,
-      "liver": 1.871,
-      "heart": 1.639,
-      "lung": 0.515,
-      "pancreas": 0.591
-    },
-    "OKMD": {
-      "kidney": 0.759,
-      "liver": 0.854
-    },
-    "OKSJ": {
-      "kidney": 0.519
-    },
-    "ORGS": {
-      "kidney": 2.218
-    },
-    "ORSV": {
+      "kidney": 0.811,
       "heart": 3.0
     },
+    "OHUC": {
+      "kidney": 1.689,
+      "liver": 1.827,
+      "heart": 0.3,
+      "pancreas": 0.628
+    },
+    "OHUH": {
+      "kidney": 1.295,
+      "liver": 0.763,
+      "heart": 1.03,
+      "lung": 0.483
+    },
+    "OKBC": {
+      "kidney": 1.15,
+      "liver": 1.684,
+      "heart": 1.536,
+      "lung": 0.724,
+      "pancreas": 0.7
+    },
+    "OKMD": {
+      "kidney": 0.638,
+      "liver": 3.0
+    },
+    "OKSJ": {
+      "kidney": 0.532
+    },
+    "ORGS": {
+      "kidney": 1.438
+    },
+    "ORSV": {
+      "heart": 0.489
+    },
     "ORUO": {
-      "kidney": 1.887,
-      "liver": 1.314,
-      "heart": 1.465,
-      "pancreas": 0.909
+      "kidney": 1.547,
+      "liver": 1.34,
+      "heart": 1.709,
+      "pancreas": 0.55
     },
     "ORVA": {
-      "kidney": 0.732,
-      "liver": 0.3
+      "kidney": 0.814,
+      "liver": 0.37
     },
     "PAAE": {
-      "kidney": 0.491,
-      "liver": 0.613
+      "kidney": 0.554,
+      "liver": 0.609
     },
     "PAAG": {
-      "kidney": 0.856,
-      "liver": 0.82,
-      "heart": 1.827
+      "kidney": 0.9,
+      "liver": 1.944,
+      "heart": 3.0
     },
     "PAGM": {
-      "kidney": 0.439,
-      "liver": 0.704
+      "kidney": 0.609,
+      "liver": 0.365
     },
     "PAHE": {
       "liver": 0.3,
-      "heart": 0.567
+      "heart": 1.056
     },
     "PAHH": {
-      "kidney": 0.686
-    },
-    "PALH": {
-      "kidney": 2.808
+      "kidney": 1.013
     },
     "PALV": {
-      "kidney": 1.212,
-      "pancreas": 0.836
+      "kidney": 1.388,
+      "pancreas": 0.88
     },
     "PAPH": {
-      "kidney": 0.3
+      "kidney": 0.472
     },
     "PAPT": {
-      "kidney": 1.319,
-      "liver": 1.583,
-      "heart": 1.942,
-      "lung": 1.164
+      "kidney": 1.356,
+      "liver": 1.437,
+      "heart": 1.135,
+      "lung": 1.188
     },
     "PATJ": {
-      "kidney": 0.779,
-      "liver": 0.864,
-      "heart": 0.404,
-      "pancreas": 0.362
+      "kidney": 0.851,
+      "liver": 0.741,
+      "heart": 0.343
     },
     "PATU": {
-      "kidney": 0.446,
-      "liver": 0.3,
-      "heart": 1.744,
-      "lung": 1.914
+      "kidney": 0.669,
+      "liver": 0.358,
+      "heart": 3.0,
+      "lung": 2.559
     },
     "PAUP": {
-      "kidney": 1.706,
-      "liver": 1.591,
-      "heart": 1.353,
-      "lung": 1.026,
-      "pancreas": 1.119
+      "kidney": 1.768,
+      "liver": 1.527,
+      "heart": 1.325,
+      "lung": 1.206,
+      "pancreas": 1.594
     },
     "PAVA": {
-      "kidney": 0.502,
-      "liver": 0.394
+      "kidney": 0.614,
+      "liver": 0.538
     },
     "PRSJ": {
-      "kidney": 0.835,
-      "liver": 0.797,
-      "pancreas": 1.409
+      "kidney": 0.797,
+      "liver": 3.0,
+      "pancreas": 1.65
     },
     "RIRH": {
-      "kidney": 0.87
+      "kidney": 1.237
     },
     "SCLA": {
-      "kidney": 0.908
+      "kidney": 1.043
     },
     "SCMU": {
-      "kidney": 2.272,
-      "liver": 0.974,
-      "heart": 2.432,
-      "lung": 3.0,
-      "pancreas": 2.173
+      "kidney": 2.395,
+      "liver": 0.962,
+      "heart": 2.057,
+      "lung": 2.827,
+      "pancreas": 1.994
     },
     "SCPG": {
-      "kidney": 1.048
+      "kidney": 1.185
     },
     "SDMK": {
-      "kidney": 0.792
+      "kidney": 0.488
     },
     "SDSV": {
-      "kidney": 2.914
+      "kidney": 0.487
     },
     "TNBM": {
-      "heart": 0.638
+      "heart": 0.648
     },
     "TNEM": {
-      "kidney": 1.805
+      "kidney": 0.65
     },
     "TNMH": {
-      "kidney": 1.589,
-      "liver": 1.147,
-      "pancreas": 0.836
+      "kidney": 1.658,
+      "liver": 1.23,
+      "pancreas": 0.85
     },
     "TNST": {
-      "kidney": 1.05,
-      "heart": 3.0
+      "kidney": 1.148,
+      "heart": 1.755
     },
     "TNUK": {
-      "kidney": 0.634
+      "kidney": 0.671
     },
     "TNVU": {
-      "kidney": 2.228,
-      "liver": 1.902,
+      "kidney": 2.248,
+      "liver": 2.073,
       "heart": 3.0,
-      "lung": 2.304,
-      "pancreas": 0.782
+      "lung": 2.048,
+      "pancreas": 0.94
     },
     "TXAS": {
-      "kidney": 0.563,
-      "liver": 0.794,
-      "pancreas": 0.455
+      "kidney": 0.517,
+      "liver": 0.887
     },
     "TXBC": {
-      "kidney": 1.419,
-      "liver": 1.451,
-      "lung": 0.926
+      "kidney": 1.396,
+      "liver": 1.304,
+      "lung": 0.564
     },
     "TXCT": {
-      "heart": 0.896
+      "heart": 0.965
     },
     "TXDM": {
-      "kidney": 0.732
+      "kidney": 0.7
     },
     "TXDR": {
-      "kidney": 0.343
+      "kidney": 0.387
     },
     "TXDS": {
-      "kidney": 1.272
+      "kidney": 0.516
     },
     "TXFW": {
-      "kidney": 0.69
+      "kidney": 0.538
     },
     "TXHD": {
-      "kidney": 1.369,
-      "liver": 0.726,
-      "heart": 0.668,
-      "pancreas": 1.191
+      "kidney": 1.326,
+      "liver": 0.843,
+      "heart": 1.328,
+      "pancreas": 0.797
     },
     "TXHH": {
-      "kidney": 0.939,
-      "liver": 0.3,
-      "heart": 1.651,
-      "lung": 1.235
+      "kidney": 1.251,
+      "liver": 0.429,
+      "heart": 1.923,
+      "lung": 0.781
     },
     "TXHI": {
-      "kidney": 0.758,
-      "liver": 0.853,
-      "heart": 0.815,
-      "lung": 1.327
+      "kidney": 0.94,
+      "liver": 0.844,
+      "heart": 1.043,
+      "lung": 1.648
     },
     "TXHS": {
-      "kidney": 2.429,
-      "liver": 0.942,
-      "heart": 1.301,
-      "pancreas": 0.451
+      "kidney": 2.349,
+      "liver": 0.936,
+      "heart": 1.581,
+      "pancreas": 0.79
     },
     "TXJS": {
-      "kidney": 0.867
+      "kidney": 0.853
     },
     "TXLP": {
-      "kidney": 1.863
+      "kidney": 0.862
     },
     "TXMC": {
-      "kidney": 2.655,
-      "liver": 1.072
+      "kidney": 1.322,
+      "liver": 0.774
     },
     "TXMH": {
-      "kidney": 1.552,
-      "liver": 2.043,
-      "heart": 1.594,
-      "lung": 1.148,
-      "pancreas": 0.695
+      "kidney": 1.668,
+      "liver": 2.033,
+      "heart": 1.17,
+      "lung": 1.288,
+      "pancreas": 0.58
     },
     "TXPL": {
-      "kidney": 0.877
+      "kidney": 1.067
     },
     "TXPM": {
-      "kidney": 0.547
+      "kidney": 0.494
     },
     "TXSP": {
-      "kidney": 1.339,
-      "liver": 1.256,
-      "heart": 1.786,
-      "lung": 1.117
+      "kidney": 1.362,
+      "liver": 1.034,
+      "heart": 1.478,
+      "lung": 1.027
     },
     "TXSW": {
-      "kidney": 0.772,
-      "heart": 1.864
+      "kidney": 0.723,
+      "heart": 1.115
     },
     "TXTX": {
-      "kidney": 1.108,
-      "liver": 1.133,
-      "heart": 1.99,
-      "lung": 1.123,
-      "pancreas": 1.318
+      "kidney": 1.309,
+      "liver": 1.633,
+      "heart": 3.0,
+      "lung": 1.179,
+      "pancreas": 0.85
     },
     "TXVA": {
-      "kidney": 0.462,
-      "liver": 0.574,
-      "heart": 3.0
+      "kidney": 0.402,
+      "liver": 0.408,
+      "heart": 0.3
     },
     "UTLD": {
-      "kidney": 2.047,
-      "liver": 1.899,
-      "heart": 1.647,
-      "pancreas": 0.636
+      "kidney": 1.601,
+      "liver": 2.804,
+      "heart": 1.566
     },
     "UTMC": {
-      "kidney": 1.109,
-      "liver": 0.512,
-      "heart": 0.88,
-      "lung": 1.499,
-      "pancreas": 0.755
+      "kidney": 1.317,
+      "liver": 0.485,
+      "heart": 1.14,
+      "lung": 1.348
     },
     "VAFH": {
-      "kidney": 1.327,
-      "heart": 1.779,
-      "lung": 1.086,
-      "pancreas": 0.443
+      "kidney": 1.244,
+      "heart": 1.061,
+      "lung": 1.441,
+      "pancreas": 0.456
     },
     "VAHD": {
-      "kidney": 1.151
+      "kidney": 0.895
     },
     "VAMC": {
-      "kidney": 1.957,
-      "liver": 1.889,
-      "heart": 1.324,
-      "pancreas": 0.935
+      "kidney": 2.005,
+      "liver": 1.844,
+      "heart": 0.962,
+      "pancreas": 1.048
     },
     "VANG": {
-      "kidney": 0.832,
-      "heart": 1.535
+      "kidney": 0.857,
+      "heart": 0.816
     },
     "VAUV": {
-      "kidney": 1.535,
-      "liver": 0.786,
-      "heart": 1.9,
-      "lung": 1.971,
-      "pancreas": 0.444
+      "kidney": 1.531,
+      "liver": 2.451,
+      "heart": 0.998,
+      "lung": 1.078,
+      "pancreas": 0.508
     },
     "VTMC": {
-      "kidney": 0.381
+      "kidney": 0.3
     },
     "WASH": {
-      "kidney": 0.494,
-      "heart": 0.821
+      "kidney": 0.67,
+      "heart": 0.352
     },
     "WASM": {
-      "kidney": 1.013,
-      "liver": 0.641
+      "kidney": 1.302,
+      "liver": 0.74
     },
     "WAUW": {
-      "kidney": 1.955,
-      "liver": 1.508,
-      "heart": 3.0,
-      "lung": 1.575
+      "kidney": 1.781,
+      "liver": 1.54,
+      "heart": 2.591,
+      "lung": 1.193
     },
     "WAVM": {
-      "kidney": 1.504
+      "kidney": 0.984
     },
     "WISE": {
-      "kidney": 0.937,
-      "liver": 0.405,
-      "heart": 1.328,
-      "lung": 0.615,
-      "pancreas": 0.455
+      "kidney": 1.247,
+      "liver": 0.45,
+      "heart": 1.178,
+      "lung": 0.375,
+      "pancreas": 0.91
     },
     "WISL": {
-      "kidney": 0.352,
-      "liver": 0.3,
-      "heart": 3.0
+      "kidney": 0.708,
+      "liver": 0.405,
+      "heart": 0.91
     },
     "WIUW": {
-      "kidney": 1.972,
-      "liver": 1.217,
-      "heart": 0.695,
-      "lung": 2.246,
-      "pancreas": 1.395
+      "kidney": 1.882,
+      "liver": 1.382,
+      "heart": 0.679,
+      "lung": 3.0,
+      "pancreas": 1.474
     },
     "WVCA": {
-      "kidney": 0.851
+      "kidney": 0.738
     },
     "WVWU": {
-      "kidney": 0.3,
-      "heart": 0.69
+      "kidney": 0.374,
+      "heart": 0.3
     }
   }
 }

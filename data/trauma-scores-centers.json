@@ -3,7 +3,8 @@
   "source": "NHTSA FARS 2023 national accident CSV + US Census Vintage 2023 state population",
   "script": "scripts/fetch-trauma-centers.py",
   "fetchedAt": "2026-08-25T05:13:15Z",
-  "method": "State traffic-fatality rate per 100k, normalized so the highest-rate state = 100 (same semantics as the legacy 22-city traumaScores: higher = more traffic trauma). Each center gets its state's score. Refinement path: county-level FARS + county population for metro-level resolution."
+  "method": "State traffic-fatality rate per 100k, normalized so the highest-rate state = 100 (same semantics as the legacy 22-city traumaScores: higher = more traffic trauma). Each center gets its state's score. Refinement path: county-level FARS + county population for metro-level resolution.",
+  "vintage": 2023
  },
  "state_fatality_rates_per_100k": {
   "AK": 8.32,

@@ -1,0 +1,5531 @@
+{
+  "_meta": {
+    "description": "Population composition of each center's OPO service area. Describes the population living in the service area, NOT transplant patient outcomes.",
+    "sources": {
+      "serviceAreas": "HRSA Organ Donation and Transplantation Data workbook, 'OPO Service Area by County' (refreshed November 16, 2026), via data/opo-service-areas.json",
+      "population": "US Census Bureau, ACS 2024 5-year estimates (2020-2024), table B01003",
+      "insurance": "US Census Bureau, ACS 2024 5-year estimates, table B27001 (health insurance coverage by sex by age; civilian noninstitutionalized population)",
+      "income": "US Census Bureau, ACS 2024 5-year estimates, table B19013 (median household income)",
+      "places": "CDC PLACES 2025 release, county data year 2023, crude prevalence: ACCESS2 (adults 18-64 without health insurance), LACKTRPT (adults reporting lack of transportation)"
+    },
+    "methods": "Population-weighted aggregation over the counties the HRSA workbook lists for the center's OPO (shared counties count toward both OPOs). Median household income is the population-weighted average of county medians, an approximation. PLACES measures are weighted by the PLACES adult population (totalpop18plus).",
+    "fetchedAt": "2026-11-30T18:18:33.247238+00:00",
+    "totalCenters": 248
+  },
+  "profiles": {
+    "ALCH": {
+      "countyCount": 69,
+      "countiesWithAcsData": 69,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5299366,
+      "insuranceUniversePopulation": 5201549,
+      "pctWithoutInsuranceCoverage": 9.3,
+      "pctWithInsuranceCoverage": 90.7,
+      "medianHouseholdIncome": 65229,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.1,
+        "countiesCovered": 69,
+        "countiesInServiceArea": 69
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.8,
+        "countiesCovered": 69,
+        "countiesInServiceArea": 69
+      },
+      "opo": "ALOB",
+      "opoName": "Legacy of Hope (AL)",
+      "centerCode": "ALCH"
+    },
+    "ALUA": {
+      "countyCount": 69,
+      "countiesWithAcsData": 69,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5299366,
+      "insuranceUniversePopulation": 5201549,
+      "pctWithoutInsuranceCoverage": 9.3,
+      "pctWithInsuranceCoverage": 90.7,
+      "medianHouseholdIncome": 65229,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.1,
+        "countiesCovered": 69,
+        "countiesInServiceArea": 69
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.8,
+        "countiesCovered": 69,
+        "countiesInServiceArea": 69
+      },
+      "opo": "ALOB",
+      "opoName": "Legacy of Hope (AL)",
+      "centerCode": "ALUA"
+    },
+    "ALVA": {
+      "countyCount": 69,
+      "countiesWithAcsData": 69,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5299366,
+      "insuranceUniversePopulation": 5201549,
+      "pctWithoutInsuranceCoverage": 9.3,
+      "pctWithInsuranceCoverage": 90.7,
+      "medianHouseholdIncome": 65229,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.1,
+        "countiesCovered": 69,
+        "countiesInServiceArea": 69
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.8,
+        "countiesCovered": 69,
+        "countiesInServiceArea": 69
+      },
+      "opo": "ALOB",
+      "opoName": "Legacy of Hope (AL)",
+      "centerCode": "ALVA"
+    },
+    "ARBH": {
+      "countyCount": 64,
+      "countiesWithAcsData": 64,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2667688,
+      "insuranceUniversePopulation": 2623052,
+      "pctWithoutInsuranceCoverage": 9.0,
+      "pctWithInsuranceCoverage": 91.0,
+      "medianHouseholdIncome": 63427,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.3,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.4,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "opo": "AROR",
+      "opoName": "Southern Legacy of Life (AR)",
+      "centerCode": "ARBH"
+    },
+    "ARCH": {
+      "countyCount": 64,
+      "countiesWithAcsData": 64,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2667688,
+      "insuranceUniversePopulation": 2623052,
+      "pctWithoutInsuranceCoverage": 9.0,
+      "pctWithInsuranceCoverage": 91.0,
+      "medianHouseholdIncome": 63427,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.3,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.4,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "opo": "AROR",
+      "opoName": "Southern Legacy of Life (AR)",
+      "centerCode": "ARCH"
+    },
+    "ARUA": {
+      "countyCount": 64,
+      "countiesWithAcsData": 64,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2667688,
+      "insuranceUniversePopulation": 2623052,
+      "pctWithoutInsuranceCoverage": 9.0,
+      "pctWithInsuranceCoverage": 91.0,
+      "medianHouseholdIncome": 63427,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.3,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.4,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "opo": "AROR",
+      "opoName": "Southern Legacy of Life (AR)",
+      "centerCode": "ARUA"
+    },
+    "AZCH": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7378838,
+      "insuranceUniversePopulation": 7267843,
+      "pctWithoutInsuranceCoverage": 10.5,
+      "pctWithInsuranceCoverage": 89.5,
+      "medianHouseholdIncome": 81228,
+      "placesAccess2": {
+        "pctUninsuredAdults": 13.2,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.7,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "AZOB",
+      "opoName": "Donor Network of Arizona (AZ)",
+      "centerCode": "AZCH"
+    },
+    "AZGS": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7378838,
+      "insuranceUniversePopulation": 7267843,
+      "pctWithoutInsuranceCoverage": 10.5,
+      "pctWithInsuranceCoverage": 89.5,
+      "medianHouseholdIncome": 81228,
+      "placesAccess2": {
+        "pctUninsuredAdults": 13.2,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.7,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "AZOB",
+      "opoName": "Donor Network of Arizona (AZ)",
+      "centerCode": "AZGS"
+    },
+    "AZMC": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7378838,
+      "insuranceUniversePopulation": 7267843,
+      "pctWithoutInsuranceCoverage": 10.5,
+      "pctWithInsuranceCoverage": 89.5,
+      "medianHouseholdIncome": 81228,
+      "placesAccess2": {
+        "pctUninsuredAdults": 13.2,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.7,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "AZOB",
+      "opoName": "Donor Network of Arizona (AZ)",
+      "centerCode": "AZMC"
+    },
+    "AZSJ": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7378838,
+      "insuranceUniversePopulation": 7267843,
+      "pctWithoutInsuranceCoverage": 10.5,
+      "pctWithInsuranceCoverage": 89.5,
+      "medianHouseholdIncome": 81228,
+      "placesAccess2": {
+        "pctUninsuredAdults": 13.2,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.7,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "AZOB",
+      "opoName": "Donor Network of Arizona (AZ)",
+      "centerCode": "AZSJ"
+    },
+    "AZUA": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7378838,
+      "insuranceUniversePopulation": 7267843,
+      "pctWithoutInsuranceCoverage": 10.5,
+      "pctWithInsuranceCoverage": 89.5,
+      "medianHouseholdIncome": 81228,
+      "placesAccess2": {
+        "pctUninsuredAdults": 13.2,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.7,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "AZOB",
+      "opoName": "Donor Network of Arizona (AZ)",
+      "centerCode": "AZUA"
+    },
+    "CACH": {
+      "countyCount": 2,
+      "countiesWithAcsData": 2,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3468976,
+      "insuranceUniversePopulation": 3352752,
+      "pctWithoutInsuranceCoverage": 6.4,
+      "pctWithInsuranceCoverage": 93.6,
+      "medianHouseholdIncome": 103744,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.3,
+        "countiesCovered": 2,
+        "countiesInServiceArea": 2
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.5,
+        "countiesCovered": 2,
+        "countiesInServiceArea": 2
+      },
+      "opo": "CASD",
+      "opoName": "Lifesharing - A Donate Life Organization (CA)",
+      "centerCode": "CACH"
+    },
+    "CACL": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 19846436,
+      "insuranceUniversePopulation": 19669792,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 94238,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "CAOP",
+      "opoName": "OneLegacy (CA)",
+      "centerCode": "CACL"
+    },
+    "CACS": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 19846436,
+      "insuranceUniversePopulation": 19669792,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 94238,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "CAOP",
+      "opoName": "OneLegacy (CA)",
+      "centerCode": "CACS"
+    },
+    "CAGH": {
+      "countyCount": 2,
+      "countiesWithAcsData": 2,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3468976,
+      "insuranceUniversePopulation": 3352752,
+      "pctWithoutInsuranceCoverage": 6.4,
+      "pctWithInsuranceCoverage": 93.6,
+      "medianHouseholdIncome": 103744,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.3,
+        "countiesCovered": 2,
+        "countiesInServiceArea": 2
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.5,
+        "countiesCovered": 2,
+        "countiesInServiceArea": 2
+      },
+      "opo": "CASD",
+      "opoName": "Lifesharing - A Donate Life Organization (CA)",
+      "centerCode": "CAGH"
+    },
+    "CAIM": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 19846436,
+      "insuranceUniversePopulation": 19669792,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 94238,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "CAOP",
+      "opoName": "OneLegacy (CA)",
+      "centerCode": "CAIM"
+    },
+    "CALA": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 19846436,
+      "insuranceUniversePopulation": 19669792,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 94238,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "CAOP",
+      "opoName": "OneLegacy (CA)",
+      "centerCode": "CALA"
+    },
+    "CALL": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 19846436,
+      "insuranceUniversePopulation": 19669792,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 94238,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "CAOP",
+      "opoName": "OneLegacy (CA)",
+      "centerCode": "CALL"
+    },
+    "CAMB": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13800169,
+      "insuranceUniversePopulation": 13645267,
+      "pctWithoutInsuranceCoverage": 5.4,
+      "pctWithInsuranceCoverage": 94.6,
+      "medianHouseholdIncome": 113161,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.7,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.6,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "CADN",
+      "opoName": "Donor Network West (CA)",
+      "centerCode": "CAMB"
+    },
+    "CAPC": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13800169,
+      "insuranceUniversePopulation": 13645267,
+      "pctWithoutInsuranceCoverage": 5.4,
+      "pctWithInsuranceCoverage": 94.6,
+      "medianHouseholdIncome": 113161,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.7,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.6,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "CADN",
+      "opoName": "Donor Network West (CA)",
+      "centerCode": "CAPC"
+    },
+    "CAPM": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13800169,
+      "insuranceUniversePopulation": 13645267,
+      "pctWithoutInsuranceCoverage": 5.4,
+      "pctWithInsuranceCoverage": 94.6,
+      "medianHouseholdIncome": 113161,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.7,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.6,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "CADN",
+      "opoName": "Donor Network West (CA)",
+      "centerCode": "CAPM"
+    },
+    "CARC": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 19846436,
+      "insuranceUniversePopulation": 19669792,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 94238,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "CAOP",
+      "opoName": "OneLegacy (CA)",
+      "centerCode": "CARC"
+    },
+    "CASD": {
+      "countyCount": 2,
+      "countiesWithAcsData": 2,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3468976,
+      "insuranceUniversePopulation": 3352752,
+      "pctWithoutInsuranceCoverage": 6.4,
+      "pctWithInsuranceCoverage": 93.6,
+      "medianHouseholdIncome": 103744,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.3,
+        "countiesCovered": 2,
+        "countiesInServiceArea": 2
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.5,
+        "countiesCovered": 2,
+        "countiesInServiceArea": 2
+      },
+      "opo": "CASD",
+      "opoName": "Lifesharing - A Donate Life Organization (CA)",
+      "centerCode": "CASD"
+    },
+    "CASF": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13800169,
+      "insuranceUniversePopulation": 13645267,
+      "pctWithoutInsuranceCoverage": 5.4,
+      "pctWithInsuranceCoverage": 94.6,
+      "medianHouseholdIncome": 113161,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.7,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.6,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "CADN",
+      "opoName": "Donor Network West (CA)",
+      "centerCode": "CASF"
+    },
+    "CASG": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3761597,
+      "insuranceUniversePopulation": 3716915,
+      "pctWithoutInsuranceCoverage": 4.8,
+      "pctWithInsuranceCoverage": 95.2,
+      "medianHouseholdIncome": 97184,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.3,
+        "countiesCovered": 13,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 13,
+        "countiesInServiceArea": 13
+      },
+      "opo": "CAGS",
+      "opoName": "Sierra Donor Services (CA)",
+      "centerCode": "CASG"
+    },
+    "CASH": {
+      "countyCount": 2,
+      "countiesWithAcsData": 2,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3468976,
+      "insuranceUniversePopulation": 3352752,
+      "pctWithoutInsuranceCoverage": 6.4,
+      "pctWithInsuranceCoverage": 93.6,
+      "medianHouseholdIncome": 103744,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.3,
+        "countiesCovered": 2,
+        "countiesInServiceArea": 2
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.5,
+        "countiesCovered": 2,
+        "countiesInServiceArea": 2
+      },
+      "opo": "CASD",
+      "opoName": "Lifesharing - A Donate Life Organization (CA)",
+      "centerCode": "CASH"
+    },
+    "CASJ": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 19846436,
+      "insuranceUniversePopulation": 19669792,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 94238,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "CAOP",
+      "opoName": "OneLegacy (CA)",
+      "centerCode": "CASJ"
+    },
+    "CASM": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3761597,
+      "insuranceUniversePopulation": 3716915,
+      "pctWithoutInsuranceCoverage": 4.8,
+      "pctWithInsuranceCoverage": 95.2,
+      "medianHouseholdIncome": 97184,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.3,
+        "countiesCovered": 13,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 13,
+        "countiesInServiceArea": 13
+      },
+      "opo": "CAGS",
+      "opoName": "Sierra Donor Services (CA)",
+      "centerCode": "CASM"
+    },
+    "CASU": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13800169,
+      "insuranceUniversePopulation": 13645267,
+      "pctWithoutInsuranceCoverage": 5.4,
+      "pctWithInsuranceCoverage": 94.6,
+      "medianHouseholdIncome": 113161,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.7,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.6,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "CADN",
+      "opoName": "Donor Network West (CA)",
+      "centerCode": "CASU"
+    },
+    "CAUC": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 19846436,
+      "insuranceUniversePopulation": 19669792,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 94238,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "CAOP",
+      "opoName": "OneLegacy (CA)",
+      "centerCode": "CAUC"
+    },
+    "CAUH": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 19846436,
+      "insuranceUniversePopulation": 19669792,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 94238,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "CAOP",
+      "opoName": "OneLegacy (CA)",
+      "centerCode": "CAUH"
+    },
+    "COCH": {
+      "countyCount": 84,
+      "countiesWithAcsData": 84,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6361914,
+      "insuranceUniversePopulation": 6254248,
+      "pctWithoutInsuranceCoverage": 8.0,
+      "pctWithInsuranceCoverage": 92.0,
+      "medianHouseholdIncome": 95836,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.1,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "opo": "CORS",
+      "opoName": "Donor Alliance (CO)",
+      "centerCode": "COCH"
+    },
+    "COPM": {
+      "countyCount": 84,
+      "countiesWithAcsData": 84,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6361914,
+      "insuranceUniversePopulation": 6254248,
+      "pctWithoutInsuranceCoverage": 8.0,
+      "pctWithInsuranceCoverage": 92.0,
+      "medianHouseholdIncome": 95836,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.1,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "opo": "CORS",
+      "opoName": "Donor Alliance (CO)",
+      "centerCode": "COPM"
+    },
+    "COSL": {
+      "countyCount": 84,
+      "countiesWithAcsData": 84,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6361914,
+      "insuranceUniversePopulation": 6254248,
+      "pctWithoutInsuranceCoverage": 8.0,
+      "pctWithInsuranceCoverage": 92.0,
+      "medianHouseholdIncome": 95836,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.1,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "opo": "CORS",
+      "opoName": "Donor Alliance (CO)",
+      "centerCode": "COSL"
+    },
+    "COUC": {
+      "countyCount": 84,
+      "countiesWithAcsData": 84,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6361914,
+      "insuranceUniversePopulation": 6254248,
+      "pctWithoutInsuranceCoverage": 8.0,
+      "pctWithInsuranceCoverage": 92.0,
+      "medianHouseholdIncome": 95836,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.1,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "opo": "CORS",
+      "opoName": "Donor Alliance (CO)",
+      "centerCode": "COUC"
+    },
+    "CTHH": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "CTHH"
+    },
+    "CTYN": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "CTYN"
+    },
+    "DCCH": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10191093,
+      "insuranceUniversePopulation": 10037382,
+      "pctWithoutInsuranceCoverage": 6.5,
+      "pctWithInsuranceCoverage": 93.5,
+      "medianHouseholdIncome": 118452,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.4,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "MDPC",
+      "opoName": "Infinite Legacy (MD)",
+      "centerCode": "DCCH"
+    },
+    "DCGU": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10191093,
+      "insuranceUniversePopulation": 10037382,
+      "pctWithoutInsuranceCoverage": 6.5,
+      "pctWithInsuranceCoverage": 93.5,
+      "medianHouseholdIncome": 118452,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.4,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "MDPC",
+      "opoName": "Infinite Legacy (MD)",
+      "centerCode": "DCGU"
+    },
+    "DCGW": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10191093,
+      "insuranceUniversePopulation": 10037382,
+      "pctWithoutInsuranceCoverage": 6.5,
+      "pctWithInsuranceCoverage": 93.5,
+      "medianHouseholdIncome": 118452,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.4,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "MDPC",
+      "opoName": "Infinite Legacy (MD)",
+      "centerCode": "DCGW"
+    },
+    "DCWH": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10191093,
+      "insuranceUniversePopulation": 10037382,
+      "pctWithoutInsuranceCoverage": 6.5,
+      "pctWithInsuranceCoverage": 93.5,
+      "medianHouseholdIncome": 118452,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.4,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "MDPC",
+      "opoName": "Infinite Legacy (MD)",
+      "centerCode": "DCWH"
+    },
+    "DCWR": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10191093,
+      "insuranceUniversePopulation": 10037382,
+      "pctWithoutInsuranceCoverage": 6.5,
+      "pctWithInsuranceCoverage": 93.5,
+      "medianHouseholdIncome": 118452,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.4,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "MDPC",
+      "opoName": "Infinite Legacy (MD)",
+      "centerCode": "DCWR"
+    },
+    "DEAI": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "DEAI"
+    },
+    "DECC": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "DECC"
+    },
+    "FLAC": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6387338,
+      "insuranceUniversePopulation": 6312224,
+      "pctWithoutInsuranceCoverage": 11.4,
+      "pctWithInsuranceCoverage": 88.6,
+      "medianHouseholdIncome": 74226,
+      "placesAccess2": {
+        "pctUninsuredAdults": 14.9,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "FLUF",
+      "opoName": "LifeLink of Florida (FL)",
+      "centerCode": "FLAC"
+    },
+    "FLBC": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7252118,
+      "insuranceUniversePopulation": 7190479,
+      "pctWithoutInsuranceCoverage": 12.9,
+      "pctWithInsuranceCoverage": 87.1,
+      "medianHouseholdIncome": 77278,
+      "placesAccess2": {
+        "pctUninsuredAdults": 19.3,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "FLWC",
+      "opoName": "South Florida Donor Network (FL)",
+      "centerCode": "FLBC"
+    },
+    "FLCC": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7252118,
+      "insuranceUniversePopulation": 7190479,
+      "pctWithoutInsuranceCoverage": 12.9,
+      "pctWithInsuranceCoverage": 87.1,
+      "medianHouseholdIncome": 77278,
+      "placesAccess2": {
+        "pctUninsuredAdults": 19.3,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "FLWC",
+      "opoName": "South Florida Donor Network (FL)",
+      "centerCode": "FLCC"
+    },
+    "FLFH": {
+      "countyCount": 10,
+      "countiesWithAcsData": 10,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4483836,
+      "insuranceUniversePopulation": 4433030,
+      "pctWithoutInsuranceCoverage": 10.6,
+      "pctWithInsuranceCoverage": 89.4,
+      "medianHouseholdIncome": 77064,
+      "placesAccess2": {
+        "pctUninsuredAdults": 14.7,
+        "countiesCovered": 10,
+        "countiesInServiceArea": 10
+      },
+      "opo": "FLOP",
+      "opoName": "OurLegacy (FL)",
+      "centerCode": "FLFH"
+    },
+    "FLHM": {
+      "countyCount": 10,
+      "countiesWithAcsData": 10,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4483836,
+      "insuranceUniversePopulation": 4433030,
+      "pctWithoutInsuranceCoverage": 10.6,
+      "pctWithInsuranceCoverage": 89.4,
+      "medianHouseholdIncome": 77064,
+      "placesAccess2": {
+        "pctUninsuredAdults": 14.7,
+        "countiesCovered": 10,
+        "countiesInServiceArea": 10
+      },
+      "opo": "FLOP",
+      "opoName": "OurLegacy (FL)",
+      "centerCode": "FLHM"
+    },
+    "FLJD": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7252118,
+      "insuranceUniversePopulation": 7190479,
+      "pctWithoutInsuranceCoverage": 12.9,
+      "pctWithInsuranceCoverage": 87.1,
+      "medianHouseholdIncome": 77278,
+      "placesAccess2": {
+        "pctUninsuredAdults": 19.3,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "FLWC",
+      "opoName": "South Florida Donor Network (FL)",
+      "centerCode": "FLJD"
+    },
+    "FLJM": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7252118,
+      "insuranceUniversePopulation": 7190479,
+      "pctWithoutInsuranceCoverage": 12.9,
+      "pctWithInsuranceCoverage": 87.1,
+      "medianHouseholdIncome": 77278,
+      "placesAccess2": {
+        "pctUninsuredAdults": 19.3,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "FLWC",
+      "opoName": "South Florida Donor Network (FL)",
+      "centerCode": "FLJM"
+    },
+    "FLLM": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6387338,
+      "insuranceUniversePopulation": 6312224,
+      "pctWithoutInsuranceCoverage": 11.4,
+      "pctWithInsuranceCoverage": 88.6,
+      "medianHouseholdIncome": 74226,
+      "placesAccess2": {
+        "pctUninsuredAdults": 14.9,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "FLUF",
+      "opoName": "LifeLink of Florida (FL)",
+      "centerCode": "FLLM"
+    },
+    "FLMR": {
+      "countyCount": 7,
+      "countiesWithAcsData": 7,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7252118,
+      "insuranceUniversePopulation": 7190479,
+      "pctWithoutInsuranceCoverage": 12.9,
+      "pctWithInsuranceCoverage": 87.1,
+      "medianHouseholdIncome": 77278,
+      "placesAccess2": {
+        "pctUninsuredAdults": 19.3,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 7
+      },
+      "opo": "FLWC",
+      "opoName": "South Florida Donor Network (FL)",
+      "centerCode": "FLMR"
+    },
+    "FLSH": {
+      "countyCount": 36,
+      "countiesWithAcsData": 36,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4454961,
+      "insuranceUniversePopulation": 4303685,
+      "pctWithoutInsuranceCoverage": 10.5,
+      "pctWithInsuranceCoverage": 89.5,
+      "medianHouseholdIncome": 72233,
+      "placesAccess2": {
+        "pctUninsuredAdults": 12.9,
+        "countiesCovered": 36,
+        "countiesInServiceArea": 36
+      },
+      "opo": "FLMP",
+      "opoName": "LifeQuest Organ Recovery Services (FL)",
+      "centerCode": "FLSH"
+    },
+    "FLSL": {
+      "countyCount": 36,
+      "countiesWithAcsData": 36,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4454961,
+      "insuranceUniversePopulation": 4303685,
+      "pctWithoutInsuranceCoverage": 10.5,
+      "pctWithInsuranceCoverage": 89.5,
+      "medianHouseholdIncome": 72233,
+      "placesAccess2": {
+        "pctUninsuredAdults": 12.9,
+        "countiesCovered": 36,
+        "countiesInServiceArea": 36
+      },
+      "opo": "FLMP",
+      "opoName": "LifeQuest Organ Recovery Services (FL)",
+      "centerCode": "FLSL"
+    },
+    "FLTG": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6387338,
+      "insuranceUniversePopulation": 6312224,
+      "pctWithoutInsuranceCoverage": 11.4,
+      "pctWithInsuranceCoverage": 88.6,
+      "medianHouseholdIncome": 74226,
+      "placesAccess2": {
+        "pctUninsuredAdults": 14.9,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "FLUF",
+      "opoName": "LifeLink of Florida (FL)",
+      "centerCode": "FLTG"
+    },
+    "FLUF": {
+      "countyCount": 36,
+      "countiesWithAcsData": 36,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4454961,
+      "insuranceUniversePopulation": 4303685,
+      "pctWithoutInsuranceCoverage": 10.5,
+      "pctWithInsuranceCoverage": 89.5,
+      "medianHouseholdIncome": 72233,
+      "placesAccess2": {
+        "pctUninsuredAdults": 12.9,
+        "countiesCovered": 36,
+        "countiesInServiceArea": 36
+      },
+      "opo": "FLMP",
+      "opoName": "LifeQuest Organ Recovery Services (FL)",
+      "centerCode": "FLUF"
+    },
+    "GAEH": {
+      "countyCount": 158,
+      "countiesWithAcsData": 158,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11048229,
+      "insuranceUniversePopulation": 10857039,
+      "pctWithoutInsuranceCoverage": 12.3,
+      "pctWithInsuranceCoverage": 87.7,
+      "medianHouseholdIncome": 79780,
+      "placesAccess2": {
+        "pctUninsuredAdults": 13.1,
+        "countiesCovered": 158,
+        "countiesInServiceArea": 158
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.5,
+        "countiesCovered": 158,
+        "countiesInServiceArea": 158
+      },
+      "opo": "GALL",
+      "opoName": "LifeLink of Georgia (GA)",
+      "centerCode": "GAEH"
+    },
+    "GAEM": {
+      "countyCount": 158,
+      "countiesWithAcsData": 158,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11048229,
+      "insuranceUniversePopulation": 10857039,
+      "pctWithoutInsuranceCoverage": 12.3,
+      "pctWithInsuranceCoverage": 87.7,
+      "medianHouseholdIncome": 79780,
+      "placesAccess2": {
+        "pctUninsuredAdults": 13.1,
+        "countiesCovered": 158,
+        "countiesInServiceArea": 158
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.5,
+        "countiesCovered": 158,
+        "countiesInServiceArea": 158
+      },
+      "opo": "GALL",
+      "opoName": "LifeLink of Georgia (GA)",
+      "centerCode": "GAEM"
+    },
+    "GAMC": {
+      "countyCount": 158,
+      "countiesWithAcsData": 158,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11048229,
+      "insuranceUniversePopulation": 10857039,
+      "pctWithoutInsuranceCoverage": 12.3,
+      "pctWithInsuranceCoverage": 87.7,
+      "medianHouseholdIncome": 79780,
+      "placesAccess2": {
+        "pctUninsuredAdults": 13.1,
+        "countiesCovered": 158,
+        "countiesInServiceArea": 158
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.5,
+        "countiesCovered": 158,
+        "countiesInServiceArea": 158
+      },
+      "opo": "GALL",
+      "opoName": "LifeLink of Georgia (GA)",
+      "centerCode": "GAMC"
+    },
+    "GAPH": {
+      "countyCount": 158,
+      "countiesWithAcsData": 158,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11048229,
+      "insuranceUniversePopulation": 10857039,
+      "pctWithoutInsuranceCoverage": 12.3,
+      "pctWithInsuranceCoverage": 87.7,
+      "medianHouseholdIncome": 79780,
+      "placesAccess2": {
+        "pctUninsuredAdults": 13.1,
+        "countiesCovered": 158,
+        "countiesInServiceArea": 158
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.5,
+        "countiesCovered": 158,
+        "countiesInServiceArea": 158
+      },
+      "opo": "GALL",
+      "opoName": "LifeLink of Georgia (GA)",
+      "centerCode": "GAPH"
+    },
+    "HIQM": {
+      "countyCount": 5,
+      "countiesWithAcsData": 5,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 1445235,
+      "insuranceUniversePopulation": 1385808,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 100807,
+      "placesAccess2": {
+        "pctUninsuredAdults": 5.6,
+        "countiesCovered": 5,
+        "countiesInServiceArea": 5
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.5,
+        "countiesCovered": 5,
+        "countiesInServiceArea": 5
+      },
+      "opo": "HIOP",
+      "opoName": "Legacy of Life Hawaii (HI)",
+      "centerCode": "HIQM"
+    },
+    "IAIM": {
+      "countyCount": 100,
+      "countiesWithAcsData": 100,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3231861,
+      "insuranceUniversePopulation": 3185053,
+      "pctWithoutInsuranceCoverage": 5.0,
+      "pctWithInsuranceCoverage": 95.0,
+      "medianHouseholdIncome": 75827,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.4,
+        "countiesCovered": 100,
+        "countiesInServiceArea": 100
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.8,
+        "countiesCovered": 100,
+        "countiesInServiceArea": 100
+      },
+      "opo": "IAOP",
+      "opoName": "Iowa Donor Network (IA)",
+      "centerCode": "IAIM"
+    },
+    "IAIV": {
+      "countyCount": 100,
+      "countiesWithAcsData": 100,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3231861,
+      "insuranceUniversePopulation": 3185053,
+      "pctWithoutInsuranceCoverage": 5.0,
+      "pctWithInsuranceCoverage": 95.0,
+      "medianHouseholdIncome": 75827,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.4,
+        "countiesCovered": 100,
+        "countiesInServiceArea": 100
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.8,
+        "countiesCovered": 100,
+        "countiesInServiceArea": 100
+      },
+      "opo": "IAOP",
+      "opoName": "Iowa Donor Network (IA)",
+      "centerCode": "IAIV"
+    },
+    "IAVA": {
+      "countyCount": 100,
+      "countiesWithAcsData": 100,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3231861,
+      "insuranceUniversePopulation": 3185053,
+      "pctWithoutInsuranceCoverage": 5.0,
+      "pctWithInsuranceCoverage": 95.0,
+      "medianHouseholdIncome": 75827,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.4,
+        "countiesCovered": 100,
+        "countiesInServiceArea": 100
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.8,
+        "countiesCovered": 100,
+        "countiesInServiceArea": 100
+      },
+      "opo": "IAOP",
+      "opoName": "Iowa Donor Network (IA)",
+      "centerCode": "IAVA"
+    },
+    "ILCH": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILCH"
+    },
+    "ILCM": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILCM"
+    },
+    "ILLU": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILLU"
+    },
+    "ILMM": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILMM"
+    },
+    "ILNM": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILNM"
+    },
+    "ILPL": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILPL"
+    },
+    "ILSF": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILSF"
+    },
+    "ILUC": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILUC"
+    },
+    "ILUI": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILUI"
+    },
+    "ILVA": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12477348,
+      "insuranceUniversePopulation": 12325321,
+      "pctWithoutInsuranceCoverage": 6.9,
+      "pctWithInsuranceCoverage": 93.1,
+      "medianHouseholdIncome": 86358,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.0,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "ILIP",
+      "opoName": "Gift of Hope Organ & Tissue Donor Network (IL)",
+      "centerCode": "ILVA"
+    },
+    "INIM": {
+      "countyCount": 86,
+      "countiesWithAcsData": 86,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6068224,
+      "insuranceUniversePopulation": 5979003,
+      "pctWithoutInsuranceCoverage": 7.5,
+      "pctWithInsuranceCoverage": 92.5,
+      "medianHouseholdIncome": 73559,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 85,
+        "countiesInServiceArea": 86
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 85,
+        "countiesInServiceArea": 86
+      },
+      "opo": "INOP",
+      "opoName": "Indiana Donor Network (IN)",
+      "centerCode": "INIM"
+    },
+    "INLH": {
+      "countyCount": 86,
+      "countiesWithAcsData": 86,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6068224,
+      "insuranceUniversePopulation": 5979003,
+      "pctWithoutInsuranceCoverage": 7.5,
+      "pctWithInsuranceCoverage": 92.5,
+      "medianHouseholdIncome": 73559,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 85,
+        "countiesInServiceArea": 86
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 85,
+        "countiesInServiceArea": 86
+      },
+      "opo": "INOP",
+      "opoName": "Indiana Donor Network (IN)",
+      "centerCode": "INLH"
+    },
+    "INSV": {
+      "countyCount": 86,
+      "countiesWithAcsData": 86,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6068224,
+      "insuranceUniversePopulation": 5979003,
+      "pctWithoutInsuranceCoverage": 7.5,
+      "pctWithInsuranceCoverage": 92.5,
+      "medianHouseholdIncome": 73559,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 85,
+        "countiesInServiceArea": 86
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 85,
+        "countiesInServiceArea": 86
+      },
+      "opo": "INOP",
+      "opoName": "Indiana Donor Network (IN)",
+      "centerCode": "INSV"
+    },
+    "KSUK": {
+      "countyCount": 169,
+      "countiesWithAcsData": 169,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5715816,
+      "insuranceUniversePopulation": 5596072,
+      "pctWithoutInsuranceCoverage": 9.3,
+      "pctWithInsuranceCoverage": 90.7,
+      "medianHouseholdIncome": 73205,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.6,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "opo": "MWOB",
+      "opoName": "Midwest Transplant Network (KS)",
+      "centerCode": "KSUK"
+    },
+    "KYJH": {
+      "countyCount": 121,
+      "countiesWithAcsData": 121,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4538738,
+      "insuranceUniversePopulation": 4456318,
+      "pctWithoutInsuranceCoverage": 6.1,
+      "pctWithInsuranceCoverage": 93.9,
+      "medianHouseholdIncome": 63407,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.2,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 121
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 121
+      },
+      "opo": "KYDA",
+      "opoName": "Network for Hope (KY)",
+      "centerCode": "KYJH"
+    },
+    "KYKC": {
+      "countyCount": 121,
+      "countiesWithAcsData": 121,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4538738,
+      "insuranceUniversePopulation": 4456318,
+      "pctWithoutInsuranceCoverage": 6.1,
+      "pctWithInsuranceCoverage": 93.9,
+      "medianHouseholdIncome": 63407,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.2,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 121
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 121
+      },
+      "opo": "KYDA",
+      "opoName": "Network for Hope (KY)",
+      "centerCode": "KYKC"
+    },
+    "KYUK": {
+      "countyCount": 121,
+      "countiesWithAcsData": 121,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4538738,
+      "insuranceUniversePopulation": 4456318,
+      "pctWithoutInsuranceCoverage": 6.1,
+      "pctWithInsuranceCoverage": 93.9,
+      "medianHouseholdIncome": 63407,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.2,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 121
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 7,
+        "countiesInServiceArea": 121
+      },
+      "opo": "KYDA",
+      "opoName": "Network for Hope (KY)",
+      "centerCode": "KYUK"
+    },
+    "LACH": {
+      "countyCount": 64,
+      "countiesWithAcsData": 64,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4611961,
+      "insuranceUniversePopulation": 4515627,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 61754,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.3,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "opo": "LAOP",
+      "opoName": "Louisiana Organ Procurement Agency (LA)",
+      "centerCode": "LACH"
+    },
+    "LAOF": {
+      "countyCount": 64,
+      "countiesWithAcsData": 64,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4611961,
+      "insuranceUniversePopulation": 4515627,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 61754,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.3,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "opo": "LAOP",
+      "opoName": "Louisiana Organ Procurement Agency (LA)",
+      "centerCode": "LAOF"
+    },
+    "LATU": {
+      "countyCount": 64,
+      "countiesWithAcsData": 64,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4611961,
+      "insuranceUniversePopulation": 4515627,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 61754,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.3,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "opo": "LAOP",
+      "opoName": "Louisiana Organ Procurement Agency (LA)",
+      "centerCode": "LATU"
+    },
+    "LAWK": {
+      "countyCount": 64,
+      "countiesWithAcsData": 64,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4611961,
+      "insuranceUniversePopulation": 4515627,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 61754,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.3,
+        "countiesCovered": 64,
+        "countiesInServiceArea": 64
+      },
+      "opo": "LAOP",
+      "opoName": "Louisiana Organ Procurement Agency (LA)",
+      "centerCode": "LAWK"
+    },
+    "MABI": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MABI"
+    },
+    "MABS": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MABS"
+    },
+    "MABU": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MABU"
+    },
+    "MACH": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MACH"
+    },
+    "MALC": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MALC"
+    },
+    "MAMG": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MAMG"
+    },
+    "MANM": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MANM"
+    },
+    "MAPB": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MAPB"
+    },
+    "MAUM": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MAUM"
+    },
+    "MDJH": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10191093,
+      "insuranceUniversePopulation": 10037382,
+      "pctWithoutInsuranceCoverage": 6.5,
+      "pctWithInsuranceCoverage": 93.5,
+      "medianHouseholdIncome": 118452,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.4,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "MDPC",
+      "opoName": "Infinite Legacy (MD)",
+      "centerCode": "MDJH"
+    },
+    "MDUM": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10191093,
+      "insuranceUniversePopulation": 10037382,
+      "pctWithoutInsuranceCoverage": 6.5,
+      "pctWithInsuranceCoverage": 93.5,
+      "medianHouseholdIncome": 118452,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.4,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "MDPC",
+      "opoName": "Infinite Legacy (MD)",
+      "centerCode": "MDUM"
+    },
+    "MEMC": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "MEMC"
+    },
+    "MIBH": {
+      "countyCount": 78,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10000956,
+      "insuranceUniversePopulation": 9896296,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 74283,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.9,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "opo": "MIOP",
+      "opoName": "Gift of Life Michigan (MI)",
+      "centerCode": "MIBH"
+    },
+    "MICH": {
+      "countyCount": 78,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10000956,
+      "insuranceUniversePopulation": 9896296,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 74283,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.9,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "opo": "MIOP",
+      "opoName": "Gift of Life Michigan (MI)",
+      "centerCode": "MICH"
+    },
+    "MIDV": {
+      "countyCount": 78,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10000956,
+      "insuranceUniversePopulation": 9896296,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 74283,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.9,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "opo": "MIOP",
+      "opoName": "Gift of Life Michigan (MI)",
+      "centerCode": "MIDV"
+    },
+    "MIHF": {
+      "countyCount": 78,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10000956,
+      "insuranceUniversePopulation": 9896296,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 74283,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.9,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "opo": "MIOP",
+      "opoName": "Gift of Life Michigan (MI)",
+      "centerCode": "MIHF"
+    },
+    "MISH": {
+      "countyCount": 78,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10000956,
+      "insuranceUniversePopulation": 9896296,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 74283,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.9,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "opo": "MIOP",
+      "opoName": "Gift of Life Michigan (MI)",
+      "centerCode": "MISH"
+    },
+    "MISJ": {
+      "countyCount": 78,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10000956,
+      "insuranceUniversePopulation": 9896296,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 74283,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.9,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "opo": "MIOP",
+      "opoName": "Gift of Life Michigan (MI)",
+      "centerCode": "MISJ"
+    },
+    "MISM": {
+      "countyCount": 78,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10000956,
+      "insuranceUniversePopulation": 9896296,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 74283,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.9,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "opo": "MIOP",
+      "opoName": "Gift of Life Michigan (MI)",
+      "centerCode": "MISM"
+    },
+    "MIUM": {
+      "countyCount": 78,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10000956,
+      "insuranceUniversePopulation": 9896296,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 74283,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.9,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.3,
+        "countiesCovered": 78,
+        "countiesInServiceArea": 78
+      },
+      "opo": "MIOP",
+      "opoName": "Gift of Life Michigan (MI)",
+      "centerCode": "MIUM"
+    },
+    "MNAN": {
+      "countyCount": 208,
+      "countiesWithAcsData": 208,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7595907,
+      "insuranceUniversePopulation": 7495672,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 87653,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.6,
+        "countiesCovered": 208,
+        "countiesInServiceArea": 208
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.0,
+        "countiesCovered": 142,
+        "countiesInServiceArea": 208
+      },
+      "opo": "MNOP",
+      "opoName": "LifeSource Upper Midwest Organ Procurement Organization (MN)",
+      "centerCode": "MNAN"
+    },
+    "MNCM": {
+      "countyCount": 208,
+      "countiesWithAcsData": 208,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7595907,
+      "insuranceUniversePopulation": 7495672,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 87653,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.6,
+        "countiesCovered": 208,
+        "countiesInServiceArea": 208
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.0,
+        "countiesCovered": 142,
+        "countiesInServiceArea": 208
+      },
+      "opo": "MNOP",
+      "opoName": "LifeSource Upper Midwest Organ Procurement Organization (MN)",
+      "centerCode": "MNCM"
+    },
+    "MNHC": {
+      "countyCount": 208,
+      "countiesWithAcsData": 208,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7595907,
+      "insuranceUniversePopulation": 7495672,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 87653,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.6,
+        "countiesCovered": 208,
+        "countiesInServiceArea": 208
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.0,
+        "countiesCovered": 142,
+        "countiesInServiceArea": 208
+      },
+      "opo": "MNOP",
+      "opoName": "LifeSource Upper Midwest Organ Procurement Organization (MN)",
+      "centerCode": "MNHC"
+    },
+    "MNMC": {
+      "countyCount": 208,
+      "countiesWithAcsData": 208,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7595907,
+      "insuranceUniversePopulation": 7495672,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 87653,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.6,
+        "countiesCovered": 208,
+        "countiesInServiceArea": 208
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.0,
+        "countiesCovered": 142,
+        "countiesInServiceArea": 208
+      },
+      "opo": "MNOP",
+      "opoName": "LifeSource Upper Midwest Organ Procurement Organization (MN)",
+      "centerCode": "MNMC"
+    },
+    "MNUM": {
+      "countyCount": 208,
+      "countiesWithAcsData": 208,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7595907,
+      "insuranceUniversePopulation": 7495672,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 87653,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.6,
+        "countiesCovered": 208,
+        "countiesInServiceArea": 208
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.0,
+        "countiesCovered": 142,
+        "countiesInServiceArea": 208
+      },
+      "opo": "MNOP",
+      "opoName": "LifeSource Upper Midwest Organ Procurement Organization (MN)",
+      "centerCode": "MNUM"
+    },
+    "MOBH": {
+      "countyCount": 84,
+      "countiesWithAcsData": 84,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4718824,
+      "insuranceUniversePopulation": 4642015,
+      "pctWithoutInsuranceCoverage": 7.3,
+      "pctWithInsuranceCoverage": 92.7,
+      "medianHouseholdIncome": 72792,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.2,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.2,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "opo": "MOMA",
+      "opoName": "Mid-America Transplant Services (MO)",
+      "centerCode": "MOBH"
+    },
+    "MOCG": {
+      "countyCount": 84,
+      "countiesWithAcsData": 84,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4718824,
+      "insuranceUniversePopulation": 4642015,
+      "pctWithoutInsuranceCoverage": 7.3,
+      "pctWithInsuranceCoverage": 92.7,
+      "medianHouseholdIncome": 72792,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.2,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.2,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "opo": "MOMA",
+      "opoName": "Mid-America Transplant Services (MO)",
+      "centerCode": "MOCG"
+    },
+    "MOCH": {
+      "countyCount": 84,
+      "countiesWithAcsData": 84,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4718824,
+      "insuranceUniversePopulation": 4642015,
+      "pctWithoutInsuranceCoverage": 7.3,
+      "pctWithInsuranceCoverage": 92.7,
+      "medianHouseholdIncome": 72792,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.2,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.2,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "opo": "MOMA",
+      "opoName": "Mid-America Transplant Services (MO)",
+      "centerCode": "MOCH"
+    },
+    "MOCM": {
+      "countyCount": 169,
+      "countiesWithAcsData": 169,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5715816,
+      "insuranceUniversePopulation": 5596072,
+      "pctWithoutInsuranceCoverage": 9.3,
+      "pctWithInsuranceCoverage": 90.7,
+      "medianHouseholdIncome": 73205,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.6,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "opo": "MWOB",
+      "opoName": "Midwest Transplant Network (KS)",
+      "centerCode": "MOCM"
+    },
+    "MOLH": {
+      "countyCount": 169,
+      "countiesWithAcsData": 169,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5715816,
+      "insuranceUniversePopulation": 5596072,
+      "pctWithoutInsuranceCoverage": 9.3,
+      "pctWithInsuranceCoverage": 90.7,
+      "medianHouseholdIncome": 73205,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.6,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "opo": "MWOB",
+      "opoName": "Midwest Transplant Network (KS)",
+      "centerCode": "MOLH"
+    },
+    "MORH": {
+      "countyCount": 169,
+      "countiesWithAcsData": 169,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5715816,
+      "insuranceUniversePopulation": 5596072,
+      "pctWithoutInsuranceCoverage": 9.3,
+      "pctWithInsuranceCoverage": 90.7,
+      "medianHouseholdIncome": 73205,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.6,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "opo": "MWOB",
+      "opoName": "Midwest Transplant Network (KS)",
+      "centerCode": "MORH"
+    },
+    "MOSL": {
+      "countyCount": 84,
+      "countiesWithAcsData": 84,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4718824,
+      "insuranceUniversePopulation": 4642015,
+      "pctWithoutInsuranceCoverage": 7.3,
+      "pctWithInsuranceCoverage": 92.7,
+      "medianHouseholdIncome": 72792,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.2,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.2,
+        "countiesCovered": 84,
+        "countiesInServiceArea": 84
+      },
+      "opo": "MOMA",
+      "opoName": "Mid-America Transplant Services (MO)",
+      "centerCode": "MOSL"
+    },
+    "MOUM": {
+      "countyCount": 169,
+      "countiesWithAcsData": 169,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5715816,
+      "insuranceUniversePopulation": 5596072,
+      "pctWithoutInsuranceCoverage": 9.3,
+      "pctWithInsuranceCoverage": 90.7,
+      "medianHouseholdIncome": 73205,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.6,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 169,
+        "countiesInServiceArea": 169
+      },
+      "opo": "MWOB",
+      "opoName": "Midwest Transplant Network (KS)",
+      "centerCode": "MOUM"
+    },
+    "MSUM": {
+      "countyCount": 67,
+      "countiesWithAcsData": 67,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2362175,
+      "insuranceUniversePopulation": 2307080,
+      "pctWithoutInsuranceCoverage": 11.3,
+      "pctWithInsuranceCoverage": 88.7,
+      "medianHouseholdIncome": 56323,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.6,
+        "countiesCovered": 67,
+        "countiesInServiceArea": 67
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 67,
+        "countiesInServiceArea": 67
+      },
+      "opo": "MSOP",
+      "opoName": "Mississippi Organ Recovery Agency (MS)",
+      "centerCode": "MSUM"
+    },
+    "NCBG": {
+      "countyCount": 79,
+      "countiesWithAcsData": 79,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7815924,
+      "insuranceUniversePopulation": 7629275,
+      "pctWithoutInsuranceCoverage": 9.5,
+      "pctWithInsuranceCoverage": 90.5,
+      "medianHouseholdIncome": 72539,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.5,
+        "countiesCovered": 79,
+        "countiesInServiceArea": 79
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.7,
+        "countiesCovered": 79,
+        "countiesInServiceArea": 79
+      },
+      "opo": "NCCM",
+      "opoName": "HonorBridge (NC)",
+      "centerCode": "NCBG"
+    },
+    "NCCM": {
+      "countyCount": 22,
+      "countiesWithAcsData": 22,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2985949,
+      "insuranceUniversePopulation": 2960142,
+      "pctWithoutInsuranceCoverage": 10.7,
+      "pctWithInsuranceCoverage": 89.3,
+      "medianHouseholdIncome": 78785,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.0,
+        "countiesCovered": 22,
+        "countiesInServiceArea": 22
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.7,
+        "countiesCovered": 22,
+        "countiesInServiceArea": 22
+      },
+      "opo": "NCNC",
+      "opoName": "LifeShare Carolinas (NC)",
+      "centerCode": "NCCM"
+    },
+    "NCDU": {
+      "countyCount": 79,
+      "countiesWithAcsData": 79,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7815924,
+      "insuranceUniversePopulation": 7629275,
+      "pctWithoutInsuranceCoverage": 9.5,
+      "pctWithInsuranceCoverage": 90.5,
+      "medianHouseholdIncome": 72539,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.5,
+        "countiesCovered": 79,
+        "countiesInServiceArea": 79
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.7,
+        "countiesCovered": 79,
+        "countiesInServiceArea": 79
+      },
+      "opo": "NCCM",
+      "opoName": "HonorBridge (NC)",
+      "centerCode": "NCDU"
+    },
+    "NCEC": {
+      "countyCount": 79,
+      "countiesWithAcsData": 79,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7815924,
+      "insuranceUniversePopulation": 7629275,
+      "pctWithoutInsuranceCoverage": 9.5,
+      "pctWithInsuranceCoverage": 90.5,
+      "medianHouseholdIncome": 72539,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.5,
+        "countiesCovered": 79,
+        "countiesInServiceArea": 79
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.7,
+        "countiesCovered": 79,
+        "countiesInServiceArea": 79
+      },
+      "opo": "NCCM",
+      "opoName": "HonorBridge (NC)",
+      "centerCode": "NCEC"
+    },
+    "NCMH": {
+      "countyCount": 79,
+      "countiesWithAcsData": 79,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7815924,
+      "insuranceUniversePopulation": 7629275,
+      "pctWithoutInsuranceCoverage": 9.5,
+      "pctWithInsuranceCoverage": 90.5,
+      "medianHouseholdIncome": 72539,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.5,
+        "countiesCovered": 79,
+        "countiesInServiceArea": 79
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.7,
+        "countiesCovered": 79,
+        "countiesInServiceArea": 79
+      },
+      "opo": "NCCM",
+      "opoName": "HonorBridge (NC)",
+      "centerCode": "NCMH"
+    },
+    "NDMC": {
+      "countyCount": 208,
+      "countiesWithAcsData": 208,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7595907,
+      "insuranceUniversePopulation": 7495672,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 87653,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.6,
+        "countiesCovered": 208,
+        "countiesInServiceArea": 208
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.0,
+        "countiesCovered": 142,
+        "countiesInServiceArea": 208
+      },
+      "opo": "MNOP",
+      "opoName": "LifeSource Upper Midwest Organ Procurement Organization (MN)",
+      "centerCode": "NDMC"
+    },
+    "NDSL": {
+      "countyCount": 208,
+      "countiesWithAcsData": 208,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7595907,
+      "insuranceUniversePopulation": 7495672,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 87653,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.6,
+        "countiesCovered": 208,
+        "countiesInServiceArea": 208
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.0,
+        "countiesCovered": 142,
+        "countiesInServiceArea": 208
+      },
+      "opo": "MNOP",
+      "opoName": "LifeSource Upper Midwest Organ Procurement Organization (MN)",
+      "centerCode": "NDSL"
+    },
+    "NECH": {
+      "countyCount": 93,
+      "countiesWithAcsData": 93,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2050777,
+      "insuranceUniversePopulation": 2021619,
+      "pctWithoutInsuranceCoverage": 7.1,
+      "pctWithInsuranceCoverage": 92.9,
+      "medianHouseholdIncome": 77775,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.7,
+        "countiesCovered": 93,
+        "countiesInServiceArea": 93
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.7,
+        "countiesCovered": 93,
+        "countiesInServiceArea": 93
+      },
+      "opo": "NEOR",
+      "opoName": "Live On Nebraska (NE)",
+      "centerCode": "NECH"
+    },
+    "NEUN": {
+      "countyCount": 93,
+      "countiesWithAcsData": 93,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2050777,
+      "insuranceUniversePopulation": 2021619,
+      "pctWithoutInsuranceCoverage": 7.1,
+      "pctWithInsuranceCoverage": 92.9,
+      "medianHouseholdIncome": 77775,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.7,
+        "countiesCovered": 93,
+        "countiesInServiceArea": 93
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.7,
+        "countiesCovered": 93,
+        "countiesInServiceArea": 93
+      },
+      "opo": "NEOR",
+      "opoName": "Live On Nebraska (NE)",
+      "centerCode": "NEUN"
+    },
+    "NHDH": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "NHDH"
+    },
+    "NJBI": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7979259,
+      "insuranceUniversePopulation": 7917257,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 106495,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.5,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "NJTO",
+      "opoName": "New Jersey Organ and Tissue Sharing Network OPO (NJ)",
+      "centerCode": "NJBI"
+    },
+    "NJHK": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7979259,
+      "insuranceUniversePopulation": 7917257,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 106495,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.5,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "NJTO",
+      "opoName": "New Jersey Organ and Tissue Sharing Network OPO (NJ)",
+      "centerCode": "NJHK"
+    },
+    "NJLL": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7979259,
+      "insuranceUniversePopulation": 7917257,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 106495,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.5,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "NJTO",
+      "opoName": "New Jersey Organ and Tissue Sharing Network OPO (NJ)",
+      "centerCode": "NJLL"
+    },
+    "NJRW": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7979259,
+      "insuranceUniversePopulation": 7917257,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 106495,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.5,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "NJTO",
+      "opoName": "New Jersey Organ and Tissue Sharing Network OPO (NJ)",
+      "centerCode": "NJRW"
+    },
+    "NJSB": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7979259,
+      "insuranceUniversePopulation": 7917257,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 106495,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.5,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "NJTO",
+      "opoName": "New Jersey Organ and Tissue Sharing Network OPO (NJ)",
+      "centerCode": "NJSB"
+    },
+    "NJUH": {
+      "countyCount": 15,
+      "countiesWithAcsData": 15,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7979259,
+      "insuranceUniversePopulation": 7917257,
+      "pctWithoutInsuranceCoverage": 7.8,
+      "pctWithInsuranceCoverage": 92.2,
+      "medianHouseholdIncome": 106495,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.5,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 15,
+        "countiesInServiceArea": 15
+      },
+      "opo": "NJTO",
+      "opoName": "New Jersey Organ and Tissue Sharing Network OPO (NJ)",
+      "centerCode": "NJUH"
+    },
+    "NMAQ": {
+      "countyCount": 33,
+      "countiesWithAcsData": 33,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2120246,
+      "insuranceUniversePopulation": 2082557,
+      "pctWithoutInsuranceCoverage": 9.6,
+      "pctWithInsuranceCoverage": 90.4,
+      "medianHouseholdIncome": -430512,
+      "placesAccess2": {
+        "pctUninsuredAdults": 15.6,
+        "countiesCovered": 33,
+        "countiesInServiceArea": 33
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.0,
+        "countiesCovered": 33,
+        "countiesInServiceArea": 33
+      },
+      "opo": "NMOP",
+      "opoName": "New Mexico Donor Services (NM)",
+      "centerCode": "NMAQ"
+    },
+    "NMPH": {
+      "countyCount": 33,
+      "countiesWithAcsData": 33,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2120246,
+      "insuranceUniversePopulation": 2082557,
+      "pctWithoutInsuranceCoverage": 9.6,
+      "pctWithInsuranceCoverage": 90.4,
+      "medianHouseholdIncome": -430512,
+      "placesAccess2": {
+        "pctUninsuredAdults": 15.6,
+        "countiesCovered": 33,
+        "countiesInServiceArea": 33
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.0,
+        "countiesCovered": 33,
+        "countiesInServiceArea": 33
+      },
+      "opo": "NMOP",
+      "opoName": "New Mexico Donor Services (NM)",
+      "centerCode": "NMPH"
+    },
+    "NVUM": {
+      "countyCount": 16,
+      "countiesWithAcsData": 16,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2849545,
+      "insuranceUniversePopulation": 2813215,
+      "pctWithoutInsuranceCoverage": 11.5,
+      "pctWithInsuranceCoverage": 88.5,
+      "medianHouseholdIncome": 75263,
+      "placesAccess2": {
+        "pctUninsuredAdults": 14.9,
+        "countiesCovered": 16,
+        "countiesInServiceArea": 16
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 10.1,
+        "countiesCovered": 16,
+        "countiesInServiceArea": 16
+      },
+      "opo": "NVLV",
+      "opoName": "Nevada Donor Network (NV)",
+      "centerCode": "NVUM"
+    },
+    "NYAM": {
+      "countyCount": 33,
+      "countiesWithAcsData": 33,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3235134,
+      "insuranceUniversePopulation": 3181839,
+      "pctWithoutInsuranceCoverage": 3.9,
+      "pctWithInsuranceCoverage": 96.1,
+      "medianHouseholdIncome": 80634,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.1,
+        "countiesCovered": 33,
+        "countiesInServiceArea": 33
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 26,
+        "countiesInServiceArea": 33
+      },
+      "opo": "NYAP",
+      "opoName": "Center for Donation and Transplant (NY)",
+      "centerCode": "NYAM"
+    },
+    "NYCC": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYCC"
+    },
+    "NYCP": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYCP"
+    },
+    "NYDS": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYDS"
+    },
+    "NYEC": {
+      "countyCount": 8,
+      "countiesWithAcsData": 8,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 1547339,
+      "insuranceUniversePopulation": 1529519,
+      "pctWithoutInsuranceCoverage": 3.5,
+      "pctWithInsuranceCoverage": 96.5,
+      "medianHouseholdIncome": 70015,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.1,
+        "countiesCovered": 8,
+        "countiesInServiceArea": 8
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.7,
+        "countiesCovered": 8,
+        "countiesInServiceArea": 8
+      },
+      "opo": "NYRT",
+      "opoName": "Upstate New York Transplant Services Inc (NY)",
+      "centerCode": "NYEC"
+    },
+    "NYFL": {
+      "countyCount": 20,
+      "countiesWithAcsData": 20,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2675161,
+      "insuranceUniversePopulation": 2628940,
+      "pctWithoutInsuranceCoverage": 4.0,
+      "pctWithInsuranceCoverage": 96.0,
+      "medianHouseholdIncome": 73044,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.1,
+        "countiesCovered": 20,
+        "countiesInServiceArea": 20
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.7,
+        "countiesCovered": 20,
+        "countiesInServiceArea": 20
+      },
+      "opo": "NYFL",
+      "opoName": "Finger Lakes Donor Recovery Network (NY)",
+      "centerCode": "NYFL"
+    },
+    "NYMA": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYMA"
+    },
+    "NYMS": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYMS"
+    },
+    "NYNS": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYNS"
+    },
+    "NYNY": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYNY"
+    },
+    "NYSB": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYSB"
+    },
+    "NYUC": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYUC"
+    },
+    "NYUM": {
+      "countyCount": 20,
+      "countiesWithAcsData": 20,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2675161,
+      "insuranceUniversePopulation": 2628940,
+      "pctWithoutInsuranceCoverage": 4.0,
+      "pctWithInsuranceCoverage": 96.0,
+      "medianHouseholdIncome": 73044,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.1,
+        "countiesCovered": 20,
+        "countiesInServiceArea": 20
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.7,
+        "countiesCovered": 20,
+        "countiesInServiceArea": 20
+      },
+      "opo": "NYFL",
+      "opoName": "Finger Lakes Donor Recovery Network (NY)",
+      "centerCode": "NYUM"
+    },
+    "NYVA": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYVA"
+    },
+    "NYWC": {
+      "countyCount": 13,
+      "countiesWithAcsData": 13,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 13608705,
+      "insuranceUniversePopulation": 13509099,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 98751,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.8,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.1,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 13
+      },
+      "opo": "NYCB",
+      "opoName": "LiveOnNY (NY)",
+      "centerCode": "NYWC"
+    },
+    "OHCC": {
+      "countyCount": 20,
+      "countiesWithAcsData": 20,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4252695,
+      "insuranceUniversePopulation": 4197809,
+      "pctWithoutInsuranceCoverage": 6.4,
+      "pctWithInsuranceCoverage": 93.6,
+      "medianHouseholdIncome": 69474,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.1,
+        "countiesCovered": 20,
+        "countiesInServiceArea": 20
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.7,
+        "countiesCovered": 20,
+        "countiesInServiceArea": 20
+      },
+      "opo": "OHLB",
+      "opoName": "Lifebanc (OH)",
+      "centerCode": "OHCC"
+    },
+    "OHCH": {
+      "countyCount": 43,
+      "countiesWithAcsData": 43,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3712208,
+      "insuranceUniversePopulation": 3648622,
+      "pctWithoutInsuranceCoverage": 7.3,
+      "pctWithInsuranceCoverage": 92.7,
+      "medianHouseholdIncome": 74415,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.1,
+        "countiesCovered": 43,
+        "countiesInServiceArea": 43
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.8,
+        "countiesCovered": 43,
+        "countiesInServiceArea": 43
+      },
+      "opo": "OHLP",
+      "opoName": "Lifeline of Ohio (OH)",
+      "centerCode": "OHCH"
+    },
+    "OHCM": {
+      "countyCount": 16,
+      "countiesWithAcsData": 16,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2352311,
+      "insuranceUniversePopulation": 2325693,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 81259,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.5,
+        "countiesCovered": 10,
+        "countiesInServiceArea": 16
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 10,
+        "countiesInServiceArea": 16
+      },
+      "opo": "OHLR",
+      "opoName": "LifeCenter Organ Donor Network (OH)",
+      "centerCode": "OHCM"
+    },
+    "OHCO": {
+      "countyCount": 24,
+      "countiesWithAcsData": 24,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2355092,
+      "insuranceUniversePopulation": 2323437,
+      "pctWithoutInsuranceCoverage": 5.5,
+      "pctWithInsuranceCoverage": 94.5,
+      "medianHouseholdIncome": 69219,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.1,
+        "countiesCovered": 24,
+        "countiesInServiceArea": 24
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.7,
+        "countiesCovered": 24,
+        "countiesInServiceArea": 24
+      },
+      "opo": "OHLC",
+      "opoName": "Life Connection of Ohio (OH)",
+      "centerCode": "OHCO"
+    },
+    "OHOU": {
+      "countyCount": 43,
+      "countiesWithAcsData": 43,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3712208,
+      "insuranceUniversePopulation": 3648622,
+      "pctWithoutInsuranceCoverage": 7.3,
+      "pctWithInsuranceCoverage": 92.7,
+      "medianHouseholdIncome": 74415,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.1,
+        "countiesCovered": 43,
+        "countiesInServiceArea": 43
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.8,
+        "countiesCovered": 43,
+        "countiesInServiceArea": 43
+      },
+      "opo": "OHLP",
+      "opoName": "Lifeline of Ohio (OH)",
+      "centerCode": "OHOU"
+    },
+    "OHTC": {
+      "countyCount": 16,
+      "countiesWithAcsData": 16,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2352311,
+      "insuranceUniversePopulation": 2325693,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 81259,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.5,
+        "countiesCovered": 10,
+        "countiesInServiceArea": 16
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 10,
+        "countiesInServiceArea": 16
+      },
+      "opo": "OHLR",
+      "opoName": "LifeCenter Organ Donor Network (OH)",
+      "centerCode": "OHTC"
+    },
+    "OHUC": {
+      "countyCount": 16,
+      "countiesWithAcsData": 16,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2352311,
+      "insuranceUniversePopulation": 2325693,
+      "pctWithoutInsuranceCoverage": 5.6,
+      "pctWithInsuranceCoverage": 94.4,
+      "medianHouseholdIncome": 81259,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.5,
+        "countiesCovered": 10,
+        "countiesInServiceArea": 16
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 10,
+        "countiesInServiceArea": 16
+      },
+      "opo": "OHLR",
+      "opoName": "LifeCenter Organ Donor Network (OH)",
+      "centerCode": "OHUC"
+    },
+    "OHUH": {
+      "countyCount": 20,
+      "countiesWithAcsData": 20,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4252695,
+      "insuranceUniversePopulation": 4197809,
+      "pctWithoutInsuranceCoverage": 6.4,
+      "pctWithInsuranceCoverage": 93.6,
+      "medianHouseholdIncome": 69474,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.1,
+        "countiesCovered": 20,
+        "countiesInServiceArea": 20
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.7,
+        "countiesCovered": 20,
+        "countiesInServiceArea": 20
+      },
+      "opo": "OHLB",
+      "opoName": "Lifebanc (OH)",
+      "centerCode": "OHUH"
+    },
+    "OKBC": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4028634,
+      "insuranceUniversePopulation": 3940868,
+      "pctWithoutInsuranceCoverage": 12.9,
+      "pctWithInsuranceCoverage": 87.1,
+      "medianHouseholdIncome": 65916,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.3,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.6,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "OKOP",
+      "opoName": "LifeShare Transplant Donor Services of Oklahoma (OK)",
+      "centerCode": "OKBC"
+    },
+    "OKCM": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4028634,
+      "insuranceUniversePopulation": 3940868,
+      "pctWithoutInsuranceCoverage": 12.9,
+      "pctWithInsuranceCoverage": 87.1,
+      "medianHouseholdIncome": 65916,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.3,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.6,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "OKOP",
+      "opoName": "LifeShare Transplant Donor Services of Oklahoma (OK)",
+      "centerCode": "OKCM"
+    },
+    "OKMD": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4028634,
+      "insuranceUniversePopulation": 3940868,
+      "pctWithoutInsuranceCoverage": 12.9,
+      "pctWithInsuranceCoverage": 87.1,
+      "medianHouseholdIncome": 65916,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.3,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.6,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "OKOP",
+      "opoName": "LifeShare Transplant Donor Services of Oklahoma (OK)",
+      "centerCode": "OKMD"
+    },
+    "OKSJ": {
+      "countyCount": 77,
+      "countiesWithAcsData": 77,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4028634,
+      "insuranceUniversePopulation": 3940868,
+      "pctWithoutInsuranceCoverage": 12.9,
+      "pctWithInsuranceCoverage": 87.1,
+      "medianHouseholdIncome": 65916,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.3,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 9.6,
+        "countiesCovered": 77,
+        "countiesInServiceArea": 77
+      },
+      "opo": "OKOP",
+      "opoName": "LifeShare Transplant Donor Services of Oklahoma (OK)",
+      "centerCode": "OKSJ"
+    },
+    "ORGS": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5811833,
+      "insuranceUniversePopulation": 5750084,
+      "pctWithoutInsuranceCoverage": 6.3,
+      "pctWithInsuranceCoverage": 93.7,
+      "medianHouseholdIncome": 85635,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.7,
+        "countiesCovered": 48,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.9,
+        "countiesCovered": 8,
+        "countiesInServiceArea": 48
+      },
+      "opo": "ORUO",
+      "opoName": "Pacific Northwest Transplant Bank/Cascade Life Alliance (OR)",
+      "centerCode": "ORGS"
+    },
+    "ORSV": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5811833,
+      "insuranceUniversePopulation": 5750084,
+      "pctWithoutInsuranceCoverage": 6.3,
+      "pctWithInsuranceCoverage": 93.7,
+      "medianHouseholdIncome": 85635,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.7,
+        "countiesCovered": 48,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.9,
+        "countiesCovered": 8,
+        "countiesInServiceArea": 48
+      },
+      "opo": "ORUO",
+      "opoName": "Pacific Northwest Transplant Bank/Cascade Life Alliance (OR)",
+      "centerCode": "ORSV"
+    },
+    "ORUO": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5811833,
+      "insuranceUniversePopulation": 5750084,
+      "pctWithoutInsuranceCoverage": 6.3,
+      "pctWithInsuranceCoverage": 93.7,
+      "medianHouseholdIncome": 85635,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.7,
+        "countiesCovered": 48,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.9,
+        "countiesCovered": 8,
+        "countiesInServiceArea": 48
+      },
+      "opo": "ORUO",
+      "opoName": "Pacific Northwest Transplant Bank/Cascade Life Alliance (OR)",
+      "centerCode": "ORUO"
+    },
+    "ORVA": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5811833,
+      "insuranceUniversePopulation": 5750084,
+      "pctWithoutInsuranceCoverage": 6.3,
+      "pctWithInsuranceCoverage": 93.7,
+      "medianHouseholdIncome": 85635,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.7,
+        "countiesCovered": 48,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.9,
+        "countiesCovered": 8,
+        "countiesInServiceArea": 48
+      },
+      "opo": "ORUO",
+      "opoName": "Pacific Northwest Transplant Bank/Cascade Life Alliance (OR)",
+      "centerCode": "ORVA"
+    },
+    "PAAE": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PAAE"
+    },
+    "PAAG": {
+      "countyCount": 82,
+      "countiesWithAcsData": 82,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5469965,
+      "insuranceUniversePopulation": 5373652,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 67690,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.9,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "opo": "PATF",
+      "opoName": "Center for Organ Recovery and Education (PA)",
+      "centerCode": "PAAG"
+    },
+    "PACH": {
+      "countyCount": 82,
+      "countiesWithAcsData": 82,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5469965,
+      "insuranceUniversePopulation": 5373652,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 67690,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.9,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "opo": "PATF",
+      "opoName": "Center for Organ Recovery and Education (PA)",
+      "centerCode": "PACH"
+    },
+    "PACP": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PACP"
+    },
+    "PAGM": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PAGM"
+    },
+    "PAHE": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PAHE"
+    },
+    "PAHH": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PAHH"
+    },
+    "PALH": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PALH"
+    },
+    "PALV": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PALV"
+    },
+    "PAPH": {
+      "countyCount": 82,
+      "countiesWithAcsData": 82,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5469965,
+      "insuranceUniversePopulation": 5373652,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 67690,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.9,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "opo": "PATF",
+      "opoName": "Center for Organ Recovery and Education (PA)",
+      "centerCode": "PAPH"
+    },
+    "PAPT": {
+      "countyCount": 82,
+      "countiesWithAcsData": 82,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5469965,
+      "insuranceUniversePopulation": 5373652,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 67690,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.9,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "opo": "PATF",
+      "opoName": "Center for Organ Recovery and Education (PA)",
+      "centerCode": "PAPT"
+    },
+    "PASC": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PASC"
+    },
+    "PATJ": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PATJ"
+    },
+    "PATU": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PATU"
+    },
+    "PAUP": {
+      "countyCount": 48,
+      "countiesWithAcsData": 48,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 12730086,
+      "insuranceUniversePopulation": 12556837,
+      "pctWithoutInsuranceCoverage": 6.0,
+      "pctWithInsuranceCoverage": 94.0,
+      "medianHouseholdIncome": 86232,
+      "placesAccess2": {
+        "pctUninsuredAdults": 9.9,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.6,
+        "countiesCovered": 11,
+        "countiesInServiceArea": 48
+      },
+      "opo": "PADV",
+      "opoName": "Gift of Life Donor Program (PA)",
+      "centerCode": "PAUP"
+    },
+    "PAVA": {
+      "countyCount": 82,
+      "countiesWithAcsData": 82,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5469965,
+      "insuranceUniversePopulation": 5373652,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 67690,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.9,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "opo": "PATF",
+      "opoName": "Center for Organ Recovery and Education (PA)",
+      "centerCode": "PAVA"
+    },
+    "PRCC": {
+      "countyCount": 81,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 3,
+      "totalPopulation": 3234309,
+      "insuranceUniversePopulation": 3207092,
+      "pctWithoutInsuranceCoverage": 5.7,
+      "pctWithInsuranceCoverage": 94.3,
+      "medianHouseholdIncome": 27140,
+      "opo": "PRLL",
+      "opoName": "LifeLink of Puerto Rico (PR)",
+      "centerCode": "PRCC"
+    },
+    "PRSJ": {
+      "countyCount": 81,
+      "countiesWithAcsData": 78,
+      "countiesWithoutAcsData": 3,
+      "totalPopulation": 3234309,
+      "insuranceUniversePopulation": 3207092,
+      "pctWithoutInsuranceCoverage": 5.7,
+      "pctWithInsuranceCoverage": 94.3,
+      "medianHouseholdIncome": 27140,
+      "opo": "PRLL",
+      "opoName": "LifeLink of Puerto Rico (PR)",
+      "centerCode": "PRSJ"
+    },
+    "RIRH": {
+      "countyCount": 60,
+      "countiesWithAcsData": 52,
+      "countiesWithoutAcsData": 8,
+      "totalPopulation": 11186296,
+      "insuranceUniversePopulation": 11067921,
+      "pctWithoutInsuranceCoverage": 3.6,
+      "pctWithInsuranceCoverage": 96.4,
+      "medianHouseholdIncome": 99520,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.0,
+        "countiesCovered": 52,
+        "countiesInServiceArea": 60
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 45,
+        "countiesInServiceArea": 60
+      },
+      "opo": "CTOP",
+      "opoName": "New England Organ Bank (MA)",
+      "centerCode": "RIRH"
+    },
+    "SCCH": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5094589,
+      "insuranceUniversePopulation": 4999736,
+      "pctWithoutInsuranceCoverage": 9.7,
+      "pctWithInsuranceCoverage": 90.3,
+      "medianHouseholdIncome": 70078,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.6,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "SCOP",
+      "opoName": "We Are Sharing Hope SC (SC)",
+      "centerCode": "SCCH"
+    },
+    "SCMU": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5094589,
+      "insuranceUniversePopulation": 4999736,
+      "pctWithoutInsuranceCoverage": 9.7,
+      "pctWithInsuranceCoverage": 90.3,
+      "medianHouseholdIncome": 70078,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.8,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.6,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "SCOP",
+      "opoName": "We Are Sharing Hope SC (SC)",
+      "centerCode": "SCMU"
+    },
+    "SDMK": {
+      "countyCount": 208,
+      "countiesWithAcsData": 208,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7595907,
+      "insuranceUniversePopulation": 7495672,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 87653,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.6,
+        "countiesCovered": 208,
+        "countiesInServiceArea": 208
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.0,
+        "countiesCovered": 142,
+        "countiesInServiceArea": 208
+      },
+      "opo": "MNOP",
+      "opoName": "LifeSource Upper Midwest Organ Procurement Organization (MN)",
+      "centerCode": "SDMK"
+    },
+    "SDSV": {
+      "countyCount": 208,
+      "countiesWithAcsData": 208,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 7595907,
+      "insuranceUniversePopulation": 7495672,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 87653,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.6,
+        "countiesCovered": 208,
+        "countiesInServiceArea": 208
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.0,
+        "countiesCovered": 142,
+        "countiesInServiceArea": 208
+      },
+      "opo": "MNOP",
+      "opoName": "LifeSource Upper Midwest Organ Procurement Organization (MN)",
+      "centerCode": "SDSV"
+    },
+    "TNBM": {
+      "countyCount": 36,
+      "countiesWithAcsData": 36,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2041102,
+      "insuranceUniversePopulation": 2003326,
+      "pctWithoutInsuranceCoverage": 10.7,
+      "pctWithInsuranceCoverage": 89.3,
+      "medianHouseholdIncome": 61736,
+      "placesAccess2": {
+        "pctUninsuredAdults": 12.1,
+        "countiesCovered": 36,
+        "countiesInServiceArea": 36
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 12.0,
+        "countiesCovered": 25,
+        "countiesInServiceArea": 36
+      },
+      "opo": "TNMS",
+      "opoName": "Mid-South Transplant Foundation (TN)",
+      "centerCode": "TNBM"
+    },
+    "TNEM": {
+      "countyCount": 99,
+      "countiesWithAcsData": 99,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6351076,
+      "insuranceUniversePopulation": 6257720,
+      "pctWithoutInsuranceCoverage": 9.7,
+      "pctWithInsuranceCoverage": 90.3,
+      "medianHouseholdIncome": 71925,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.4,
+        "countiesCovered": 98,
+        "countiesInServiceArea": 99
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.2,
+        "countiesCovered": 14,
+        "countiesInServiceArea": 99
+      },
+      "opo": "TNDS",
+      "opoName": "Tennessee Donor Services (TN)",
+      "centerCode": "TNEM"
+    },
+    "TNLB": {
+      "countyCount": 36,
+      "countiesWithAcsData": 36,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2041102,
+      "insuranceUniversePopulation": 2003326,
+      "pctWithoutInsuranceCoverage": 10.7,
+      "pctWithInsuranceCoverage": 89.3,
+      "medianHouseholdIncome": 61736,
+      "placesAccess2": {
+        "pctUninsuredAdults": 12.1,
+        "countiesCovered": 36,
+        "countiesInServiceArea": 36
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 12.0,
+        "countiesCovered": 25,
+        "countiesInServiceArea": 36
+      },
+      "opo": "TNMS",
+      "opoName": "Mid-South Transplant Foundation (TN)",
+      "centerCode": "TNLB"
+    },
+    "TNMH": {
+      "countyCount": 36,
+      "countiesWithAcsData": 36,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2041102,
+      "insuranceUniversePopulation": 2003326,
+      "pctWithoutInsuranceCoverage": 10.7,
+      "pctWithInsuranceCoverage": 89.3,
+      "medianHouseholdIncome": 61736,
+      "placesAccess2": {
+        "pctUninsuredAdults": 12.1,
+        "countiesCovered": 36,
+        "countiesInServiceArea": 36
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 12.0,
+        "countiesCovered": 25,
+        "countiesInServiceArea": 36
+      },
+      "opo": "TNMS",
+      "opoName": "Mid-South Transplant Foundation (TN)",
+      "centerCode": "TNMH"
+    },
+    "TNST": {
+      "countyCount": 99,
+      "countiesWithAcsData": 99,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6351076,
+      "insuranceUniversePopulation": 6257720,
+      "pctWithoutInsuranceCoverage": 9.7,
+      "pctWithInsuranceCoverage": 90.3,
+      "medianHouseholdIncome": 71925,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.4,
+        "countiesCovered": 98,
+        "countiesInServiceArea": 99
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.2,
+        "countiesCovered": 14,
+        "countiesInServiceArea": 99
+      },
+      "opo": "TNDS",
+      "opoName": "Tennessee Donor Services (TN)",
+      "centerCode": "TNST"
+    },
+    "TNUK": {
+      "countyCount": 99,
+      "countiesWithAcsData": 99,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6351076,
+      "insuranceUniversePopulation": 6257720,
+      "pctWithoutInsuranceCoverage": 9.7,
+      "pctWithInsuranceCoverage": 90.3,
+      "medianHouseholdIncome": 71925,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.4,
+        "countiesCovered": 98,
+        "countiesInServiceArea": 99
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.2,
+        "countiesCovered": 14,
+        "countiesInServiceArea": 99
+      },
+      "opo": "TNDS",
+      "opoName": "Tennessee Donor Services (TN)",
+      "centerCode": "TNUK"
+    },
+    "TNVU": {
+      "countyCount": 99,
+      "countiesWithAcsData": 99,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 6351076,
+      "insuranceUniversePopulation": 6257720,
+      "pctWithoutInsuranceCoverage": 9.7,
+      "pctWithInsuranceCoverage": 90.3,
+      "medianHouseholdIncome": 71925,
+      "placesAccess2": {
+        "pctUninsuredAdults": 11.4,
+        "countiesCovered": 98,
+        "countiesInServiceArea": 99
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.2,
+        "countiesCovered": 14,
+        "countiesInServiceArea": 99
+      },
+      "opo": "TNDS",
+      "opoName": "Tennessee Donor Services (TN)",
+      "centerCode": "TNVU"
+    },
+    "TXAS": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXAS"
+    },
+    "TXBC": {
+      "countyCount": 57,
+      "countiesWithAcsData": 57,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 8124655,
+      "insuranceUniversePopulation": 7984860,
+      "pctWithoutInsuranceCoverage": 16.8,
+      "pctWithInsuranceCoverage": 83.2,
+      "medianHouseholdIncome": 77697,
+      "placesAccess2": {
+        "pctUninsuredAdults": 21.6,
+        "countiesCovered": 57,
+        "countiesInServiceArea": 57
+      },
+      "opo": "TXSA",
+      "opoName": "Texas Organ Sharing Alliance (TX)",
+      "centerCode": "TXBC"
+    },
+    "TXCF": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXCF"
+    },
+    "TXCM": {
+      "countyCount": 90,
+      "countiesWithAcsData": 90,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10893846,
+      "insuranceUniversePopulation": 10673790,
+      "pctWithoutInsuranceCoverage": 16.5,
+      "pctWithInsuranceCoverage": 83.5,
+      "medianHouseholdIncome": 80935,
+      "placesAccess2": {
+        "pctUninsuredAdults": 17.7,
+        "countiesCovered": 89,
+        "countiesInServiceArea": 90
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 1,
+        "countiesInServiceArea": 90
+      },
+      "opo": "TXSB",
+      "opoName": "Gift of Life Alliance (TX)",
+      "centerCode": "TXCM"
+    },
+    "TXCT": {
+      "countyCount": 57,
+      "countiesWithAcsData": 57,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 8124655,
+      "insuranceUniversePopulation": 7984860,
+      "pctWithoutInsuranceCoverage": 16.8,
+      "pctWithInsuranceCoverage": 83.2,
+      "medianHouseholdIncome": 77697,
+      "placesAccess2": {
+        "pctUninsuredAdults": 21.6,
+        "countiesCovered": 57,
+        "countiesInServiceArea": 57
+      },
+      "opo": "TXSA",
+      "opoName": "Texas Organ Sharing Alliance (TX)",
+      "centerCode": "TXCT"
+    },
+    "TXDC": {
+      "countyCount": 90,
+      "countiesWithAcsData": 90,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10893846,
+      "insuranceUniversePopulation": 10673790,
+      "pctWithoutInsuranceCoverage": 16.5,
+      "pctWithInsuranceCoverage": 83.5,
+      "medianHouseholdIncome": 80935,
+      "placesAccess2": {
+        "pctUninsuredAdults": 17.7,
+        "countiesCovered": 89,
+        "countiesInServiceArea": 90
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 1,
+        "countiesInServiceArea": 90
+      },
+      "opo": "TXSB",
+      "opoName": "Gift of Life Alliance (TX)",
+      "centerCode": "TXDC"
+    },
+    "TXDM": {
+      "countyCount": 57,
+      "countiesWithAcsData": 57,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 8124655,
+      "insuranceUniversePopulation": 7984860,
+      "pctWithoutInsuranceCoverage": 16.8,
+      "pctWithInsuranceCoverage": 83.2,
+      "medianHouseholdIncome": 77697,
+      "placesAccess2": {
+        "pctUninsuredAdults": 21.6,
+        "countiesCovered": 57,
+        "countiesInServiceArea": 57
+      },
+      "opo": "TXSA",
+      "opoName": "Texas Organ Sharing Alliance (TX)",
+      "centerCode": "TXDM"
+    },
+    "TXDR": {
+      "countyCount": 57,
+      "countiesWithAcsData": 57,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 8124655,
+      "insuranceUniversePopulation": 7984860,
+      "pctWithoutInsuranceCoverage": 16.8,
+      "pctWithInsuranceCoverage": 83.2,
+      "medianHouseholdIncome": 77697,
+      "placesAccess2": {
+        "pctUninsuredAdults": 21.6,
+        "countiesCovered": 57,
+        "countiesInServiceArea": 57
+      },
+      "opo": "TXSA",
+      "opoName": "Texas Organ Sharing Alliance (TX)",
+      "centerCode": "TXDR"
+    },
+    "TXFW": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXFW"
+    },
+    "TXHD": {
+      "countyCount": 90,
+      "countiesWithAcsData": 90,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10893846,
+      "insuranceUniversePopulation": 10673790,
+      "pctWithoutInsuranceCoverage": 16.5,
+      "pctWithInsuranceCoverage": 83.5,
+      "medianHouseholdIncome": 80935,
+      "placesAccess2": {
+        "pctUninsuredAdults": 17.7,
+        "countiesCovered": 89,
+        "countiesInServiceArea": 90
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 1,
+        "countiesInServiceArea": 90
+      },
+      "opo": "TXSB",
+      "opoName": "Gift of Life Alliance (TX)",
+      "centerCode": "TXHD"
+    },
+    "TXHH": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXHH"
+    },
+    "TXHI": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXHI"
+    },
+    "TXHS": {
+      "countyCount": 57,
+      "countiesWithAcsData": 57,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 8124655,
+      "insuranceUniversePopulation": 7984860,
+      "pctWithoutInsuranceCoverage": 16.8,
+      "pctWithInsuranceCoverage": 83.2,
+      "medianHouseholdIncome": 77697,
+      "placesAccess2": {
+        "pctUninsuredAdults": 21.6,
+        "countiesCovered": 57,
+        "countiesInServiceArea": 57
+      },
+      "opo": "TXSA",
+      "opoName": "Texas Organ Sharing Alliance (TX)",
+      "centerCode": "TXHS"
+    },
+    "TXJS": {
+      "countyCount": 90,
+      "countiesWithAcsData": 90,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10893846,
+      "insuranceUniversePopulation": 10673790,
+      "pctWithoutInsuranceCoverage": 16.5,
+      "pctWithInsuranceCoverage": 83.5,
+      "medianHouseholdIncome": 80935,
+      "placesAccess2": {
+        "pctUninsuredAdults": 17.7,
+        "countiesCovered": 89,
+        "countiesInServiceArea": 90
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 1,
+        "countiesInServiceArea": 90
+      },
+      "opo": "TXSB",
+      "opoName": "Gift of Life Alliance (TX)",
+      "centerCode": "TXJS"
+    },
+    "TXLM": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXLM"
+    },
+    "TXLP": {
+      "countyCount": 90,
+      "countiesWithAcsData": 90,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10893846,
+      "insuranceUniversePopulation": 10673790,
+      "pctWithoutInsuranceCoverage": 16.5,
+      "pctWithInsuranceCoverage": 83.5,
+      "medianHouseholdIncome": 80935,
+      "placesAccess2": {
+        "pctUninsuredAdults": 17.7,
+        "countiesCovered": 89,
+        "countiesInServiceArea": 90
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 1,
+        "countiesInServiceArea": 90
+      },
+      "opo": "TXSB",
+      "opoName": "Gift of Life Alliance (TX)",
+      "centerCode": "TXLP"
+    },
+    "TXMC": {
+      "countyCount": 90,
+      "countiesWithAcsData": 90,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10893846,
+      "insuranceUniversePopulation": 10673790,
+      "pctWithoutInsuranceCoverage": 16.5,
+      "pctWithInsuranceCoverage": 83.5,
+      "medianHouseholdIncome": 80935,
+      "placesAccess2": {
+        "pctUninsuredAdults": 17.7,
+        "countiesCovered": 89,
+        "countiesInServiceArea": 90
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 1,
+        "countiesInServiceArea": 90
+      },
+      "opo": "TXSB",
+      "opoName": "Gift of Life Alliance (TX)",
+      "centerCode": "TXMC"
+    },
+    "TXMH": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXMH"
+    },
+    "TXPL": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXPL"
+    },
+    "TXPM": {
+      "countyCount": 90,
+      "countiesWithAcsData": 90,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10893846,
+      "insuranceUniversePopulation": 10673790,
+      "pctWithoutInsuranceCoverage": 16.5,
+      "pctWithInsuranceCoverage": 83.5,
+      "medianHouseholdIncome": 80935,
+      "placesAccess2": {
+        "pctUninsuredAdults": 17.7,
+        "countiesCovered": 89,
+        "countiesInServiceArea": 90
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 1,
+        "countiesInServiceArea": 90
+      },
+      "opo": "TXSB",
+      "opoName": "Gift of Life Alliance (TX)",
+      "centerCode": "TXPM"
+    },
+    "TXSP": {
+      "countyCount": 90,
+      "countiesWithAcsData": 90,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10893846,
+      "insuranceUniversePopulation": 10673790,
+      "pctWithoutInsuranceCoverage": 16.5,
+      "pctWithInsuranceCoverage": 83.5,
+      "medianHouseholdIncome": 80935,
+      "placesAccess2": {
+        "pctUninsuredAdults": 17.7,
+        "countiesCovered": 89,
+        "countiesInServiceArea": 90
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 1,
+        "countiesInServiceArea": 90
+      },
+      "opo": "TXSB",
+      "opoName": "Gift of Life Alliance (TX)",
+      "centerCode": "TXSP"
+    },
+    "TXSW": {
+      "countyCount": 57,
+      "countiesWithAcsData": 57,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 8124655,
+      "insuranceUniversePopulation": 7984860,
+      "pctWithoutInsuranceCoverage": 16.8,
+      "pctWithInsuranceCoverage": 83.2,
+      "medianHouseholdIncome": 77697,
+      "placesAccess2": {
+        "pctUninsuredAdults": 21.6,
+        "countiesCovered": 57,
+        "countiesInServiceArea": 57
+      },
+      "opo": "TXSA",
+      "opoName": "Texas Organ Sharing Alliance (TX)",
+      "centerCode": "TXSW"
+    },
+    "TXTC": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXTC"
+    },
+    "TXTX": {
+      "countyCount": 90,
+      "countiesWithAcsData": 90,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10893846,
+      "insuranceUniversePopulation": 10673790,
+      "pctWithoutInsuranceCoverage": 16.5,
+      "pctWithInsuranceCoverage": 83.5,
+      "medianHouseholdIncome": 80935,
+      "placesAccess2": {
+        "pctUninsuredAdults": 17.7,
+        "countiesCovered": 89,
+        "countiesInServiceArea": 90
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 11.9,
+        "countiesCovered": 1,
+        "countiesInServiceArea": 90
+      },
+      "opo": "TXSB",
+      "opoName": "Gift of Life Alliance (TX)",
+      "centerCode": "TXTX"
+    },
+    "TXUC": {
+      "countyCount": 57,
+      "countiesWithAcsData": 57,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 8124655,
+      "insuranceUniversePopulation": 7984860,
+      "pctWithoutInsuranceCoverage": 16.8,
+      "pctWithInsuranceCoverage": 83.2,
+      "medianHouseholdIncome": 77697,
+      "placesAccess2": {
+        "pctUninsuredAdults": 21.6,
+        "countiesCovered": 57,
+        "countiesInServiceArea": 57
+      },
+      "opo": "TXSA",
+      "opoName": "Texas Organ Sharing Alliance (TX)",
+      "centerCode": "TXUC"
+    },
+    "TXVA": {
+      "countyCount": 109,
+      "countiesWithAcsData": 109,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 11599180,
+      "insuranceUniversePopulation": 11442244,
+      "pctWithoutInsuranceCoverage": 17.8,
+      "pctWithInsuranceCoverage": 82.2,
+      "medianHouseholdIncome": 80864,
+      "placesAccess2": {
+        "pctUninsuredAdults": 18.5,
+        "countiesCovered": 109,
+        "countiesInServiceArea": 109
+      },
+      "opo": "TXGC",
+      "opoName": "LifeGift Organ Donation Center (TX)",
+      "centerCode": "TXVA"
+    },
+    "UTLD": {
+      "countyCount": 58,
+      "countiesWithAcsData": 58,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4217389,
+      "insuranceUniversePopulation": 4179624,
+      "pctWithoutInsuranceCoverage": 8.7,
+      "pctWithInsuranceCoverage": 91.3,
+      "medianHouseholdIncome": 91798,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.9,
+        "countiesCovered": 58,
+        "countiesInServiceArea": 58
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.2,
+        "countiesCovered": 55,
+        "countiesInServiceArea": 58
+      },
+      "opo": "UTOP",
+      "opoName": "DonorConnect (UT)",
+      "centerCode": "UTLD"
+    },
+    "UTMC": {
+      "countyCount": 58,
+      "countiesWithAcsData": 58,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4217389,
+      "insuranceUniversePopulation": 4179624,
+      "pctWithoutInsuranceCoverage": 8.7,
+      "pctWithInsuranceCoverage": 91.3,
+      "medianHouseholdIncome": 91798,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.9,
+        "countiesCovered": 58,
+        "countiesInServiceArea": 58
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.2,
+        "countiesCovered": 55,
+        "countiesInServiceArea": 58
+      },
+      "opo": "UTOP",
+      "opoName": "DonorConnect (UT)",
+      "centerCode": "UTMC"
+    },
+    "UTPC": {
+      "countyCount": 58,
+      "countiesWithAcsData": 58,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 4217389,
+      "insuranceUniversePopulation": 4179624,
+      "pctWithoutInsuranceCoverage": 8.7,
+      "pctWithInsuranceCoverage": 91.3,
+      "medianHouseholdIncome": 91798,
+      "placesAccess2": {
+        "pctUninsuredAdults": 10.9,
+        "countiesCovered": 58,
+        "countiesInServiceArea": 58
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.2,
+        "countiesCovered": 55,
+        "countiesInServiceArea": 58
+      },
+      "opo": "UTOP",
+      "opoName": "DonorConnect (UT)",
+      "centerCode": "UTPC"
+    },
+    "VACH": {
+      "countyCount": 112,
+      "countiesWithAcsData": 112,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5771869,
+      "insuranceUniversePopulation": 5589089,
+      "pctWithoutInsuranceCoverage": 6.7,
+      "pctWithInsuranceCoverage": 93.3,
+      "medianHouseholdIncome": 82476,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.1,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "opo": "VATB",
+      "opoName": "LifeNet Health (VA)",
+      "centerCode": "VACH"
+    },
+    "VAFH": {
+      "countyCount": 44,
+      "countiesWithAcsData": 44,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 10191093,
+      "insuranceUniversePopulation": 10037382,
+      "pctWithoutInsuranceCoverage": 6.5,
+      "pctWithInsuranceCoverage": 93.5,
+      "medianHouseholdIncome": 118452,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.4,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 44,
+        "countiesInServiceArea": 44
+      },
+      "opo": "MDPC",
+      "opoName": "Infinite Legacy (MD)",
+      "centerCode": "VAFH"
+    },
+    "VAHD": {
+      "countyCount": 112,
+      "countiesWithAcsData": 112,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5771869,
+      "insuranceUniversePopulation": 5589089,
+      "pctWithoutInsuranceCoverage": 6.7,
+      "pctWithInsuranceCoverage": 93.3,
+      "medianHouseholdIncome": 82476,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.1,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "opo": "VATB",
+      "opoName": "LifeNet Health (VA)",
+      "centerCode": "VAHD"
+    },
+    "VAMC": {
+      "countyCount": 112,
+      "countiesWithAcsData": 112,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5771869,
+      "insuranceUniversePopulation": 5589089,
+      "pctWithoutInsuranceCoverage": 6.7,
+      "pctWithInsuranceCoverage": 93.3,
+      "medianHouseholdIncome": 82476,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.1,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "opo": "VATB",
+      "opoName": "LifeNet Health (VA)",
+      "centerCode": "VAMC"
+    },
+    "VAMV": {
+      "countyCount": 112,
+      "countiesWithAcsData": 112,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5771869,
+      "insuranceUniversePopulation": 5589089,
+      "pctWithoutInsuranceCoverage": 6.7,
+      "pctWithInsuranceCoverage": 93.3,
+      "medianHouseholdIncome": 82476,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.1,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "opo": "VATB",
+      "opoName": "LifeNet Health (VA)",
+      "centerCode": "VAMV"
+    },
+    "VANG": {
+      "countyCount": 112,
+      "countiesWithAcsData": 112,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5771869,
+      "insuranceUniversePopulation": 5589089,
+      "pctWithoutInsuranceCoverage": 6.7,
+      "pctWithInsuranceCoverage": 93.3,
+      "medianHouseholdIncome": 82476,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.1,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "opo": "VATB",
+      "opoName": "LifeNet Health (VA)",
+      "centerCode": "VANG"
+    },
+    "VAUV": {
+      "countyCount": 112,
+      "countiesWithAcsData": 112,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5771869,
+      "insuranceUniversePopulation": 5589089,
+      "pctWithoutInsuranceCoverage": 6.7,
+      "pctWithInsuranceCoverage": 93.3,
+      "medianHouseholdIncome": 82476,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.9,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.1,
+        "countiesCovered": 112,
+        "countiesInServiceArea": 112
+      },
+      "opo": "VATB",
+      "opoName": "LifeNet Health (VA)",
+      "centerCode": "VAUV"
+    },
+    "VTMC": {
+      "countyCount": 33,
+      "countiesWithAcsData": 33,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3235134,
+      "insuranceUniversePopulation": 3181839,
+      "pctWithoutInsuranceCoverage": 3.9,
+      "pctWithInsuranceCoverage": 96.1,
+      "medianHouseholdIncome": 80634,
+      "placesAccess2": {
+        "pctUninsuredAdults": 6.1,
+        "countiesCovered": 33,
+        "countiesInServiceArea": 33
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.4,
+        "countiesCovered": 26,
+        "countiesInServiceArea": 33
+      },
+      "opo": "NYAP",
+      "opoName": "Center for Donation and Transplant (NY)",
+      "centerCode": "VTMC"
+    },
+    "WACH": {
+      "countyCount": 133,
+      "countiesWithAcsData": 132,
+      "countiesWithoutAcsData": 1,
+      "totalPopulation": 9357080,
+      "insuranceUniversePopulation": 9192512,
+      "pctWithoutInsuranceCoverage": 7.1,
+      "pctWithInsuranceCoverage": 92.9,
+      "medianHouseholdIncome": 96360,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.7,
+        "countiesCovered": 132,
+        "countiesInServiceArea": 133
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 97,
+        "countiesInServiceArea": 133
+      },
+      "opo": "WALC",
+      "opoName": "LifeCenter Northwest (WA)",
+      "centerCode": "WACH"
+    },
+    "WASH": {
+      "countyCount": 133,
+      "countiesWithAcsData": 132,
+      "countiesWithoutAcsData": 1,
+      "totalPopulation": 9357080,
+      "insuranceUniversePopulation": 9192512,
+      "pctWithoutInsuranceCoverage": 7.1,
+      "pctWithInsuranceCoverage": 92.9,
+      "medianHouseholdIncome": 96360,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.7,
+        "countiesCovered": 132,
+        "countiesInServiceArea": 133
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 97,
+        "countiesInServiceArea": 133
+      },
+      "opo": "WALC",
+      "opoName": "LifeCenter Northwest (WA)",
+      "centerCode": "WASH"
+    },
+    "WASM": {
+      "countyCount": 133,
+      "countiesWithAcsData": 132,
+      "countiesWithoutAcsData": 1,
+      "totalPopulation": 9357080,
+      "insuranceUniversePopulation": 9192512,
+      "pctWithoutInsuranceCoverage": 7.1,
+      "pctWithInsuranceCoverage": 92.9,
+      "medianHouseholdIncome": 96360,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.7,
+        "countiesCovered": 132,
+        "countiesInServiceArea": 133
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 97,
+        "countiesInServiceArea": 133
+      },
+      "opo": "WALC",
+      "opoName": "LifeCenter Northwest (WA)",
+      "centerCode": "WASM"
+    },
+    "WAUW": {
+      "countyCount": 133,
+      "countiesWithAcsData": 132,
+      "countiesWithoutAcsData": 1,
+      "totalPopulation": 9357080,
+      "insuranceUniversePopulation": 9192512,
+      "pctWithoutInsuranceCoverage": 7.1,
+      "pctWithInsuranceCoverage": 92.9,
+      "medianHouseholdIncome": 96360,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.7,
+        "countiesCovered": 132,
+        "countiesInServiceArea": 133
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 97,
+        "countiesInServiceArea": 133
+      },
+      "opo": "WALC",
+      "opoName": "LifeCenter Northwest (WA)",
+      "centerCode": "WAUW"
+    },
+    "WAVM": {
+      "countyCount": 133,
+      "countiesWithAcsData": 132,
+      "countiesWithoutAcsData": 1,
+      "totalPopulation": 9357080,
+      "insuranceUniversePopulation": 9192512,
+      "pctWithoutInsuranceCoverage": 7.1,
+      "pctWithInsuranceCoverage": 92.9,
+      "medianHouseholdIncome": 96360,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.7,
+        "countiesCovered": 132,
+        "countiesInServiceArea": 133
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.9,
+        "countiesCovered": 97,
+        "countiesInServiceArea": 133
+      },
+      "opo": "WALC",
+      "opoName": "LifeCenter Northwest (WA)",
+      "centerCode": "WAVM"
+    },
+    "WICH": {
+      "countyCount": 12,
+      "countiesWithAcsData": 12,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2516175,
+      "insuranceUniversePopulation": 2494668,
+      "pctWithoutInsuranceCoverage": 5.2,
+      "pctWithInsuranceCoverage": 94.8,
+      "medianHouseholdIncome": 79853,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 12
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 12
+      },
+      "opo": "WIUW",
+      "opoName": "Versiti Blood Health, Inc. (WI)",
+      "centerCode": "WICH"
+    },
+    "WISE": {
+      "countyCount": 12,
+      "countiesWithAcsData": 12,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2516175,
+      "insuranceUniversePopulation": 2494668,
+      "pctWithoutInsuranceCoverage": 5.2,
+      "pctWithInsuranceCoverage": 94.8,
+      "medianHouseholdIncome": 79853,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 12
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 12
+      },
+      "opo": "WIUW",
+      "opoName": "Versiti Blood Health, Inc. (WI)",
+      "centerCode": "WISE"
+    },
+    "WISL": {
+      "countyCount": 12,
+      "countiesWithAcsData": 12,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 2516175,
+      "insuranceUniversePopulation": 2494668,
+      "pctWithoutInsuranceCoverage": 5.2,
+      "pctWithInsuranceCoverage": 94.8,
+      "medianHouseholdIncome": 79853,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 12
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 7.3,
+        "countiesCovered": 12,
+        "countiesInServiceArea": 12
+      },
+      "opo": "WIUW",
+      "opoName": "Versiti Blood Health, Inc. (WI)",
+      "centerCode": "WISL"
+    },
+    "WIUW": {
+      "countyCount": 66,
+      "countiesWithAcsData": 66,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 3854539,
+      "insuranceUniversePopulation": 3805908,
+      "pctWithoutInsuranceCoverage": 5.3,
+      "pctWithInsuranceCoverage": 94.7,
+      "medianHouseholdIncome": 75726,
+      "placesAccess2": {
+        "pctUninsuredAdults": 7.8,
+        "countiesCovered": 66,
+        "countiesInServiceArea": 66
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 6.6,
+        "countiesCovered": 66,
+        "countiesInServiceArea": 66
+      },
+      "opo": "WIDN",
+      "opoName": "UW Health Organ and Tissue Donation (WI)",
+      "centerCode": "WIUW"
+    },
+    "WVCA": {
+      "countyCount": 82,
+      "countiesWithAcsData": 82,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5469965,
+      "insuranceUniversePopulation": 5373652,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 67690,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.9,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "opo": "PATF",
+      "opoName": "Center for Organ Recovery and Education (PA)",
+      "centerCode": "WVCA"
+    },
+    "WVWU": {
+      "countyCount": 82,
+      "countiesWithAcsData": 82,
+      "countiesWithoutAcsData": 0,
+      "totalPopulation": 5469965,
+      "insuranceUniversePopulation": 5373652,
+      "pctWithoutInsuranceCoverage": 4.9,
+      "pctWithInsuranceCoverage": 95.1,
+      "medianHouseholdIncome": 67690,
+      "placesAccess2": {
+        "pctUninsuredAdults": 8.5,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "placesLacktrpt": {
+        "pctLackingTransportation": 8.9,
+        "countiesCovered": 51,
+        "countiesInServiceArea": 82
+      },
+      "opo": "PATF",
+      "opoName": "Center for Organ Recovery and Education (PA)",
+      "centerCode": "WVWU"
+    }
+  }
+}

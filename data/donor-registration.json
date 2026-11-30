@@ -3,7 +3,9 @@
     "fetchedAt": "2026-03-20T00:00:00Z",
     "source": "Donate Life America 2019 Annual Report (2018 data)",
     "vintage": 2018,
-    "notes": "DDR = % of DMV applicants who say 'Yes' to donation. For states where DDR is NA, EDDR (Eligible Designated Donor Rate) is used as proxy for stateRegistrationRates."
+    "notes": "DDR = % of DMV applicants who say 'Yes' to donation. For states where DDR is NA, EDDR (Eligible Designated Donor Rate) is used as proxy for stateRegistrationRates.",
+    "score_use": "context_only",
+    "score_use_note": "Removed from the composite score 2026-11-30 (F-08/L-089): backend/services/scoring.py _donor_availability no longer applies the registration term; remaining components renormalized by 0.61. This file is a labeled context layer only."
   },
   "stateRegistrationRates": {
     "Alabama": 35,
