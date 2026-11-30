@@ -37,7 +37,7 @@ _sx_spec.loader.exec_module(sx)
 ORGAN_CODES = {"kidney": "KI", "liver": "LI", "heart": "HR", "lung": "LU",
                "pancreas": "PA", "intestine": "IN"}
 
-# Subset prefixes present in Table B11 (2511): OVERALL always; the others
+# Subset prefixes present in Table B11 (2605): OVERALL always; the others
 # where published for the organ
 SUBSETS = {"oar": "OA_OVERALL", "lowrisk_oar": "OA_LOWRISK",
            "hardtoplace_oar": "OA_HARDTOPLACE"}
@@ -126,7 +126,7 @@ def extract_panel() -> dict:
 
 def main():
     result = {"_meta": {
-        "source": "SRTR PSR Table B11 (offer acceptance), release 2511",
+        "source": "SRTR PSR Table B11 (offer acceptance), release 2605",
         "method": "OARR = risk-adjusted acceptances/expected (SRTR Bayesian "
                   "model) with 95% credible bounds; OVERALL plus LOWRISK/"
                   "HARDTOPLACE subsets where published. #320: the observed "
@@ -135,7 +135,7 @@ def main():
     }}
     total = 0
     for organ, code in ORGAN_CODES.items():
-        path = RAW / f"csrs_final_tables_2511_{code}.xls"
+        path = RAW / f"csrs_final_tables_2605_{code}.xls"
         if not path.exists():
             print(f"  {organ}: raw file missing — skipped")
             continue

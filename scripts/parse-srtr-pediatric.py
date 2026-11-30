@@ -247,7 +247,7 @@ def fit_exposure_calibration(organ: str, code: str) -> dict | None:
     from scipy.stats import spearmanr
     from services.data_loader import get_data
 
-    path = RAW / f"csrs_final_tables_2511_{code}.xls"
+    path = RAW / f"csrs_final_tables_2605_{code}.xls"
     if not path.exists():
         return None
     wb = xlrd.open_workbook(str(path))
@@ -288,7 +288,7 @@ def main():
     load_all()
     result = {"_meta": {
         "source": "SRTR PSR pediatric tables (B4-B5 Peds, B6 sfl_p0_*, "
-                  "GSR_P0_/PSR_P0_ survival), release 2511",
+                  "GSR_P0_/PSR_P0_ survival), release 2605",
         "script": "scripts/parse-srtr-pediatric.py",
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "method": "Per-center pediatric (age <18) transplant/death rates with "
@@ -303,7 +303,7 @@ def main():
     }}
     total = 0
     for organ, code in ORGAN_CODES.items():
-        path = RAW / f"csrs_final_tables_2511_{code}.xls"
+        path = RAW / f"csrs_final_tables_2605_{code}.xls"
         if not path.exists():
             print(f"  {organ}: raw file missing — skipped")
             continue

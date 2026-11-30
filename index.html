@@ -27,9 +27,10 @@
                     <div class="pull-stack">
 
                     <div class="pull-card">
-                        <div class="hero-pull-eyebrow">A real patient story</div>
-                        <p class="hero-pull-story">A kidney patient listed in Phoenix waits a median of <em>4 months.</em> The same patient listed in Boston waits <em>3 years.</em></p>
+                        <div class="hero-pull-eyebrow">A model estimate</div>
+                        <p class="hero-pull-story">A kidney patient listed in Phoenix waits a median of <em>about 8 months.</em> The same patient listed in Boston waits <em>nearly 7 years.</em></p>
                         <p class="hero-pull-caption">Both patients are on the same national waitlist, governed by the same federal rules. The difference is which transplant program they chose.</p>
+                        <p class="hero-pull-caption" style="font-size:0.72rem;opacity:0.75;">Model estimate from this site's simulator, based on the SRTR PSR July 2026 release (2605): national kidney median 27 months, adjusted by each center's wait factor. Individual waits vary.</p>
                     </div>
 
                     <div class="pull-card">
@@ -46,7 +47,7 @@
 
                     <div class="pull-card">
                         <div class="hero-pull-eyebrow">The stakes</div>
-                        <p class="hero-pull-story">Over <em>20 people die</em> every day waiting for a transplant. Many had options they never knew about.</p>
+                        <p class="hero-pull-story">About <em>17 people die</em> each day waiting for a transplant (OPTN). Many had options they never knew about.</p>
                         <p class="hero-pull-caption">Data transparency changes outcomes. This project is built on that belief.</p>
                     </div>
 
@@ -169,7 +170,7 @@
                 <!-- Step 7: The composite score -->
                 <div class="narr-step" data-step="6">
                     <div class="step-number">The Composite</div>
-                    <h2>50+ variables. 8 weighted categories. One score.</h2>
+                    <h2>40+ data points. 8 weighted categories. One score.</h2>
                     <p>transplant.today synthesizes all of these layers into a composite suitability score for each center and organ type. The score draws on medical compatibility, wait-time probability, donor supply quality, hospital outcomes (<a href="https://www.srtr.org" target="_blank" rel="noopener"><strong>SRTR</strong></a>), logistical access, chronic disease burden (<a href="https://www.cdc.gov/places" target="_blank" rel="noopener"><strong>CDC PLACES</strong></a>), air quality (<a href="https://aqs.epa.gov" target="_blank" rel="noopener"><strong>EPA AQS</strong></a>), and regional price levels (<a href="https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area" target="_blank" rel="noopener"><strong>BEA</strong></a>).</p>
                     <p>The weights are yours to set. The simulator ships with one default weighting for every patient, and a panel that lets you change it — because which categories matter is a judgement about your own priorities, not something the data settles. It is also the single largest source of uncertainty in the ranking: under defensible alternative weightings the top-ranked center changes in 13 of 16 comparisons. Larger, brighter markers on this map indicate higher composite scores for a default kidney profile.</p>
                     <div class="highlight">This is the kind of multi-factor analysis that well-resourced patients pay transplant consultants thousands of dollars to perform. We made it free and <a href="https://github.com/rivirside/TransPlan" target="_blank" rel="noopener">open source</a>.</div>
@@ -267,7 +268,7 @@
                             <span class="acc-icon" aria-hidden="true"></span>
                         </button>
                         <div class="acc-body" hidden>
-                            <p>8 scoring categories and 50+ variables per center, adjusted for your organ type, blood type, and patient profile. Categories include wait time, transplant rate, survival outcomes, volume, and equity — each weighted by evidence of patient impact.</p>
+                            <p>8 scoring categories and 40+ data points per center, adjusted for your organ type, blood type, and patient profile. Categories include wait time, transplant rate, survival outcomes, volume, and equity — each weighted by evidence of patient impact.</p>
                             <a href="docs-site/build/theory/scoring-methodology" class="acc-link" target="_blank" rel="noopener">Read methodology →</a>
                         </div>
                     </div>
@@ -316,7 +317,7 @@
                             <span class="acc-icon" aria-hidden="true"></span>
                         </button>
                         <div class="acc-body" hidden>
-                            <p>Every organ has distinct supply dynamics, ischemia windows, and allocation rules. Hearts survive 4 to 6 hours outside the body; kidneys, up to 36. We parameterize what the published data supports, separately for kidney, liver, heart, lung, pancreas and intestine: wait-time distributions, competing-risk hazards, blood-type and clinical multipliers (MELD, LAS, cPRA), and per-center adjustments. Donor-type mix and cold-ischemia effects are <em>not</em> in the baseline model — DCD utilisation appears only as a <a href="scenarios.html">policy scenario</a> you can run against it.</p>
+                            <p>Every organ has distinct supply dynamics, ischemia windows, and allocation rules. Hearts survive 4 to 6 hours outside the body; kidneys, up to 36. We parameterize what the published data supports, separately for kidney, liver, heart, lung, pancreas and intestine: wait-time distributions, competing-risk hazards, blood-type and clinical multipliers (MELD, cPRA, and CAS for lung; the model's lung tables remain on the legacy LAS-era scale, a documented limitation), and per-center adjustments. Donor-type mix and cold-ischemia effects are <em>not</em> in the baseline model — DCD utilisation appears only as a <a href="scenarios.html">policy scenario</a> you can run against it.</p>
                             <a href="docs-site/build/architecture/overview" class="acc-link" target="_blank" rel="noopener">Read methodology →</a>
                         </div>
                     </div>

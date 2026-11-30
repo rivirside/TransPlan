@@ -1378,8 +1378,11 @@
       zoomControl: true
     }).setView([39.5, -98.5], 4);
 
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: 'OpenStreetMap, CARTO',
+    // F-02: OpenStreetMap tiles, the same tile URL used by
+    // explorer/spatial-analysis.js. The previous keyless CARTO endpoint
+    // now serves "API KEY REQUIRED" watermarked tiles.
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: 'OpenStreetMap',
       maxZoom: 18
     }).addTo(map);
 

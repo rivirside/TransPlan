@@ -16,7 +16,7 @@ Monte Carlo simulation captures the full distribution by sampling from calibrate
 
 ## Algorithm Overview
 
-For each city, the engine first samples a wait time from a log-normal distribution parameterized by SRTR data for that city, organ, and blood type. It then applies clinical multipliers based on cPRA, MELD, or LAS. Next, a competing risks check determines whether the patient receives a transplant, dies, or is delisted at each time step. The outcome (transplant, mortality, delisting, or still waiting) is recorded at the 6, 12, 24, and 36 month horizons. This entire process repeats 1,000 times to build the outcome distribution.
+For each city, the engine first samples a wait time from a log-normal distribution parameterized by SRTR data for that city, organ, and blood type. It then applies clinical multipliers based on cPRA, MELD, or CAS (lung; CAS has been the lung allocation score since March 2023 and is mapped onto the model's legacy LAS-era tables). Next, a competing risks check determines whether the patient receives a transplant, dies, or is delisted at each time step. The outcome (transplant, mortality, delisting, or still waiting) is recorded at the 6, 12, 24, and 36 month horizons. This entire process repeats 1,000 times to build the outcome distribution.
 
 ### Performance
 
@@ -48,7 +48,7 @@ The **clinical multiplier** adjusts for the patient's organ-specific clinical sc
 |-------|-------|---------------------|-----------|
 | cPRA (kidney) | 0 to 100% | > 1.0 at high values | Highly sensitized patients need a rare antigen-negative donor, making each match attempt less likely to succeed |
 | MELD (liver) | 6 to 40 | < 1.0 at high values | High MELD patients receive allocation priority; the sickest patients are offered organs first |
-| LAS (lung) | 0 to 100 | < 1.0 at high values | High LAS patients receive allocation priority by the same urgency-based logic |
+| CAS (lung) | 0 to 100 | < 1.0 at high values | High CAS patients receive allocation priority by the same urgency-based logic. CAS replaced LAS in March 2023; the multiplier table itself is still parameterized on the legacy LAS-era scale |
 
 A cPRA of 80% produces a multiplier of roughly 1.5x to 3.0x, meaning the adjusted wait is 50% to 200% longer than baseline. A MELD of 35 or higher produces a multiplier around 0.3x, reflecting emergency-level allocation priority.
 
@@ -83,7 +83,7 @@ Cities with steeper CDFs offer faster access for this patient profile.
 
 ### Interactive: CDF by Clinical Score Impact
 
-See how clinical multipliers shift the CDF. High cPRA pushes the curve right (longer waits), while high MELD/LAS pulls it left (priority allocation).
+See how clinical multipliers shift the CDF. High cPRA pushes the curve right (longer waits), while high MELD/CAS pulls it left (priority allocation).
 
 <DistributionCurve
   median={27.4}

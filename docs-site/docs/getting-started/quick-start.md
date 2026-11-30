@@ -8,7 +8,7 @@ Get transplant location insights in under a minute.
 
 ## Use the Web App
 
-Open TransPlan at the hosted URL or at `http://localhost:8002` after completing the [local setup](/getting-started/local-setup). Click **Start Simulation** on the landing page to open the simulator. Select your **organ type** (kidney, liver, heart, lung, pancreas, or intestine), then enter your **blood type**, **age**, **sex**, and **urgency level**. If your organ requires a specific clinical score, enter your **cPRA** (0-100%) for kidney, **MELD score** (6-40) for liver, or **LAS** (0-100) for lung. You can optionally select a **Home Center** to compare relocation benefit and enable the **Cause of Death Multiplier** for organ-specific donor availability adjustment. Category weights can also be adjusted in the methodology section. When you are ready, click **Calculate Suitability Scores**.
+Open TransPlan at the hosted URL or at `http://localhost:8002` after completing the [local setup](/getting-started/local-setup). Click **Start Simulation** on the landing page to open the simulator. Select your **organ type** (kidney, liver, heart, lung, pancreas, or intestine), then enter your **blood type**, **age**, **sex**, and **urgency level**. If your organ requires a specific clinical score, enter your **cPRA** (0-100%) for kidney, **MELD score** (6-40) for liver, or **CAS** (Composite Allocation Score) for lung. Lung allocation has used CAS since March 2023; LAS is the retired pre-2023 score and is accepted only as a legacy input. You can optionally select a **Home Center** to compare relocation benefit and enable the **Cause of Death Multiplier** for organ-specific donor availability adjustment. Category weights can also be adjusted in the methodology section. When you are ready, click **Calculate Suitability Scores**.
 
 ## Reading the Results
 
@@ -20,11 +20,11 @@ Cities are ranked by a composite score (0-100) across 8 categories. Each card sh
 
 ### Tab 2: Simulation Probabilities
 
-If the backend is running, cities are ranked by estimated 24-month transplant probability. Each result shows **P(transplant 24mo)** as the primary ranking metric, the **median wait** in months estimated across 1,000 Monte Carlo iterations, and a **95% CI** from those iterations. A **competing risks** stacked bar breaks down transplant, mortality, delisting, and still waiting, while a **CDF curve** shows cumulative probability over time. A sensitivity analysis tornado chart shows which input parameters most affect outcomes.
+With the backend available (the hosted site, or a local backend), cities are ranked by estimated 24-month transplant probability. Each result shows **P(transplant 24mo)** as the primary ranking metric, the **median wait** in months estimated across 1,000 Monte Carlo iterations, and a **95% CI** from those iterations. A **competing risks** stacked bar breaks down transplant, mortality, delisting, and still waiting, while a **CDF curve** shows cumulative probability over time. A sensitivity analysis tornado chart shows which input parameters most affect outcomes.
 
 ### Tab 3: Equity Analysis
 
-If the backend is running, this tab displays demographic fairness analysis across a 48-profile matrix (8 blood types x 3 age brackets x 2 sexes). Charts show blood type disparity, age bracket disparity, and a Gini coefficient ranking of cities by outcome equality.
+With the backend available (the hosted site, or a local backend), this tab displays demographic fairness analysis across a 48-profile matrix (8 blood types x 3 age brackets x 2 sexes). Charts show blood type disparity, age bracket disparity, and a Gini coefficient ranking of cities by outcome equality.
 
 :::info Graceful Degradation
 If the backend is unavailable, only Tab 1 (location scores) will be shown. The app displays a yellow banner in this case.

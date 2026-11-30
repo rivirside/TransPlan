@@ -1,4 +1,10 @@
 {
+  "crons": [
+    {
+      "path": "/cron/check-srtr",
+      "schedule": "0 12 * * 1"
+    }
+  ],
   "framework": null,
   "outputDirectory": ".",
   "buildCommand": "cd docs-site && npm install && npm run build && rm -rf node_modules && cd .. && rm -rf node_modules",
@@ -81,6 +87,10 @@
     },
     {
       "source": "/health",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/cron/check-srtr",
       "destination": "/api/index"
     },
     {

@@ -28,7 +28,7 @@
                     'Complete transplant center evaluation (blood work, imaging, consultations)',
                     'Meet with transplant surgeon, nephrologist/hepatologist, and coordinator',
                     'Complete psychosocial evaluation',
-                    'Discuss organ-specific scoring (cPRA, MELD, LAS) with your team',
+                    'Discuss organ-specific scoring (cPRA, MELD, CAS for lung) with your team',
                     'Understand the waitlist process and expected timeline',
                     'Get officially listed on the UNOS waitlist',
                     'Consider multiple listing at a second center',

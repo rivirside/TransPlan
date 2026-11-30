@@ -64,6 +64,8 @@ class TransPlanData:
     cbsa_centroids: dict = field(default_factory=dict)
     # Offer acceptance ratios (SRTR Table B11, #320) + official tier ratings
     offer_acceptance: dict = field(default_factory=dict)
+    # Offer acceptance by donor subgroup (SRTR Table B11 strata, N-04)
+    offer_acceptance_subgroups: dict = field(default_factory=dict)
     pediatric: dict = field(default_factory=dict)
     waitlist_composition: dict = field(default_factory=dict)
     srtr_tiers: dict = field(default_factory=dict)
@@ -239,6 +241,7 @@ def load_all() -> TransPlanData:
     data.donor_registration = _load_json(DATA_DIR / "donor-registration.json",  "donor_registration", data)
     data.health_demographics= _load_json(DATA_DIR / "health-demographics.json", "health_demographics",data)
     data.offer_acceptance   = _load_json(DATA_DIR / "offer-acceptance-centers.json", "offer_acceptance", data)
+    data.offer_acceptance_subgroups = _load_json(DATA_DIR / "offer-acceptance-subgroups.json", "offer_acceptance_subgroups", data)
     data.pediatric          = _load_json(DATA_DIR / "pediatric-centers.json", "pediatric",        data)
     data.waitlist_composition = _load_json(DATA_DIR / "waitlist-composition.json", "waitlist_composition", data)
     data.srtr_tiers         = _load_json(DATA_DIR / "srtr-tiers-centers.json",  "srtr_tiers",         data)

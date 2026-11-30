@@ -427,6 +427,20 @@
 
                 <div id="eq-continue-buttons" style="margin-top:1rem"></div>
             </div>
+
+            <!-- Service-area population composition (N-07) -->
+            <div class="eq-card" id="serviceAreaCard" style="margin-top:1.5rem">
+                <h2 style="margin-top:0">Service-area population composition</h2>
+                <p class="eq-note" style="margin-top:0.25rem">
+                    Service-area population composition from Census ACS and CDC PLACES.
+                    This describes the population living in the center's service area,
+                    not transplant patient outcomes.
+                </p>
+                <label for="serviceAreaCenter">Transplant center</label>
+                <select id="serviceAreaCenter" name="serviceAreaCenter" style="display:block; margin:0.4rem 0 1rem; max-width:100%"></select>
+                <div id="serviceAreaStats"></div>
+                <p class="eq-note" id="serviceAreaNote">Loading service-area profiles...</p>
+            </div>
         </div>
     </div>
 

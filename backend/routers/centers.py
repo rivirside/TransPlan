@@ -153,6 +153,29 @@ def get_center_detail(
         if organ != "_meta" and isinstance(block, dict)
         and code_key in block.get("centers", {})
     }
+    # Offer acceptance by donor subgroup (N-04): per organ this center
+    # runs, the Table B11 strata definitions and national ratios, plus the
+    # center's own per-stratum ratios when SRTR reports them. A program
+    # SRTR does not report gets status "not_reported" (or "not_published"
+    # when the organ has no Table B11 at all) and NEVER a national value
+    # substituted as its own (the F-12 rule).
+    subgroups_all = getattr(data, "offer_acceptance_subgroups", {}) or {}
+    offer_acceptance_subgroups = {}
+    for organ in center.get("organs", []):
+        block = subgroups_all.get(organ)
+        if not isinstance(block, dict):
+            offer_acceptance_subgroups[organ] = {"status": "not_published"}
+            continue
+        entry = {
+            "strata": block.get("strata", {}),
+            "national": block.get("national", {}),
+        }
+        center_rec = block.get("centers", {}).get(code_key)
+        if center_rec:
+            entry["center"] = center_rec
+        else:
+            entry["status"] = "not_reported"
+        offer_acceptance_subgroups[organ] = entry
     srtr_tiers = {
         organ: block[code_key]
         for organ, block in data.srtr_tiers.items()
@@ -205,6 +228,7 @@ def get_center_detail(
         "competing_risks": risk_factors,
         "outcomes": outcomes,
         "offer_acceptance": offer_acceptance,
+        "offer_acceptance_subgroups": offer_acceptance_subgroups,
         "srtr_tiers": srtr_tiers,
         "nearby_centers": nearby[:20],  # cap at 20 nearest
         "srtr_url": f"https://www.srtr.org/interactive-report?center={code_key}&type=TX1&organ=KI",

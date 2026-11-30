@@ -49,3 +49,52 @@ class TestOarrData:
         from services.provenance import center_data_quality, TAG_ACCEPTANCE
         code = next(iter(data.offer_acceptance["kidney"]["centers"]))
         assert TAG_ACCEPTANCE not in center_data_quality("kidney", code)
+
+
+class TestOarrSubgroups:
+    """Donor-subgroup breakdowns from Table B11 (N-04)."""
+
+    def test_subgroups_loaded_with_strata(self, data):
+        sg = data.offer_acceptance_subgroups
+        kidney = sg.get("kidney", {})
+        assert len(kidney.get("centers", {})) > 180
+        # Kidney strata are donor-risk bands, discovered from the sheet.
+        for stratum in ("OVERALL", "LOWRISK", "MEDIUMRISK", "HIGHRISK",
+                        "HARDTOPLACE100", "KDPI_GTE_60"):
+            assert stratum in kidney["strata"]
+            assert stratum in kidney["national"]
+        # Intestine has no Table B11 in the PSR workbooks.
+        assert "intestine" not in sg
+
+    def test_center_detail_carries_subgroups(self, data):
+        from fastapi.testclient import TestClient
+        from main import app
+        code = next(iter(data.offer_acceptance_subgroups["kidney"]["centers"]))
+        body = TestClient(app).get(f"/centers/{code}").json()
+        entry = body["offer_acceptance_subgroups"]["kidney"]
+        expected = data.offer_acceptance_subgroups["kidney"]["centers"][code]
+        assert entry["center"]["OVERALL"]["oar"] == expected["OVERALL"]["oar"]
+        assert entry["strata"]["HIGHRISK"]
+        assert "national" in entry
+
+    def test_not_reported_never_substitutes_national(self, data):
+        from fastapi.testclient import TestClient
+        from main import app
+        client = TestClient(app)
+        reported = set(data.offer_acceptance_subgroups["kidney"]["centers"])
+        missing = [c for c, rec in data.all_centers["centers"].items()
+                   if "kidney" in rec.get("organs", []) and c not in reported]
+        assert missing, "expected at least one unreported kidney program"
+        body = client.get(f"/centers/{missing[0]}").json()
+        entry = body["offer_acceptance_subgroups"]["kidney"]
+        assert entry["status"] == "not_reported"
+        assert "center" not in entry
+
+    def test_intestine_is_not_published(self, data):
+        from fastapi.testclient import TestClient
+        from main import app
+        code = next(c for c, rec in data.all_centers["centers"].items()
+                    if "intestine" in rec.get("organs", []))
+        body = TestClient(app).get(f"/centers/{code}").json()
+        assert body["offer_acceptance_subgroups"]["intestine"]["status"] \
+            == "not_published"

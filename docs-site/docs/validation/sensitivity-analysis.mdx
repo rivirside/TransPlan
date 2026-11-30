@@ -90,6 +90,10 @@ Urgency is the primary driver for heart transplant probability. Status 1A patien
 
 LAS (Lung Allocation Score) dominates lung transplant probability. High LAS indicates high medical urgency and triggers allocation priority. Medical urgency has a moderate secondary effect.
 
+:::note Legacy score
+LAS is the pre-2023 lung allocation score. Lung allocation has used the Composite Allocation Score (CAS) since March 2023; this analysis was run on the model's LAS-era lung parameterization, which is the scale the model's lung tables still use, with CAS mapped onto it.
+:::
+
 <TornadoChart
   data={[
     {

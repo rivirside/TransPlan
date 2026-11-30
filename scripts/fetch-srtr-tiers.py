@@ -68,7 +68,7 @@ def extract(path: Path) -> dict:
 
 def main():
     result = {"_meta": {
-        "source": "SRTR PSR 'Tiers' sheet, release 2511",
+        "source": "SRTR PSR 'Tiers' sheet, release 2605",
         "method": "SRTR's official 5-tier ratings (1-5, 5 best): 1-year graft "
                   "survival, deceased-donor transplant rate ('faster'), and "
                   "waitlist survival — adult and pediatric. External published "
@@ -80,7 +80,7 @@ def main():
     }}
     total = 0
     for organ, code in ORGAN_CODES.items():
-        path = RAW / f"csrs_final_tables_2511_{code}.xls"
+        path = RAW / f"csrs_final_tables_2605_{code}.xls"
         if not path.exists():
             continue
         block = extract(path)

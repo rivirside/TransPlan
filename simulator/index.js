@@ -180,12 +180,38 @@
 
   // ── UI state helpers ────────────────────────────────────────────────────────
 
+  // F-03: loading state carries elapsed time. A cold first run can take
+  // tens of seconds; a spinner with no clock reads as a hang and users
+  // abandon (or re-click) before the result lands.
+  var _loadingStart = null;
+  var _loadingTimer = null;
+  var _loadingMessage = '';
+
+  function _renderLoadingText() {
+    var txt = document.getElementById('sim-spinner-text');
+    if (!txt || _loadingStart === null) return;
+    var secs = Math.floor((Date.now() - _loadingStart) / 1000);
+    txt.textContent = secs >= 3
+      ? _loadingMessage + ' (' + secs + 's)'
+      : _loadingMessage;
+  }
+
   function setLoading(loading, message) {
     var spinner = document.getElementById('sim-spinner');
-    var txt = document.getElementById('sim-spinner-text');
     if (!spinner) return;
-    spinner.style.display = loading ? 'flex' : 'none';
-    if (txt && message) txt.textContent = message;
+    if (loading) {
+      if (message) _loadingMessage = message;
+      if (_loadingStart === null) {
+        _loadingStart = Date.now();
+        _loadingTimer = setInterval(_renderLoadingText, 500);
+      }
+      spinner.style.display = 'flex';
+      _renderLoadingText();
+    } else {
+      spinner.style.display = 'none';
+      _loadingStart = null;
+      if (_loadingTimer) { clearInterval(_loadingTimer); _loadingTimer = null; }
+    }
   }
 
   function showResults() {
@@ -467,7 +493,7 @@
 
       var result = await window.SimResults.runScoring(formData);
       if (!result) {
-        showError('Could not reach the API server. Is the backend running?');
+        showError('We could not reach the simulator. Check your connection and try again.');
         return;
       }
 
@@ -501,7 +527,7 @@
         setLoading(true, 'Scoring centers...');
         var scoreResult = await window.SimResults.runScoring(formData);
         if (!scoreResult) {
-          showError('Could not reach the API server. Is the backend running?');
+          showError('We could not reach the simulator. Check your connection and try again.');
           return;
         }
       }
@@ -520,7 +546,7 @@
 
       var result = await window.SimResults.runSimulation(formData, inferenceMode, advancedParams);
       if (!result) {
-        showError('Simulation failed. Check that the backend is running.');
+        showError('We could not reach the simulator. Check your connection and try again.');
         return;
       }
 
@@ -540,6 +566,19 @@
         renderMultiListingNote(null);
       }
 
+      // F-03 / #470: a failed uncertainty disclosure must be visible. A
+      // null weight-range or rank-stability response used to leave a
+      // clean table that read as a stable ranking.
+      if (window.SimResultsTable.clearStabilityUnavailable) {
+        window.SimResultsTable.clearStabilityUnavailable();
+      }
+      var markStabilityUnavailable = function (label) {
+        if (window.SimResultsTable.setStabilityUnavailable) {
+          window.SimResultsTable.setStabilityUnavailable(label);
+          refreshTable(true);
+        }
+      };
+
       // #386/L-082: annotate ranks with the span across the app's own weight
       // presets. Background for the same reason as the bootstrap intervals
       // below — it costs four extra scoring passes and the table should not
@@ -547,7 +586,7 @@
       if (window.TransPlanAPI.weightRange && window.SimResultsTable.setWeightRanges) {
         window.TransPlanAPI.weightRange(formData)
           .then(function (wr) {
-            if (!wr || !wr.centers) return;
+            if (!wr || !wr.centers) { markStabilityUnavailable('rank ranges across scoring weights'); return; }
             var byCode = {};
             wr.centers.forEach(function (c) {
               byCode[c.center_code] = { rank_min: c.rank_min, rank_max: c.rank_max };
@@ -555,7 +594,10 @@
             window.SimResultsTable.setWeightRanges(byCode);
             refreshTable(false);
           })
-          .catch(function (e) { console.warn('weight-range failed:', e.message); });
+          .catch(function (e) {
+            console.warn('weight-range failed:', e.message);
+            markStabilityUnavailable('rank ranges across scoring weights');
+          });
       }
 
       // #313/#322: annotate ranks with bootstrap intervals (background —
@@ -569,7 +611,7 @@
         var nBoot = (window.SimTierPanel && SimTierPanel.getMax('rank_stability_boot')) || 300;
         window.TransPlanAPI.rankStability(formData, nBoot, window.SimResults.getLastSeed())
           .then(function (rs) {
-            if (!rs || !rs.centers) return;
+            if (!rs || !rs.centers) { markStabilityUnavailable('bootstrap rank intervals'); return; }
             var byCode = {};
             rs.centers.forEach(function (c) {
               byCode[c.center_code] = { rank_lo: c.rank_lo, rank_hi: c.rank_hi };
@@ -580,6 +622,10 @@
                               formData.centerCodes.length > 0;
             window.SimResultsTable.setRankIntervals(byCode, { national: shortlisted });
             refreshTable(true);
+          })
+          .catch(function (e) {
+            console.warn('rank-stability failed:', e.message);
+            markStabilityUnavailable('bootstrap rank intervals');
           });
       }
       refreshMap();
@@ -600,6 +646,16 @@
           }
         };
       }
+
+      // N-05 (#325): personal report, built from this run's in-memory
+      // results and printed (Save as PDF) by simulator/report.js.
+      var reportBtn = document.getElementById('sim-report-btn');
+      if (reportBtn) {
+        reportBtn.style.display = '';
+        reportBtn.onclick = function () {
+          if (window.SimReport) window.SimReport.openReport();
+        };
+      }
     } catch (e) {
       showError('Simulation failed: ' + e.message);
     } finally {
@@ -609,8 +665,52 @@
 
   // ── Organ change ────────────────────────────────────────────────────────────
 
+  /**
+   * F-16: urgency options are organ-conditional. Adult heart allocation
+   * uses Status 1-6 (2018 system); the other organs keep the model's
+   * Status 1-4 scale. The submitted value stays the numeric status, which
+   * is what the API schema takes. Options are rebuilt here rather than in
+   * the static markup so the non-heart default (1-4) is unchanged.
+   */
+  function updateUrgencyOptions(organ) {
+    var sel = document.getElementById('urgency');
+    if (!sel) return;
+    var current = sel.value;
+    var options = [{ value: '', label: 'Select\u2026' }];
+    if (organ === 'heart') {
+      options.push(
+        { value: '1', label: 'Critical (Status 1)' },
+        { value: '2', label: 'High Priority (Status 2)' },
+        { value: '3', label: 'Status 3' },
+        { value: '4', label: 'Status 4' },
+        { value: '5', label: 'Status 5' },
+        { value: '6', label: 'Status 6 (least urgent)' }
+      );
+    } else {
+      options.push(
+        { value: '1', label: 'Critical (Status 1)' },
+        { value: '2', label: 'High Priority (Status 2)' },
+        { value: '3', label: 'Active (Status 3)' },
+        { value: '4', label: 'Inactive (Status 4)' }
+      );
+    }
+    while (sel.firstChild) sel.removeChild(sel.firstChild);
+    options.forEach(function (o) {
+      var opt = document.createElement('option');
+      opt.value = o.value;
+      opt.textContent = o.label;
+      sel.appendChild(opt);
+    });
+    // Keep the current selection when it exists on the new scale;
+    // a heart Status 5/6 has no equivalent on the 1-4 scale.
+    var valid = options.some(function (o) { return o.value === current; });
+    sel.value = valid ? current : '';
+  }
+
   function handleOrganChange() {
     var organ = val('organ');
+
+    updateUrgencyOptions(organ);
 
     // Show/hide conditional clinical score fields
     document.querySelectorAll('.conditional-field').forEach(function (el) {

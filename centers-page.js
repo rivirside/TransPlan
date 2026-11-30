@@ -94,9 +94,13 @@
 
   function formatMonths(m) {
     if (m < 1) return Math.round(m * 30) + ' days';
-    if (m < 12) return Math.round(m) + ' mo';
-    var years = Math.floor(m / 12);
-    var months = Math.round(m % 12);
+    // F-18: normalize through total rounded months first. The old
+    // Math.round(m % 12) could yield 12 (35.6 months -> "2 yr 12 mo");
+    // months in the output must always be 0-11.
+    var total = Math.round(m);
+    if (total < 12) return total + ' mo';
+    var years = Math.floor(total / 12);
+    var months = total % 12;
     if (months === 0) return years + ' yr';
     return years + ' yr ' + months + ' mo';
   }
@@ -116,15 +120,13 @@
   }
 
   async function geocodeZip(zip) {
+    // F-01: local resolution only (shared/geo-utils.js + data/zip-centroids.json).
+    // The old fallback fetched an external geocoding API from the browser,
+    // which the site's CSP blocks; it has been removed.
     if (window.TransPlanGeo) {
       return TransPlanGeo.geocodeLocation(zip);
     }
-    var url = 'https://nominatim.openstreetmap.org/search?postalcode=' + encodeURIComponent(zip) + '&country=US&format=json&limit=1';
-    var r = await fetch(url, { headers: { 'User-Agent': 'TransPlan/2.0' } });
-    if (!r.ok) return null;
-    var results = await r.json();
-    if (!results.length) return null;
-    return { lat: parseFloat(results[0].lat), lon: parseFloat(results[0].lon) };
+    return null;
   }
 
   // ══════════════════════════════════════════════════════════
@@ -163,19 +165,50 @@
     findBtn = document.getElementById('find-btn');
     findResults = document.getElementById('find-results');
 
+    // F-01: the markup caps this field at 5 characters (ZIP-only), but the
+    // field is meant to accept "City, State or ZIP". Relax the constraints
+    // here so both modes work without a markup change.
+    findZip.removeAttribute('maxlength');
+    findZip.removeAttribute('pattern');
+    findZip.setAttribute('placeholder', 'City, State or ZIP');
+    findZip.setAttribute('inputmode', 'text');
+
+    var findLookupTimer = null;
     findZip.addEventListener('input', function () {
-      var zip = findZip.value.trim();
-      if (zip.length === 5 && /^\d{5}$/.test(zip)) {
+      var value = findZip.value.trim();
+      clearTimeout(findLookupTimer);
+      if (/^\d{5}$/.test(value)) {
         findLocationStatus.textContent = 'Looking up...';
-        geocodeZip(zip).then(function (coords) {
+        geocodeZip(value).then(function (coords) {
           if (coords) {
             userLat = coords.lat; userLon = coords.lon;
-            findLocationStatus.textContent = 'Location set';
+            findLocationStatus.textContent = coords.approximate
+              ? 'Location set (approximate, from nearest ZIP area)'
+              : 'Location set';
             updateFindBtn();
           } else {
-            findLocationStatus.textContent = 'Zip not found';
+            findLocationStatus.textContent = 'Location lookup unavailable right now';
           }
         }).catch(function () { findLocationStatus.textContent = 'Lookup failed'; });
+      } else if (value.length >= 3 && !/^\d+$/.test(value)) {
+        // City mode: "City, ST" or a city name, resolved locally against
+        // the center directory (debounced; typing is not a lookup yet).
+        findLookupTimer = setTimeout(function () {
+          findLocationStatus.textContent = 'Looking up...';
+          geocodeZip(value).then(function (coords) {
+            if (coords) {
+              userLat = coords.lat; userLon = coords.lon;
+              findLocationStatus.textContent = coords.approximate
+                ? 'Location set: ' + coords.display + ' (approximate)'
+                : 'Location set: ' + coords.display;
+              updateFindBtn();
+            } else {
+              findLocationStatus.textContent = 'Location not recognized. Try a 5-digit ZIP, or a city with a transplant center (for example "Cleveland, OH").';
+            }
+          }).catch(function () { findLocationStatus.textContent = 'Lookup failed'; });
+        }, 300);
+      } else {
+        findLocationStatus.textContent = '';
       }
     });
 
@@ -305,7 +338,7 @@
       var meta = document.createElement('div');
       meta.className = 'result-meta';
       var distSpan = document.createElement('span');
-      distSpan.textContent = Math.round(r.distance) + ' mi';
+      distSpan.textContent = Math.round(r.distance) + ' mi (straight-line)';
       meta.appendChild(distSpan);
       var stateSpan = document.createElement('span');
       stateSpan.textContent = r.center.state || r.center.state_abbr || '';
@@ -389,10 +422,12 @@
           if (coords) {
             userLat = coords.lat; userLon = coords.lon;
             currentSort = 'distance'; browseSort.value = 'distance';
-            browseLocationStatus.textContent = 'Sorted by distance';
+            browseLocationStatus.textContent = coords.approximate
+              ? 'Sorted by distance (approximate location)'
+              : 'Sorted by distance';
             renderBrowseCenters();
           } else {
-            browseLocationStatus.textContent = 'Zip not found';
+            browseLocationStatus.textContent = 'ZIP not recognized';
           }
         }).catch(function () { browseLocationStatus.textContent = 'Lookup failed'; });
       } else if (zip.length === 0) {
@@ -506,7 +541,7 @@
       if (center._distance !== undefined && center._distance !== Infinity) {
         var distEl = document.createElement('div');
         distEl.className = 'center-card-distance';
-        distEl.textContent = Math.round(center._distance) + ' mi away';
+        distEl.textContent = Math.round(center._distance) + ' mi away (straight-line)';
         card.appendChild(distEl);
       }
 

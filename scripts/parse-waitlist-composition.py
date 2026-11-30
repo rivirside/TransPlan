@@ -114,7 +114,7 @@ def shares(counts: dict) -> dict:
 
 
 def extract(organ: str, code: str) -> dict | None:
-    path = RAW_DIR / f"csrs_final_tables_2511_{code}.xls"
+    path = RAW_DIR / f"csrs_final_tables_2605_{code}.xls"
     if not path.exists():
         print(f"  {organ}: {path.name} absent — skipped")
         return None
@@ -158,8 +158,8 @@ def extract(organ: str, code: str) -> dict | None:
 
 def main() -> int:
     result = {"_meta": {
-        "source": "SRTR PSR National Center-Level Summary Data (January 2025 "
-                  "release), Tables B8-B9 national candidate counts",
+        "source": "SRTR PSR National Center-Level Summary Data (release 2605, "
+                  "July 2026), Tables B8-B9 national candidate counts",
         "script": "scripts/parse-waitlist-composition.py",
         "method": "National waitlist composition per organ. Age brackets are "
                   "exact unions of SRTR's published bands (18-34; 35-49 + "

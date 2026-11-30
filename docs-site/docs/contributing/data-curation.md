@@ -5,7 +5,7 @@ sidebar_position: 2
 # Data Curation Guide
 
 :::info Pre-Release
-TransPlan is being developed in the open but the repository is currently private. These instructions are for the development team and invited collaborators. The project will be open-sourced at a future stable release milestone.
+TransPlan is pre-release software, developed in the open. The repository is public under the MIT license: [github.com/rivirside/TransPlan](https://github.com/rivirside/TransPlan). These instructions are for contributors.
 :::
 
 This guide explains how to maintain and update TransPlan's data files.

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transplant.today - Privacy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="dark-mode.js"></script>
+    <style>
+        .privacy-header { text-align: center; padding: 2.5rem 1rem 1rem; }
+        .privacy-header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+        .privacy-header p { color: var(--text-muted, #6b7280); margin-bottom: 2rem; }
+
+        .privacy-body {
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            padding: 0 1rem;
+            color: var(--text-2, #374151);
+            font-size: 0.95rem;
+            line-height: 1.65;
+        }
+        .privacy-body h2 { font-size: 1.15rem; color: var(--text-1, #111); margin: 1.75rem 0 0.5rem; }
+        .privacy-body p { margin: 0 0 0.75rem; }
+        .privacy-body ul { margin: 0.5rem 0 0.75rem; padding-left: 1.5rem; }
+        .privacy-body li { margin-bottom: 0.3rem; }
+        .privacy-body a { color: var(--accent, #6366f1); }
+    </style>
+</head>
+<body>
+    <div id="nav-placeholder"></div>
+
+    <main id="main-content" tabindex="-1">
+        <div class="privacy-header">
+            <h1>Privacy</h1>
+            <p>What transplant.today does and does not do with your information. Last updated: November 30, 2026.</p>
+        </div>
+
+        <div class="privacy-body">
+            <h2>No accounts, no sign-in</h2>
+            <p>transplant.today has no accounts, no sign-in, and no user profiles. We do not ask for your name, email address, or any other identifying information to use any tool on this site.</p>
+
+            <h2>Simulation inputs are not stored</h2>
+            <p>When you run the simulator or another analysis tool, the profile you enter (organ, blood type, age, clinical scores, and similar inputs) is sent to the site's API so the results can be computed. Those inputs are processed to produce your results and are <strong>not stored</strong>, not linked to your identity, and not used to build a profile of you. There is no database of patient inputs to leak, sell, or share.</p>
+
+            <h2>Location stays in your browser</h2>
+            <p>If you use a "Use My Location" feature, your device's geolocation is processed in your browser to find nearby centers. Your coordinates are not sent to our API as part of that feature. (If you type a ZIP code or city instead, that text is handled the same way as other tool inputs: used to compute the answer, not stored.)</p>
+
+            <h2>What is saved on your device</h2>
+            <p>Some tools save your own progress on your own device, in your browser's local storage: for example, the Transplant Checklist remembers which items you have checked, and the site remembers your light/dark mode preference. This data never leaves your device, and you can erase it at any time by clearing your browser's site data.</p>
+
+            <h2>No advertising trackers</h2>
+            <p>This site carries no advertising and uses no advertising trackers. We use privacy-respecting, aggregate analytics (Vercel Analytics) to understand which pages are visited; it does not set advertising cookies and does not track you across other sites.</p>
+
+            <h2>Public data only</h2>
+            <p>Everything transplant.today displays comes from public datasets (SRTR, OPTN, CDC, EPA, BEA, Census, NHTSA, HRSA). The site is an open-source project; you can inspect exactly what the code does with inputs at <a href="https://github.com/rivirside/TransPlan" target="_blank" rel="noopener">github.com/rivirside/TransPlan</a>.</p>
+
+            <h2>Contact</h2>
+            <p>Questions about privacy: <a href="mailto:contact@rivir.social">contact@rivir.social</a>.</p>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="components/site-chrome.js?v=8"></script>
+    <script src="session.js"></script>
+    <!-- Vercel Analytics -->
+    <script src="pages/vercel-analytics-stub.js"></script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

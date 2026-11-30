@@ -69,7 +69,7 @@
     simulator:
       '<h3>Disclaimer</h3>' +
       '<p><strong>This tool is for educational and exploratory purposes only.</strong> transplant.today is not a medical device, does not provide medical advice, and cannot predict individual transplant outcomes.</p>' +
-      '<p><strong>What this tool cannot account for:</strong> HLA typing and crossmatch compatibility, specific disease etiology and comorbidities, your current functional status, individual OPO performance, or your relationship with specific transplant programs. While optional inputs for cPRA, MELD, and LAS adjust scoring, they are rough approximations and do not replace clinical allocation models.</p>' +
+      '<p><strong>What this tool cannot account for:</strong> HLA typing and crossmatch compatibility, specific disease etiology and comorbidities, your current functional status, individual OPO performance, or your relationship with specific transplant programs. While optional inputs for cPRA, MELD, and CAS (lung) adjust scoring, they are rough approximations and do not replace clinical allocation models. LAS, the pre-2023 lung score, is accepted only as a legacy input and mapped onto the CAS scale.</p>' +
       '<p><strong>Scores are relative comparisons</strong> based on publicly available regional statistics. They are not clinical assessments. A city scoring 85/100 does not mean you have an 85% chance of a successful transplant there.</p>' +
       '<p><strong>Some data is estimated or manually curated</strong> and may not reflect current conditions. Wait time estimates are derived from regional averages and may not match your individual circumstances.</p>' +
       '<p><strong>Not clinically validated.</strong> This tool has not undergone clinical validation and should not be used for individual medical decisions. Consult a transplant team for clinical guidance.</p>',
@@ -121,6 +121,7 @@
               '<a href="model-card.html">Model Card</a>' +
               '<a href="docs-site/build/" target="_blank" rel="noopener">Documentation</a>' +
               '<a href="https://github.com/rivirside/TransPlan" target="_blank" rel="noopener">GitHub</a>' +
+              '<a href="privacy.html">Privacy</a>' +
             '</div>' +
             '<div class="footer-col footer-col-legal">' +
               '<div class="footer-col-head">Disclaimer</div>' +
@@ -173,6 +174,26 @@
     var variant = footerPlaceholder.getAttribute('data-footer-variant') || 'default';
     footerPlaceholder.outerHTML = buildFooter(variant);
   }
+
+  // --------------- DROPDOWN MUTUAL EXCLUSION (F-20) ---------------
+  // The CSS opens a dropdown menu on hover OR when its trigger has
+  // aria-expanded="true" (toggled by dark-mode.js, which does not close
+  // the sibling dropdown). Without this, a click-opened menu can stay
+  // open underneath a hovered sibling and the two overlap. Opening or
+  // hovering one dropdown now closes the other.
+  var navDropdowns = document.querySelectorAll('.nav-dropdown');
+  navDropdowns.forEach(function (dd) {
+    function closeOtherDropdowns() {
+      navDropdowns.forEach(function (other) {
+        if (other === dd) return;
+        var t = other.querySelector('.nav-dropdown-trigger');
+        if (t) t.setAttribute('aria-expanded', 'false');
+      });
+    }
+    dd.addEventListener('mouseenter', closeOtherDropdowns);
+    var trigger = dd.querySelector('.nav-dropdown-trigger');
+    if (trigger) trigger.addEventListener('click', closeOtherDropdowns);
+  });
 
   // Dispatch event so dark-mode.js can find .nav-links
   document.dispatchEvent(new Event('nav-ready'));

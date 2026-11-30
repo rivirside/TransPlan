@@ -81,7 +81,7 @@ class TestGetScenario:
     def test_get_existing(self):
         s = get_scenario("kidney_250nm")
         assert s is not None
-        assert s.name == "2021 Kidney 250nm Circles"
+        assert s.name == "KAS250: 2021 Kidney 250nm Circles"
 
     def test_get_nonexistent(self):
         assert get_scenario("nonexistent") is None

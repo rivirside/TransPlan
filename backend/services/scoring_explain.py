@@ -395,15 +395,18 @@ def explain_donor_availability(
     components = []
     notes_parts = []
 
+    # F-08 / L-089 (2026-11-30): the state donor registration rate (2018
+    # Donate Life America vintage, no newer public source) no longer
+    # contributes to this score; it is context only. Component weights
+    # below are the original weights renormalized by 0.61 so the explained
+    # contributions sum to the production score, mirroring scoring.py.
     reg_rates = (data.donor_registration.get("stateRegistrationRates") or {})
-    reg = reg_rates.get(state, 35)
-    reg_score = (reg / 69) * 100
-    components.append(_component(
-        f"State donor registration rate ({state})",
-        reg_score, 0.39,
-        f"data/donor-registration.json: {reg}% (normalized vs national max 69%)",
-        raw_input=reg,
-    ))
+    reg = reg_rates.get(state)
+    if reg is not None:
+        notes_parts.append(
+            f"State donor registration rate ({state}): {reg}% (Donate Life "
+            "America, 2018) — context only, not scored (F-08)."
+        )
 
     state_pop_scores = {
         "New York": 100, "California": 95, "Texas": 88, "Florida": 80,
@@ -422,7 +425,7 @@ def explain_donor_availability(
     pop = state_pop_scores.get(state, 60)
     components.append(_component(
         f"State population factor ({state})",
-        pop, 0.25,
+        pop, 0.25 / 0.61,
         f"Built-in state population proxy" + (" (fallback to national avg 60)" if state not in state_pop_scores else ""),
         raw_input=pop,
     ))
@@ -449,7 +452,7 @@ def explain_donor_availability(
                 f"substituted with the median measured center ({living_score:g})")
     components.append(_component(
         "Living donor program strength",
-        living_score, 0.28,
+        living_score, 0.28 / 0.61,
         living_source,
         raw_input=living_score,
     ))
@@ -457,7 +460,7 @@ def explain_donor_availability(
     trauma = _interpolate("trauma", lat, lon, fallback=65.0)
     components.append(_component(
         "Trauma/donor pool proxy",
-        max(0, min(100, trauma)), 0.08,
+        max(0, min(100, trauma)), 0.08 / 0.61,
         f"Spatial interpolation at ({lat:.3f}, {lon:.3f}) from traffic fatality hotspots (fallback=65 if unavailable)",
         raw_input=round(trauma, 2),
     ))

@@ -17,7 +17,7 @@ and the national baselines (…_U12).
 
 DATA SOURCE (verified 2026-06): SRTR migrated to srtr.hrsa.gov.
   - Current release per-organ xls:
-      https://srtr.hrsa.gov/Archives/PSRdownloads/csrs_tables/csrs_final_tables_2511_<ORG>.xls
+      https://srtr.hrsa.gov/Archives/PSRdownloads/csrs_tables/csrs_final_tables_2605_<ORG>.xls
   - Historical all-organ zip bundles (one per release):
       https://srtr.hrsa.gov/Archives/PSRdownloads/csrs_tables_all/csrs_final_tables_<CODE>all.zip
   Release codes end in 05/11 (+ early 06); there is NO January release.
@@ -54,7 +54,7 @@ REPO_ROOT = Path(__file__).parent.parent
 OUT_PATH = REPO_ROOT / "data" / "srtr-observed-rates.json"
 OUT_HIST_PATH = REPO_ROOT / "data" / "srtr-observed-rates-historical.json"
 
-CURRENT_CODE = "2511"
+CURRENT_CODE = "2605"
 CURRENT_BASE = "https://srtr.hrsa.gov/Archives/PSRdownloads/csrs_tables"
 ARCHIVE_BASE = "https://srtr.hrsa.gov/Archives/PSRdownloads/csrs_tables_all"
 
@@ -87,6 +87,13 @@ def _get(url: str) -> bytes:
 
 
 def current_xls(organ_code: str) -> bytes:
+    # Prefer the locally staged workbook (data/srtr-raw/, staged by
+    # fetch-srtr-excel.py or copied from a verified download) so a refresh
+    # does not silently re-download; fall back to the archive URL.
+    local = (REPO_ROOT / "data" / "srtr-raw" /
+             f"csrs_final_tables_{CURRENT_CODE}_{organ_code}.xls")
+    if local.exists():
+        return local.read_bytes()
     return _get(f"{CURRENT_BASE}/csrs_final_tables_{CURRENT_CODE}_{organ_code}.xls")
 
 

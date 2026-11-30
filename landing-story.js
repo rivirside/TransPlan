@@ -3,27 +3,42 @@
 
   if (!document.getElementById('story-map')) return;
 
-  fetch('data/srtr-all-centers.json')
-    .then(function(r) { return r.json(); })
-    .then(function(data) {
+  // F-05: the story layers encode REAL data. Center locations come from
+  // data/srtr-all-centers.json; wait-time colors come from
+  // data/wait-time-distributions-centers.json (center-level kidney wait
+  // time factors, SRTR PSR National Center-Level Summary Data, January
+  // 2025 release, Table B10). Both files are fetched same-origin.
+  Promise.all([
+    fetch('data/srtr-all-centers.json').then(function(r) { return r.json(); }),
+    fetch('data/wait-time-distributions-centers.json')
+      .then(function(r) { return r.json(); })
+      .catch(function() { return null; })
+  ])
+    .then(function(results) {
+      var data = results[0];
+      var waitData = results[1];
       var centers = Object.values(data.centers || {});
       centers = centers.filter(function(c) { return c.lat && c.lon; });
-      initStory(centers);
+      var factors = (waitData && waitData.center_wait_time_factors) || {};
+      initStory(centers, factors);
     })
     .catch(function(err) {
       console.warn('landing-story: could not load center data', err);
     });
 
-  function hashCode(str) {
-    var hash = 0;
-    for (var i = 0; i < str.length; i++) {
-      hash = ((hash << 5) - hash) + str.charCodeAt(i);
-      hash |= 0;
-    }
-    return hash;
+  // A center's wait factor for the story map: kidney factor where the
+  // center runs a kidney program, else the mean of its organ factors.
+  // Returns null when the data file has nothing for the center.
+  function waitFactorFor(center, factors) {
+    var f = factors[center.code];
+    if (!f) return null;
+    if (typeof f.kidney === 'number') return f.kidney;
+    var vals = Object.values(f).filter(function(v) { return typeof v === 'number'; });
+    if (!vals.length) return null;
+    return vals.reduce(function(a, b) { return a + b; }, 0) / vals.length;
   }
 
-  function initStory(centers) {
+  function initStory(centers, factors) {
     var map = L.map('story-map', {
       scrollWheelZoom: false,
       zoomControl: true,
@@ -32,8 +47,11 @@
 
     setTimeout(function() { map.invalidateSize(); }, 100);
 
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: 'OpenStreetMap, CARTO',
+    // F-02: OpenStreetMap tiles, the same tile URL used by
+    // explorer/spatial-analysis.js and pages/center.page.js. The previous
+    // keyless CARTO endpoint now serves watermarked tiles.
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: 'OpenStreetMap',
       maxZoom: 18
     }).addTo(map);
 
@@ -52,13 +70,22 @@
       }).addTo(layerNeutral);
     });
 
-    // Layer 1: Problem - green-to-red based on deterministic hash
+    // Layer 1: Problem - green-to-red by REAL kidney wait time factor
+    // (data/wait-time-distributions-centers.json, SRTR PSR release 2605,
+    // July 2026, Table B10; factor is relative to the national median, so a
+    // higher factor means a longer median wait). Normalized across the
+    // factors actually present in the data. This layer previously colored
+    // centers by a hash of the center code, which encoded nothing.
     var layerWait = L.layerGroup();
+    var factorValues = centers
+      .map(function(c) { return waitFactorFor(c, factors); })
+      .filter(function(v) { return v !== null; });
+    var fMin = Math.min.apply(null, factorValues);
+    var fMax = Math.max.apply(null, factorValues);
     centers.forEach(function(c) {
-      var code = c.code || c.name || '';
-      var h = hashCode(code);
-      var wait = Math.abs(h % 100) / 100;
-      // TODO: replace with real wait time data when available
+      var f = waitFactorFor(c, factors);
+      if (f === null) return;
+      var wait = (fMax > fMin) ? (f - fMin) / (fMax - fMin) : 0.5;
       var r = Math.round(45 + wait * 190);
       var g = Math.round(158 - wait * 130);
       L.circleMarker([c.lat, c.lon], {
@@ -101,13 +128,13 @@
       }).addTo(layerTraffic);
     });
 
-    // Layer 3: Donor Type - two-color dots per center (brain death + cardiac death, deterministic sizes)
+    // Layer 3: Donor Type - two-color dots per center (brain death + cardiac death).
+    // Uniform sizes: no per-center donor-type data is loaded on this page,
+    // and the previous hash-derived sizes encoded nothing.
     var layerDonorType = L.layerGroup();
     centers.forEach(function(c) {
-      var code = c.code || c.name || '';
-      var h = Math.abs(hashCode(code));
-      var brainSize = 3 + (h % 60) / 10;
-      var cardiacSize = 2 + ((h >> 8) % 40) / 10;
+      var brainSize = 6;
+      var cardiacSize = 4;
       L.circleMarker([c.lat, c.lon], {
         radius: brainSize,
         fillColor: '#d93b3b',
@@ -169,17 +196,17 @@
       }).addTo(layerMethods);
     });
 
-    // Layer 6: Composite - dots sized and colored by deterministic hash-based score
+    // Layer 6: Composite - dots sized by the center's real program count
+    // (number of organ programs in data/srtr-all-centers.json). The
+    // previous hash-based "score" encoded nothing; no composite score is
+    // computed on this page, so size carries program breadth only.
     var layerScore = L.layerGroup();
     centers.forEach(function(c) {
-      var code = c.code || c.name || '';
-      var h = Math.abs(hashCode(code));
-      var score = 0.3 + (h % 70) / 100;
-      var lightness = 38 + score * 24;
+      var programs = (c.organs || []).length;
       L.circleMarker([c.lat, c.lon], {
-        radius: 4 + score * 7,
-        fillColor: 'hsl(24,75%,' + lightness + '%)',
-        color: 'hsl(24,75%,' + lightness + '%)',
+        radius: 3 + programs * 1.5,
+        fillColor: 'hsl(24,75%,50%)',
+        color: 'hsl(24,75%,50%)',
         weight: 1,
         opacity: 0.85,
         fillOpacity: 0.7

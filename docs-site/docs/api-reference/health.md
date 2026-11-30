@@ -52,5 +52,5 @@ The `session.js` frontend module polls `/health` for two purposes. First, it det
 ## Example
 
 ```bash
-curl http://localhost:8002/health
+curl https://www.transplant.today/health
 ```

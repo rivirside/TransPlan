@@ -211,6 +211,34 @@
             color: var(--accent, #6366f1); text-decoration: none; font-size: 0.85rem;
         }
         .est-result-actions a:hover { border-color: var(--accent); }
+
+        /* ══════════════════════════════════════════
+           RELEASE DIFF (N-01)
+           ══════════════════════════════════════════ */
+        .release-diff { max-width: 900px; margin: 0 auto 3rem; padding: 0 1rem; }
+        .release-diff-card {
+            background: var(--surface, #fff); border: 1px solid var(--border, #e5e7eb);
+            border-radius: 8px; padding: 1.5rem;
+        }
+        .release-diff-card h2 { font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--text-1, #111); }
+        .release-diff-intro { font-size: 0.88rem; color: var(--text-2, #4a4f65); line-height: 1.55; margin-bottom: 1rem; }
+        .release-diff-stats { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+        .release-diff-stat .val { font-size: 1.3rem; font-weight: 700; color: var(--text-1, #111); display: block; }
+        .release-diff-stat .lbl { font-size: 0.78rem; color: var(--text-muted, #6b7280); }
+        .release-diff-card h3 { font-size: 0.95rem; margin: 1rem 0 0.4rem; color: var(--text-1, #111); }
+        .release-diff-card ul { margin: 0 0 0.5rem 1.1rem; padding: 0; font-size: 0.88rem; color: var(--text-2, #4a4f65); line-height: 1.55; }
+        .release-diff-card table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+        .release-diff-card th, .release-diff-card td {
+            text-align: left; padding: 0.45rem 0.6rem;
+            border-bottom: 1px solid var(--border-light, #f3f4f6);
+            color: var(--text-2, #4a4f65);
+        }
+        .release-diff-card th {
+            font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em;
+            color: var(--text-muted, #6b7280);
+        }
+        .release-diff-card a { color: var(--accent, #6366f1); text-decoration: none; }
+        .release-diff-card a:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
@@ -237,7 +265,7 @@
                 <div class="form-group">
                     <label for="find-zip">Your Location</label>
                     <div class="location-row">
-                        <input type="text" id="find-zip" placeholder="Zip code" maxlength="5" pattern="[0-9]{5}" inputmode="numeric">
+                        <input type="text" id="find-zip" placeholder="City, State or ZIP" aria-label="Find centers by city, state or ZIP code">
                         <button type="button" id="find-locate-btn">&#x1F4CD; Use My Location</button>
                         <span class="location-status" id="find-location-status"></span>
                     </div>
@@ -339,6 +367,18 @@
 
             <div id="est-result" style="display: none; padding: 0 1rem;"></div>
         </div>
+
+        <!-- ══════════════════════════════════════════════════════════
+             WHAT CHANGED IN THE JULY 2026 SRTR RELEASE (N-01)
+             ══════════════════════════════════════════════════════════ -->
+        <section class="release-diff" id="release-diff" aria-label="What changed in the July 2026 SRTR release">
+            <div class="release-diff-card">
+                <h2>What changed in the July 2026 SRTR release</h2>
+                <div id="release-diff-body">
+                    <p class="release-diff-intro">Loading the release comparison...</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <div id="footer-placeholder"></div>
@@ -347,6 +387,7 @@
     <script src="session.js"></script>
     <script src="shared/geo-utils.js"></script>
     <script src="centers-page.js"></script>
+    <script src="centers-release-diff.js"></script>
     <!-- Vercel Analytics -->
     <script src="pages/vercel-analytics-stub.js"></script>
     <script defer src="/_vercel/insights/script.js"></script>

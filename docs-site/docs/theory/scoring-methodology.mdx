@@ -33,7 +33,7 @@ Scores the biological match between patient profile and the donor pool at each c
 
 **Inputs:** `organ`, `blood_type`, `age`, `sex`, `weight_lbs`, `height_inches` (for BMI)
 
-Blood type compatibility is the primary factor. O- scores highest universally while AB+ is most restricted, and a compatibility matrix is applied per organ. Age also affects scoring because pediatric and elderly patients face different wait time patterns relative to the expected donor age distribution. Organ-specific clinical scores (cPRA for kidney, MELD for liver, LAS for lung) directly influence the compatibility assessment. BMI is also considered because extreme values can disqualify candidates at some centers.
+Blood type compatibility is the primary factor. O- scores highest universally while AB+ is most restricted, and a compatibility matrix is applied per organ. Age also affects scoring because pediatric and elderly patients face different wait time patterns relative to the expected donor age distribution. Organ-specific clinical scores (cPRA for kidney, MELD for liver, CAS for lung) directly influence the compatibility assessment. Lung allocation has used the Composite Allocation Score (CAS) since March 2023; CAS replaced the Lung Allocation Score (LAS), and the model's lung tables remain on the legacy LAS-era scale, with CAS mapped onto it. BMI is also considered because extreme values can disqualify candidates at some centers.
 
 ### 2. Wait Time & Competition (20%)
 

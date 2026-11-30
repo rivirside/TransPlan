@@ -186,6 +186,35 @@
             <div class="mc-meta" id="mc-patient-meta"></div>
         </div>
 
+        <div class="mc-section" id="mc-regimes">
+            <h2>Which allocation policy regimes does the model reflect?</h2>
+            <p class="mc-q">US organ allocation has changed under the model. These are the
+               regimes, named, and how the model treats each.</p>
+            <ul style="font-size:0.88rem; line-height:1.6">
+                <li><strong>Kidney and pancreas: KAS250</strong> (in effect since March 15, 2021).
+                    Deceased-donor kidneys and pancreata are allocated using 250 nautical-mile
+                    circles around the donor hospital. The model's geography reflects this
+                    circle-based framework.</li>
+                <li><strong>Lung: continuous distribution / CAS</strong> (in effect since March 2023).
+                    Lungs are allocated by the Composite Allocation Score. The simulator accepts
+                    your CAS score and maps it onto the model's LAS-era multiplier tables through
+                    a documented statistical mapping; native CAS-era tables do not yet exist.
+                    LAS (Lung Allocation Score) is the retired pre-2023 score and appears only as
+                    that legacy scale. Two consequences of the mapping are worth knowing: above
+                    CAS 36 the mapped value holds at LAS 60 rather than extrapolating (see the
+                    release 2605 calibration note), so predictions do not change across CAS 35
+                    to 65; and no public data source publishes waitlist outcomes by CAS band,
+                    so a CAS-native table cannot yet be validated (see
+                    docs/cas-native-assessment.md).</li>
+                <li><strong>Kidney: continuous distribution</strong> is in development at OPTN and
+                    has not been approved. The model does not capture it, other than as a
+                    hypothetical in the Scenario Lab.</li>
+                <li><strong>Heart: continuous distribution</strong> was paused by HRSA in 2025.
+                    The model does not capture it; heart allocation still uses urgency status
+                    tiers and circles.</li>
+            </ul>
+        </div>
+
         <div class="mc-section" id="mc-limits">
             <h2>Known limitations</h2>
             <p class="mc-q">The full register lives in the repository; these are the

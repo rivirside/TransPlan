@@ -362,6 +362,124 @@
             renderTable();
         });
 
+        // ── Service-area population composition (N-07) ──
+        // Static profiles built by scripts/build-service-area-profiles.py
+        // from ACS 2024 and CDC PLACES 2025 over each center's OPO service
+        // area (HRSA). Population composition only: these figures describe
+        // who lives in the service area, not patient outcomes.
+        (function initServiceAreaProfiles() {
+            var select = document.getElementById('serviceAreaCenter');
+            var statsEl = document.getElementById('serviceAreaStats');
+            var noteEl = document.getElementById('serviceAreaNote');
+            if (!select || !statsEl || !noteEl) return;
+
+            function statCard(value, label) {
+                var card = document.createElement('div');
+                card.className = 'eq-summary-card';
+                var num = document.createElement('div');
+                num.className = 'eq-big-num';
+                num.textContent = value;
+                card.appendChild(num);
+                var lbl = document.createElement('div');
+                lbl.className = 'eq-big-label';
+                lbl.textContent = label;
+                card.appendChild(lbl);
+                return card;
+            }
+
+            function renderProfile(code, profiles) {
+                var p = profiles[code];
+                while (statsEl.firstChild) statsEl.removeChild(statsEl.firstChild);
+                if (!p) return;
+
+                var head = document.createElement('p');
+                head.style.margin = '0 0 0.75rem';
+                head.appendChild(document.createTextNode('Served by '));
+                var opoEl = document.createElement('strong');
+                opoEl.textContent = p.opoName || p.opo;
+                head.appendChild(opoEl);
+                head.appendChild(document.createTextNode(
+                    ': ' + p.countyCount + ' counties, population ' +
+                    Number(p.totalPopulation).toLocaleString() + '.'));
+                statsEl.appendChild(head);
+
+                var grid = document.createElement('div');
+                grid.className = 'eq-summary';
+                if (p.pctWithInsuranceCoverage !== undefined) {
+                    grid.appendChild(statCard(p.pctWithInsuranceCoverage.toFixed(1) + '%',
+                        'With health insurance coverage (ACS)'));
+                    grid.appendChild(statCard(p.pctWithoutInsuranceCoverage.toFixed(1) + '%',
+                        'Without health insurance coverage (ACS)'));
+                }
+                if (p.medianHouseholdIncome !== undefined) {
+                    grid.appendChild(statCard('$' + Number(p.medianHouseholdIncome).toLocaleString(),
+                        'Median household income (ACS)'));
+                }
+                if (p.placesAccess2) {
+                    grid.appendChild(statCard(p.placesAccess2.pctUninsuredAdults.toFixed(1) + '%',
+                        'Adults 18-64 without insurance (CDC PLACES)'));
+                }
+                if (p.placesLacktrpt) {
+                    grid.appendChild(statCard(p.placesLacktrpt.pctLackingTransportation.toFixed(1) + '%',
+                        'Adults lacking transportation (CDC PLACES)'));
+                }
+                statsEl.appendChild(grid);
+
+                var notes = [];
+                notes.push('Insurance and income: US Census Bureau, American ' +
+                    'Community Survey 2024 5-year estimates. Adult uninsurance ' +
+                    'and transportation: CDC PLACES 2025 release (2023 data).');
+                if (p.placesAccess2) {
+                    notes.push('PLACES measures cover ' + p.placesAccess2.countiesCovered +
+                        ' of the ' + p.countyCount + ' service-area counties.');
+                }
+                if (p.countiesWithoutAcsData > 0) {
+                    notes.push('Census data is unavailable for ' + p.countiesWithoutAcsData +
+                        ' of the service area\u2019s counties (for example, ' +
+                        'Connecticut legacy counties superseded by planning ' +
+                        'regions in ACS 2024), so the totals above cover the ' +
+                        'remaining ' + p.countiesWithAcsData + ' counties.');
+                }
+                notes.push('Median household income is a population-weighted ' +
+                    'average of county medians.');
+                noteEl.textContent = notes.join(' ');
+            }
+
+            Promise.all([
+                fetch('data/service-area-profiles.json').then(function (r) { return r.ok ? r.json() : null; }),
+                fetch('data/srtr-all-centers.json').then(function (r) { return r.ok ? r.json() : null; })
+            ]).then(function (res) {
+                var profData = res[0];
+                var centers = (res[1] && res[1].centers) || {};
+                if (!profData || !profData.profiles) {
+                    noteEl.textContent = 'Service-area profiles are not available.';
+                    return;
+                }
+                var profiles = profData.profiles;
+                var codes = Object.keys(profiles).sort(function (a, b) {
+                    var na = (centers[a] || {}).name || a;
+                    var nb = (centers[b] || {}).name || b;
+                    return na.localeCompare(nb);
+                });
+                codes.forEach(function (code) {
+                    var c = centers[code] || {};
+                    var opt = document.createElement('option');
+                    opt.value = code;
+                    opt.textContent = (c.name || code) + (c.state_abbr ? ' (' + c.state_abbr + ')' : '');
+                    select.appendChild(opt);
+                });
+                select.addEventListener('change', function () {
+                    renderProfile(select.value, profiles);
+                });
+                if (codes.length) {
+                    select.value = codes[0];
+                    renderProfile(codes[0], profiles);
+                }
+            }).catch(function () {
+                noteEl.textContent = 'Service-area profiles are not available.';
+            });
+        })();
+
         // ── Init ──
         fetchTierConfig();
 

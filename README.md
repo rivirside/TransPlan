@@ -1,6 +1,6 @@
 # TransPlan
 
-Clinical decision support for transplant patients. TransPlan helps identify the best US cities and centers for organ transplantation by analyzing 40+ factors across 8 weighted categories, backed by Monte Carlo simulation, Bayesian inference, and MCMC posterior sampling.
+Clinical decision support for transplant patients. TransPlan helps identify the best US cities and centers for organ transplantation by analyzing 40+ data points across 8 weighted categories, backed by Monte Carlo simulation, Bayesian inference, and MCMC posterior sampling.
 
 > **Pre-release.** Under active development. Contact: tomer@arizona.edu
 
@@ -80,6 +80,8 @@ Weights are configurable via UI sliders or `custom_weights` in the API.
 
 All engines produce: per-city transplant probabilities at 6/12/24/36 months, 95% confidence intervals, competing risks (transplant/mortality/delisting), and median wait times.
 
+Note: MCMC is not available in the hosted web tier (transplant.today offers Monte Carlo and Bayesian modes); MCMC runs in local and self-hosted deployments. Engine speeds above are per-estimate figures; a full 233-center production simulation run takes seconds (the server reported ~6s for a kidney run).
+
 ## Data Pipeline
 
 ### Automated (GitHub Actions weekly)
@@ -127,8 +129,8 @@ TransPlan/
     routers/              # API endpoint handlers
     services/             # Business logic (simulation, interpolation, etc.)
     middleware/            # Rate limiting
-    tests/                # pytest suite (800+ tests)
-  tests/                  # Jest suite (123 tests)
+    tests/                # pytest suite (1,546 tests collected)
+  tests/                  # Jest suite (331 tests, 27 suites)
   docs/                   # Project docs (status, design, limitations, roadmap)
   docs-site/              # Docusaurus documentation site (22 pages)
   notebooks/              # Validation Jupyter notebooks (6 notebooks, 39 figures)
@@ -139,10 +141,10 @@ TransPlan/
 
 ```bash
 # Backend (from backend/)
-python -m pytest tests/ -v           # 800+ tests
+python -m pytest tests/ -v           # 1,546 tests collected
 
 # Frontend (from repo root)
-npx jest                             # 123 tests
+npx jest                             # 331 tests, 27 suites
 
 # Data validation
 node scripts/validate-data.js

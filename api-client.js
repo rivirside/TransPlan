@@ -11,6 +11,11 @@
   'use strict';
 
   var API_TIMEOUT_MS = 15000;
+  // F-03: simulate/score get 60s. A cold serverless start plus a
+  // full-center Monte Carlo run measured over 30s in production, so the
+  // old 15s timeout aborted healthy first runs and the null it produced
+  // rendered as a silent no-result.
+  var SIM_TIMEOUT_MS = 60000;
 
   /**
    * Get the base URL for API calls.
@@ -99,7 +104,7 @@
   async function simulate(formData, inferenceMode, advancedParams) {
     var base = getBaseUrl();
     var controller = new AbortController();
-    var timeoutId = setTimeout(function () { controller.abort(); }, API_TIMEOUT_MS);
+    var timeoutId = setTimeout(function () { controller.abort(); }, SIM_TIMEOUT_MS);
 
     try {
       var body = normalizeFormData(formData);
@@ -153,7 +158,7 @@
     } catch (err) {
       clearTimeout(timeoutId);
       if (err.name === 'AbortError') {
-        console.warn('TransPlan API timeout after', API_TIMEOUT_MS, 'ms');
+        console.warn('TransPlan API timeout after', SIM_TIMEOUT_MS, 'ms');
       } else {
         // Expected on GitHub Pages or when backend is down
       }
@@ -521,7 +526,7 @@
   async function scoreAll(formData) {
     var base = getBaseUrl();
     var controller = new AbortController();
-    var timeoutId = setTimeout(function () { controller.abort(); }, API_TIMEOUT_MS);
+    var timeoutId = setTimeout(function () { controller.abort(); }, SIM_TIMEOUT_MS);
 
     try {
       var body = normalizeFormData(formData);
@@ -543,7 +548,7 @@
     } catch (err) {
       clearTimeout(timeoutId);
       if (err.name === 'AbortError') {
-        console.warn('TransPlan scoring API timeout after', API_TIMEOUT_MS, 'ms');
+        console.warn('TransPlan scoring API timeout after', SIM_TIMEOUT_MS, 'ms');
       }
       return null;
     }

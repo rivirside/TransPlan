@@ -196,7 +196,7 @@ def _register(s: PolicyScenario) -> None:
 
 _register(PolicyScenario(
     id="kidney_250nm",
-    name="2021 Kidney 250nm Circles",
+    name="KAS250: 2021 Kidney 250nm Circles",
     short_description="OPTN's 2021 shift from DSA-based to 250nm circle allocation",
     description=(
         "In March 2021, OPTN replaced Donation Service Area (DSA) and regional "
@@ -234,7 +234,7 @@ _register(PolicyScenario(
 
 _register(PolicyScenario(
     id="continuous_distribution",
-    name="Continuous Distribution (Proposed)",
+    name="Continuous Distribution (Proposed, kidney/all organs)",
     short_description="Points-based allocation reducing geography's role for all organs",
     description=(
         "OPTN's Continuous Distribution framework replaces binary "

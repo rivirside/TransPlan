@@ -230,7 +230,7 @@ def parse_wait_times(mapping: dict) -> dict:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     result = {
         "_meta": {
-            "source": "SRTR PSR National Center-Level Summary Data (January 2025 release)",
+            "source": "SRTR PSR National Center-Level Summary Data (release 2605, July 2026)",
             "method": "Log-normal fit from center-level P25/P50/P75 wait time percentiles (Table B10): mu=ln(median), sigma via the IQR method ln(P75/P25)/(2*0.6745) in scripts/parse-srtr-reports.py:fit_lognormal. NOTE (#256): sigma is CLAMPED to [0.3, 1.2]; the identical log_sigma=1.2 across kidney/liver/heart/intestine are long-wait organs hitting that ceiling (their true IQR-implied sigma exceeds 1.2), NOT a placeholder. The 1.2 ceiling likely understates dispersion (hence the right tail / long-wait probabilities) for these organs and should be re-evaluated against the raw percentiles.",
             "references": [
                 "https://www.srtr.org/reports/program-specific-reports/",
@@ -245,7 +245,7 @@ def parse_wait_times(mapping: dict) -> dict:
     existing = _load_existing(WAIT_TIME_OUT)
 
     for organ, code in ORGAN_CODES.items():
-        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2511_{code}.xls")
+        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2605_{code}.xls")
         if not os.path.exists(excel_path):
             print(f"  WARNING: {excel_path} not found, skipping {organ}")
             continue
@@ -332,7 +332,7 @@ def parse_outcomes(mapping: dict) -> dict:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     result = {
         "_meta": {
-            "source": "SRTR PSR National Center-Level Summary Data (January 2025 release)",
+            "source": "SRTR PSR National Center-Level Summary Data (release 2605, July 2026)",
             "method": "12-month waitlist outcomes from Table B7 — died-on-waitlist as annual mortality proxy, removals (worsened + other + refused) as delisting proxy",
             "references": [
                 "https://www.srtr.org/reports/program-specific-reports/",
@@ -354,7 +354,7 @@ def parse_outcomes(mapping: dict) -> dict:
             result[manual_key] = existing[manual_key]
 
     for organ, code in ORGAN_CODES.items():
-        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2511_{code}.xls")
+        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2605_{code}.xls")
         if not os.path.exists(excel_path):
             continue
 
@@ -476,7 +476,7 @@ def parse_post_transplant_outcomes(mapping: dict) -> dict:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     result = {
         "_meta": {
-            "source": "SRTR PSR National Center-Level Summary Data (January 2025 release)",
+            "source": "SRTR PSR National Center-Level Summary Data (release 2605, July 2026)",
             "method": "Center-level post-transplant graft survival (Tables C5-C12) and patient survival (Tables C11-C20). Adult (18+) estimates only.",
             "references": [
                 "https://www.srtr.org/reports/program-specific-reports/",
@@ -487,7 +487,7 @@ def parse_post_transplant_outcomes(mapping: dict) -> dict:
     }
 
     for organ, code in ORGAN_CODES.items():
-        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2511_{code}.xls")
+        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2605_{code}.xls")
         if not os.path.exists(excel_path):
             print(f"  WARNING: {excel_path} not found, skipping {organ}")
             continue
@@ -561,7 +561,7 @@ def _discover_historical_releases(hist_dir: str) -> dict:
         releases[entry] = release_year
     return releases
 
-CURRENT_RELEASE = ("2511", 2025)
+CURRENT_RELEASE = ("2605", 2026)
 
 HISTORICAL_DIR = os.path.join(RAW_DIR, "historical")
 HISTORICAL_OUT = os.path.join(DATA_DIR, "srtr-historical.json")
@@ -873,7 +873,7 @@ def parse_all_centers_wait_times() -> dict:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     result = {
         "_meta": {
-            "source": "SRTR PSR National Center-Level Summary Data (January 2025 release)",
+            "source": "SRTR PSR National Center-Level Summary Data (release 2605, July 2026)",
             "method": "Center-level wait time factors from Table B10 (all centers)",
             "fetchedAt": now,
         }
@@ -881,7 +881,7 @@ def parse_all_centers_wait_times() -> dict:
     center_factors = {}
 
     for organ, code in ORGAN_CODES.items():
-        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2511_{code}.xls")
+        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2605_{code}.xls")
         if not os.path.exists(excel_path):
             continue
 
@@ -928,7 +928,7 @@ def parse_all_centers_outcomes() -> dict:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     result = {
         "_meta": {
-            "source": "SRTR PSR National Center-Level Summary Data (January 2025 release)",
+            "source": "SRTR PSR National Center-Level Summary Data (release 2605, July 2026)",
             "method": "Center-level competing risks from Table B7 (all centers)",
             "fetchedAt": now,
         }
@@ -937,7 +937,7 @@ def parse_all_centers_outcomes() -> dict:
     shrinkage_meta = {}
 
     for organ, code in ORGAN_CODES.items():
-        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2511_{code}.xls")
+        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2605_{code}.xls")
         if not os.path.exists(excel_path):
             continue
 
@@ -1045,7 +1045,7 @@ def parse_all_centers_post_transplant() -> dict:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     result = {
         "_meta": {
-            "source": "SRTR PSR National Center-Level Summary Data (January 2025 release)",
+            "source": "SRTR PSR National Center-Level Summary Data (release 2605, July 2026)",
             "method": "Center-level post-transplant outcomes from C-series tables (all centers)",
             "fetchedAt": now,
         }
@@ -1053,7 +1053,7 @@ def parse_all_centers_post_transplant() -> dict:
     center_outcomes = {}
 
     for organ, code in ORGAN_CODES.items():
-        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2511_{code}.xls")
+        excel_path = os.path.join(RAW_DIR, f"csrs_final_tables_2605_{code}.xls")
         if not os.path.exists(excel_path):
             continue
 

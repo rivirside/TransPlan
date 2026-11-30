@@ -96,7 +96,7 @@ carries history.
 
 ### Clinical Multipliers
 
-Several clinical conditions modify the base wait time. Kidney patients with a cPRA at or above 80% face a 1.5x to 3.0x longer wait because highly sensitized patients need rare antigen-negative donors. Liver patients with a MELD score at or above 25 see wait times reduced to 0.5x to 0.7x due to higher allocation priority, and those with MELD scores at or above 35 receive emergency allocation priority that shortens waits to roughly 0.3x the baseline. Lung patients with an LAS at or above 50 experience 0.6x shorter waits because high LAS scores indicate high urgency.
+Several clinical conditions modify the base wait time. Kidney patients with a cPRA at or above 80% face a 1.5x to 3.0x longer wait because highly sensitized patients need rare antigen-negative donors. Liver patients with a MELD score at or above 25 see wait times reduced to 0.5x to 0.7x due to higher allocation priority, and those with MELD scores at or above 35 receive emergency allocation priority that shortens waits to roughly 0.3x the baseline. Lung patients with a high Composite Allocation Score (CAS) experience shorter waits because high CAS indicates high urgency. The model's lung multiplier table is still parameterized on the legacy LAS-era scale (a CAS of roughly 50 corresponds to the old LAS 50 threshold); LAS was replaced by CAS in March 2023.
 
 ## Uncertainty and Sparse Data
 
@@ -136,4 +136,4 @@ Each organ has a different national median wait time. Heart and lung have the sh
 
 ## Comparison: Phase 1 vs Phase 2
 
-Phase 1 uses city-level SRTR factors (a single number per city) to produce deterministic relative rankings from 0 to 100, with no uncertainty quantification and a simple urgency multiplier for clinical adjustment. Phase 2 uses full log-normal parameters for each combination of city, organ, and blood type, producing probability estimates at each time horizon with 95% confidence intervals from bootstrap resampling and clinical adjustments based on cPRA, MELD, and LAS scores.
+Phase 1 uses city-level SRTR factors (a single number per city) to produce deterministic relative rankings from 0 to 100, with no uncertainty quantification and a simple urgency multiplier for clinical adjustment. Phase 2 uses full log-normal parameters for each combination of city, organ, and blood type, producing probability estimates at each time horizon with 95% confidence intervals from bootstrap resampling and clinical adjustments based on cPRA, MELD, and CAS scores (lung; mapped onto the model's legacy LAS-era tables).

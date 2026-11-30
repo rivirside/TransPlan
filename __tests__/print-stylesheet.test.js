@@ -35,6 +35,12 @@ const RENDERED_AT_RUNTIME = {
   '.results-pagination-info': 'simulator/results-table.js _renderPaginationControls',
   '.site-nav': 'components/site-chrome.js (injected nav)',
   '.site-footer': 'components/site-chrome.js (injected footer)',
+  // N-05 (#325): #sim-print-report exists in simulator.html but is empty
+  // until report.js renders into it, and the two state classes exist only
+  // while a report print is in flight.
+  '#sim-print-report': 'simulator/report.js buildReport',
+  '#sim-print-report.report-active': 'simulator/report.js openReport (class added while printing)',
+  '#sim-results-section.report-suppressed': 'simulator/report.js openReport (class added while printing)',
 };
 
 function printBlock() {

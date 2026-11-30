@@ -274,14 +274,19 @@ def living_donor_fallback(organ: str) -> float:
 
 
 def _donor_availability(state: str, organ: str, patient: dict, lat: float = 0.0, lon: float = 0.0, code: str = "") -> float:
-    """State-level donor availability scoring."""
+    """State-level donor availability scoring.
+
+    F-08 / L-089 (2026-11-30): the state donor registration rate no longer
+    contributes to this score. Its only source is Donate Life America's
+    2018-vintage data (no newer public release exists), yet at a 39%
+    weight it materially decided rankings. The remaining components are
+    renormalized by their combined weight (0.61) so the category stays on
+    a 0-100 scale with their relative proportions unchanged. The
+    registration data remains available as a labeled context layer
+    (data/donor-registration.json, score_use: context_only).
+    """
     data = get_data()
     score = 0.0
-
-    # State registration rate (39%)
-    reg_rates = (data.donor_registration.get("stateRegistrationRates") or {})
-    reg = reg_rates.get(state, 35)
-    score += (reg / 69) * 100 * 0.39
 
     # Population factor — use state average since we don't have per-center data (25%)
     # Large-state centers get a boost; small-state centers get national average
@@ -318,6 +323,11 @@ def _donor_availability(state: str, organ: str, patient: dict, lat: float = 0.0,
     # Traffic/trauma (8%) — interpolated from hotspot data, fallback 65
     trauma = _interpolate("trauma", lat, lon, fallback=65.0)
     score += max(0, min(100, trauma)) * 0.08
+
+    # Renormalize: the scored components above carry weights 0.25 + 0.28 +
+    # 0.08 = 0.61 of the original category (the 0.39 registration term was
+    # removed, F-08). Divide so the category remains a 0-100 score.
+    score /= 0.61
 
     # COD multiplier if enabled
     if patient.get("adjust_for_cause_of_death"):

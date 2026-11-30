@@ -52,6 +52,7 @@ simulator/             Modular JS (IIFE pattern, no build step)
   form-helpers.js      Home center dropdown, slider wiring
   results.js           Orchestrator (runScoring, runSimulation)
   results-table.js     Sortable table renderer
+  report.js            Personal report (N-05/#325) — print-only render of a run
 shared/                Cross-page utilities (only these three live here)
   continue-buttons.js  Inter-tool linking buttons
   geo-utils.js         Haversine, geocoding

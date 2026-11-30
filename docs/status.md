@@ -6,11 +6,15 @@
 
 A patient-facing clinical decision support tool that helps transplant patients identify the best US transplant centers for their specific organ needs. Deployed at transplant.today with a Python backend on Vercel. Covers all 248 SRTR centers with Monte Carlo simulation, Bayesian inference, competing risks modeling, equity analysis, and policy impact analysis. See `docs/ideas.md` for the full SRS and `docs/roadmap.md` for phased development plan.
 
-## Current State: Rebuild Complete ✅
+## Current State (2026-11-30)
 
-**All 8 rebuild phases done.** Structural overhaul started March 30, 2026, completed March 31, 2026. Plan: `docs/rebuild-plan.md`
+**The site is live at transplant.today** on a Vercel Pro team (transferred 2026-11-30 after a Hobby usage-limit pause took it down). The production Simulator runs end to end: Monte Carlo and Bayesian modes work in the web tier; MCMC is not available in the web tier. The repository is public (MIT): github.com/rivirside/TransPlan. The project is pre-release and remains pre-release until 2028 by the owner's decision.
 
-> **June 2026 update — BBN 248-center rebuild + audit (see `docs/bbn-rebuild-plan.md`, `docs/limitations.md`):** The BBN now grounds its core outcome in observed SRTR Table B7 rates per center (replacing magic numbers), via a hybrid p24 (WaitCategory timing × observed competing-loss drain) that preserves blood-type sensitivity. Closed #206, #209, #210, #211, #226 + security/stats (#215, #218, #225, #229); advanced #214. Full-mode build 11.5s→0.39s. Added SRTR per-center calibration (Spearman ρ 0.47–0.90; kidney strongest, pancreas weakest), retrieved+archived historical SRTR data (2018–2025), and restored green CI. Known BBN trade-off tracked at L-072/#238; follow-ups #236/#237. 848 backend tests pass.
+**Completed 2026-11-30:** the core SRTR data refresh. All core layers now sit on release 2605 (July 2026), refreshed from the downloaded 2605 workbooks; the center registry's organ counts remain a January 2025-era extract (documented in docs/data-provenance.md). The 2026-11-30 audit fix batch also landed: local ZIP geocoding, unified map tiles, real story-map data, horizon probabilities in the Simulator, KAS250/regime naming, the SRTR release watcher (script + Vercel cron route), simulate payload slimming, heart Status 1-6, the CAS-to-LAS extrapolation clamp, and donor registration removed from the composite score.
+
+**Tests (verified 2026-11-30):** Jest 27 suites / 331 tests, all passing. Backend: 1,546 tests collected (the full run is simulation-heavy; CI is the authority).
+
+**Issue tracking:** 61 open GitHub issues and 0 open PRs as of 2026-11-30. The live sources of truth are the [GitHub issue tracker](https://github.com/rivirside/TransPlan/issues) and `docs/backlog-2026-08.md`. The historical snapshot tables that used to appear in this file (June 2026 state, the #208 triage) were removed on 2026-11-30 because they had gone stale; the development history below is retained as a dated record.
 
 ### Rebuild Progress
 
@@ -50,64 +54,9 @@ A patient-facing clinical decision support tool that helps transplant patients i
 - **Trend projection** (`trend_years`): projects 22-city historical trend slopes forward to adjust wait, mortality, delisting rates
 - All opt-in, seed-safe, tier-gated. Frontend controls in simulator Advanced Settings.
 
-### Open Issues (Post-Rebuild)
-- **#206** BBN 248-center Region node, **#207** MCMC 248-center hierarchy
-- Old HTML pages still on disk (`find-centers.html`, `wait-estimator.html`, `data.html`, `spatial.html`) — can be deleted when nav links are confirmed updated
+### Open Issues (Post-Rebuild, historical note)
 
-### Issue #208 Audit Triage
-
-33 sub-issues across 10 categories. Triaged March 31, 2026 against rebuild + enhancements.
-
-**Addressed (6):**
-| # | Issue | Resolution |
-|---|-------|-----------|
-| 2.1 | Wait time sorting reads number only, ignores units | Fixed: `script.js` deleted in Phase 7 |
-| 3.1 | 22-city selection has no documented justification | Addressed: 248-center expansion in Phase 6A |
-| 3.3 | Competing risks default to independent draws | Addressed: `use_copula=True` is now default |
-| 5.3 | 22-city list duplicated in 3+ places | Reduced: center-mapping JSON is single source |
-| 7.1 | Bootstrap sample size (n=200) likely insufficient | Fixed: raised to n=1000 in rebuild |
-| 7.2 | Exponential hazard assumes constant rate | Partially addressed: score drift F3 models time-varying priority |
-
-> **Staleness note (2026-08-25):** the tables below are the June 2026 snapshot and
-> are NOT current. Since then: #209/#210/#211/#215/#216/#218/#225/#226/#229 closed
-> (June), the Aug 9 cleanup closed 20 more, and the Aug 2026 sweep closed
-> #206/#237/#244/#249/#254/#261/#269/#286-#288/#294/#295/#306. The live sources of
-> truth are the GitHub issue tracker and `docs/backlog-2026-08.md`.
-
-**Still Open — HIGH (8):** #209-#216
-| # | GH | Issue |
-|---|-----|-------|
-| 1.1 | #209 | BBN: arbitrary tercile thresholds are global, not per-organ |
-| 1.2 | #210 | BBN: hardcoded wait category boundaries (6/12/24mo) undocumented |
-| 1.3 | #211 | BBN: magic numbers in competing outcome rates lack citations |
-| 1.4 | #212 | Arbitrary fallback values throughout services |
-| 1.5 | #213 | BBN: hardcoded donor supply discretization probabilities |
-| 3.2 | #214 | BBN: CPT values lack empirical grounding |
-| 4.2 | #215 | CORS regex allows ANY Vercel subdomain |
-| 9.1 | #216 | Equity analysis infeasible at scale (11.9M sims) |
-
-**Still Open — MEDIUM (19):** #217-#235
-| # | GH | Issue | Category |
-|---|-----|-------|----------|
-| 4.1 | #217 | innerHTML used in ~27 locations | Security |
-| 4.3 | #218 | Rate limiting trusts X-Forwarded-For | Security |
-| 5.1 | #219 | Center/city data fallback inconsistent | Consistency |
-| 5.2 | #220 | Error handling inconsistent across services | Consistency |
-| 6.1 | #221 | No pagination/virtualization for 200+ rows | Frontend perf |
-| 6.2 | #222 | Chart rendering with 200+ data points untested | Frontend perf |
-| 6.3 | #223 | Map markers without clustering on simulator | Frontend perf |
-| 6.4 | #224 | Mobile responsiveness with large result sets | Frontend perf |
-| 7.3 | #225 | Gini doesn't validate non-negative input | Statistics |
-| 7.4 | #226 | BBN uncertainty band is heuristic +/-10% | Statistics |
-| 8.1 | #227 | Missing center data silently falls back | Error handling |
-| 8.2 | #228 | Missing organ data returns factor 1.0 silently | Error handling |
-| 8.3 | #229 | Zero rates fall back to 1e6 scale | Error handling |
-| 8.4 | #230 | Missing lat/lon passed as None | Error handling |
-| 9.2 | #231 | No memoization of distribution objects | Performance |
-| 10.1 | #232 | Inference mode availability not documented | Docs |
-| 10.2 | #233 | BBN CPT construction lacks citations | Docs |
-| 10.3 | #234 | 22-city selection criteria never documented | Docs |
-| 10.4 | #235 | Equity disclaimers hardcoded in Python | Docs |
+The post-rebuild open-issue snapshot and the #208 audit triage tables that used to live here were a June 2026 snapshot and were removed on 2026-11-30. For current open work, use the [GitHub issue tracker](https://github.com/rivirside/TransPlan/issues) (61 open issues as of 2026-11-30) and `docs/backlog-2026-08.md`.
 
 ---
 
@@ -158,7 +107,7 @@ A patient-facing clinical decision support tool that helps transplant patients i
 
 **Deployment (March 2026):** Primary deployment is **Vercel** (`vercel.json` at repo root, `outputDirectory: "."`). Vercel Analytics added to both `index.html` and `simulator.html`. GitHub Pages **disabled** — the `deploy-docs.yml` workflow was removed because it deployed only the docs with a mismatched baseUrl, causing a broken error page. When the project is open-sourced, GitHub Pages can be re-enabled with corrected config.
 
-**Pre-Release Status:** Project under active development. Repository is private, being developed in the open. Will be open-sourced at a future stable release milestone. Contact: tomer@arizona.edu.
+**Pre-Release Status:** Project under active development and pre-release until 2028. The repository is public (MIT) at github.com/rivirside/TransPlan, developed in the open. Contact: tomer@arizona.edu.
 
 ### What's Done
 
@@ -298,7 +247,7 @@ A patient-facing clinical decision support tool that helps transplant patients i
 
 ## Issue Tracking
 
-**GitHub Issues** is the primary tracker for actionable work items (bugs, features, limitations). ~14 open, ~165+ closed:
+**GitHub Issues** is the primary tracker for actionable work items (bugs, features, limitations). 61 open as of 2026-11-30. The category table below is the March 2026 snapshot, kept as a historical record only; the tracker itself is current.
 
 | Category | Status | Description |
 |----------|--------|-------------|

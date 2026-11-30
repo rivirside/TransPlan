@@ -11,6 +11,28 @@ logger = logging.getLogger(__name__)
 router = APIRouter()
 
 
+def _shape_result(result: SimulationResult, include: str | None) -> SimulationResult:
+    """F-23 payload diet: slim per-center trends unless ?include=trends.
+
+    The full trends object per center (4 metric-trend objects, 15-point
+    sparkline arrays, and a national series duplicated identically across
+    all centers) was 446,945 of the 570,725 bytes of a default kidney
+    response. The frontend never renders any of it from this response —
+    it reads only `trends.overall_direction` (export-handler.js), and the
+    full series remain available from GET /trends/{city}/{organ}. So by
+    default each center's trends are reduced to that one summary field;
+    ?include=trends restores the full payload for export/research use.
+    """
+    expansions = {part.strip() for part in (include or "").split(",") if part.strip()}
+    if "trends" in expansions:
+        return result
+    for city in result.cities:
+        if city.trends:
+            direction = city.trends.get("overall_direction")
+            city.trends = {"overall_direction": direction} if direction is not None else None
+    return result
+
+
 @router.post("/simulate", response_model=SimulationResult)
 def run_simulation(
     patient: PatientProfile,
@@ -26,6 +48,7 @@ def run_simulation(
     model_acceptance: bool = Query(default=False, description="Model center-level organ acceptance rates"),
     model_score_drift: bool = Query(default=False, description="Model MELD/LAS score progression during wait"),
     trend_years: float = Query(default=0.0, ge=0.0, le=5.0, description="Project trends forward N years (0=disabled)"),
+    include: str = Query(default=None, description="Comma-separated response expansions. 'trends' restores the full per-center trend series; by default trends are slimmed to their overall_direction summary (F-23)"),
 ) -> SimulationResult:
     try:
         from tier_config import get_tier
@@ -59,7 +82,7 @@ def run_simulation(
                     detail=f"Bayesian inference unavailable: {exc}",
                 ) from exc
             patient.bbn_granularity = bbn_granularity
-            return simulate_bbn(patient)
+            return _shape_result(simulate_bbn(patient), include)
         if inference_mode == "mcmc":
             try:
                 from services.mcmc_inference import is_available, simulate_mcmc
@@ -75,13 +98,13 @@ def run_simulation(
                     detail=f"MCMC trace not available for {patient.organ}. "
                            f"Run scripts/fit-mcmc-model.py --organ {patient.organ} to generate it.",
                 )
-            return simulate_mcmc(patient, n_iterations=iterations, seed=seed)
-        return simulate(
+            return _shape_result(simulate_mcmc(patient, n_iterations=iterations, seed=seed), include)
+        return _shape_result(simulate(
             patient, n_iterations=iterations,
             copula_theta_override=copula_theta, elasticity_override=elasticity,
             seed=seed, model_acceptance=model_acceptance,
             model_score_drift=model_score_drift, trend_years=trend_years,
-        )
+        ), include)
     except HTTPException:
         raise
     except ValueError as e:

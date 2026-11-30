@@ -345,6 +345,9 @@
                     <button type="button" id="sim-export-btn" class="btn-small" style="display:none;">
                         Export Run
                     </button>
+                    <button type="button" id="sim-report-btn" class="btn-small" style="display:none;">
+                        Download Report
+                    </button>
                 </div>
 
                 <!-- Results table -->
@@ -360,6 +363,10 @@
                 <div id="sim-continue-buttons" class="sim-continue-section"></div>
 
             </section>
+
+            <!-- N-05 (#325): personal report render target. Print-only;
+                 simulator/report.js fills it when "Download Report" is used. -->
+            <div id="sim-print-report" aria-hidden="true"></div>
 
             <!-- Methodology / disclaimer anchor -->
             <section id="sim-disclaimer" class="methodology-section">
@@ -401,6 +408,7 @@
     <script src="simulator/map.js"></script>
     <script src="simulator/results-table.js"></script>
     <script src="simulator/explain-modal.js"></script>
+    <script src="simulator/report.js"></script>
 
     <!-- Entry point (wires everything together) -->
     <script src="simulator/index.js"></script>

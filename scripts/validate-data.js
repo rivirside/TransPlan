@@ -362,6 +362,52 @@ if (panel) {
     }
 }
 
+// offer-acceptance-subgroups.json (N-04): the Table B11 donor-subgroup
+// breakdowns behind L-075. A shrink here silently reverts center pages
+// to the single overall average, so floor every organ block and require
+// the OVERALL stratum the card leads with.
+const oaSubgroups = validateJSON('offer-acceptance-subgroups.json');
+if (oaSubgroups) {
+    for (const [organ, floor] of [
+        ['kidney', 180], ['liver', 120], ['heart', 120],
+        ['lung', 60], ['pancreas', 50],
+    ]) {
+        const block = oaSubgroups[organ];
+        if (!block) {
+            addError(`offer-acceptance-subgroups.json: organ '${organ}' missing`);
+            continue;
+        }
+        const n = Object.keys(block.centers || {}).length;
+        if (n < floor) {
+            addError(`offer-acceptance-subgroups.json: only ${n} ${organ} centers (floor: ${floor})`);
+        }
+        if (!block.strata || !block.strata.OVERALL) {
+            addError(`offer-acceptance-subgroups.json: ${organ} block lacks the OVERALL stratum`);
+        }
+    }
+}
+
+// release-diff-2511-2605.json (N-01): the roster arithmetic must close
+// (from = continuing + closed, to = continuing + new) or the "What
+// changed" view is reporting a join bug as news.
+const releaseDiff = validateJSON('release-diff-2511-2605.json');
+if (releaseDiff) {
+    const s = releaseDiff.summary || {};
+    if (s.programs_from !== s.continuing_programs + s.closed_programs
+        || s.programs_to !== s.continuing_programs + s.new_programs) {
+        addError(`release-diff-2511-2605.json: summary arithmetic does not close `
+               + `(from ${s.programs_from}, to ${s.programs_to}, continuing `
+               + `${s.continuing_programs}, new ${s.new_programs}, closed ${s.closed_programs})`);
+    }
+    if ((s.programs_to || 0) < 850) {
+        addError(`release-diff-2511-2605.json: only ${s.programs_to} programs in the to-release (floor: 850)`);
+    }
+    if ((releaseDiff.new_programs || []).length !== s.new_programs
+        || (releaseDiff.closed_programs || []).length !== s.closed_programs) {
+        addError(`release-diff-2511-2605.json: new/closed lists do not match the summary counts`);
+    }
+}
+
 // 6a1a-0. srtr-observed-rates.json — the calibration GROUND TRUTH, and the
 // one file where a silent shrink is worse than a crash.
 //
@@ -422,6 +468,62 @@ for (const [file, container, floor] of [
             addError(`${file}: container '${container}' missing`);
         } else {
             checkCoverageFloor(d[container], `${file} (${container})`, floor);
+        }
+    }
+}
+
+// 6a1a-iii. OPO service-area layers (N-03) and service-area population
+// profiles (N-07), built from the HRSA workbook (November 2026 refresh)
+// and ACS/PLACES extracts by scripts/build-opo-layers.py and
+// scripts/build-service-area-profiles.py. center-opo.json and
+// service-area-profiles.json are per-center files, so they take
+// never-shrink floors like the rest of the per-center set.
+for (const [file, container, floor] of [
+    ['opo-service-areas.json', 'opos', 50],
+    ['opo-service-areas.json', 'counties', 3000],
+    ['center-opo.json', 'centers', 200],
+    ['service-area-profiles.json', 'profiles', 200],
+]) {
+    const d = validateJSON(file);
+    if (d) {
+        checkStaleness(d, file);
+        if (!d[container]) {
+            addError(`${file}: container '${container}' missing`);
+        } else {
+            checkCoverageFloor(d[container], `${file} (${container})`, floor);
+        }
+    }
+}
+
+// SRTR release watcher state (F-22): the tracked file the release check
+// reads and the refresh commit bumps. It must always carry a well-formed
+// release code, or the watcher silently compares against its fallback.
+const srtrRelease = validateJSON('srtr-release.json');
+if (srtrRelease) {
+    const code = srtrRelease.srtrLatestRelease;
+    if (typeof code !== 'string' || !/^\d{4}$/.test(code)) {
+        addError(`srtr-release.json: srtrLatestRelease '${code}' is not a 4-digit release code`);
+    }
+}
+
+const opoRates = validateJSON('opo-rates.json');
+if (opoRates) {
+    checkStaleness(opoRates, 'opo-rates.json');
+    checkCoverageFloor(opoRates.opos, 'opo-rates.json (opos)', 50);
+    // HRSA suppression must survive the build: a suppressed cell is
+    // rate=null with suppressed=true. A zero in its place would read as a
+    // measured 0% utilization rate, which is a different (and false) claim.
+    for (const [opoName, opo] of Object.entries(opoRates.opos || {})) {
+        for (const [organ, byYear] of Object.entries(opo.rates || {})) {
+            for (const [year, cell] of Object.entries(byYear || {})) {
+                if (cell.suppressed && cell.rate !== null) {
+                    addError(`opo-rates.json: ${opoName} ${organ} ${year} is marked suppressed but carries rate=${cell.rate}`);
+                }
+                if (!cell.suppressed && cell.rate !== null &&
+                    (typeof cell.rate !== 'number' || cell.rate < 0 || cell.rate > 130)) {
+                    addError(`opo-rates.json: ${opoName} ${organ} ${year} rate=${cell.rate} (expected 0-130)`);
+                }
+            }
         }
     }
 }
@@ -768,6 +870,57 @@ if (fs.existsSync(artifactDir)) {
         } else if (isNaN(Date.parse(stamp))) {
             addError(`docs-site/static/data/${name}: _meta.generated ` +
                      `"${stamp}" is not a parseable date`);
+        }
+    }
+}
+
+// === ZIP/ZCTA centroids — local geocoder table (F-01) ===
+// data/zip-centroids.json backs the browser-side ZIP lookup (the old
+// Nominatim fetch is blocked by the site's own CSP). Shape: {_meta, zips:
+// {zip: [lat, lon]}, cities}. The floor is the Census 2024 Gazetteer ZCTA
+// count (33,791); 30,000 leaves headroom for a future Gazetteer refresh
+// while still catching a truncated or wrong-shaped build.
+const zipCentroids = validateJSON('zip-centroids.json');
+if (zipCentroids) {
+    const zips = zipCentroids.zips;
+    if (!zips || typeof zips !== 'object' || Array.isArray(zips)) {
+        addError('zip-centroids.json: missing "zips" object');
+    } else {
+        const entries = Object.entries(zips);
+        if (entries.length < 30000) {
+            addError(`zip-centroids.json: only ${entries.length} zips (floor: 30000)`);
+        }
+        let bad = 0;
+        for (const [zip, pair] of entries) {
+            const ok = /^\d{5}$/.test(zip) && Array.isArray(pair) && pair.length === 2
+                && typeof pair[0] === 'number' && typeof pair[1] === 'number'
+                && pair[0] >= -90 && pair[0] <= 90 && pair[1] >= -180 && pair[1] <= 180;
+            if (!ok) bad++;
+        }
+        if (bad > 0) {
+            addError(`zip-centroids.json: ${bad} malformed [lat, lon] entries`);
+        }
+    }
+}
+
+// === Living-donor absence classification (F-12 / #451) ===
+// data/living-donor-classification.json records, per program, whether a
+// missing SRTR Table D1 living-donor value is a reported zero or simply
+// not reported, with the HRSA cross-check as evidence. Shape check only:
+// {_meta, kidney_not_reported[], liver_not_reported[], programs_absent...}.
+const ldClass = validateJSON('living-donor-classification.json');
+if (ldClass) {
+    for (const key of ['kidney_not_reported', 'liver_not_reported', 'programs_absent_from_release_2605']) {
+        if (!Array.isArray(ldClass[key])) {
+            addError(`living-donor-classification.json: "${key}" is not an array`);
+        }
+    }
+    if (Array.isArray(ldClass.kidney_not_reported) && Array.isArray(ldClass.liver_not_reported)) {
+        const rows = [...ldClass.kidney_not_reported, ...ldClass.liver_not_reported];
+        const bad = rows.filter(r => !r || typeof r.code !== 'string'
+            || typeof r.classification !== 'string' || !r.classification.includes('not_reported'));
+        if (bad.length > 0) {
+            addError(`living-donor-classification.json: ${bad.length} rows lack a code or a not_reported classification`);
         }
     }
 }

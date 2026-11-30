@@ -153,18 +153,28 @@ def cas_to_effective_las(cas: float) -> float:
       CAS 29 -> LAS 35  (~21st percentile of transplanted candidates)
       CAS 31 -> LAS 43  (~51st percentile)
       CAS 36 -> LAS 60  (~77th percentile)
-    Piecewise-linear through the anchors, extrapolated at segment slope and
-    clamped to [0, 100]. Documented approximation (register DATA-41): it
-    equates urgency PERCENTILES among transplanted candidates, which is the
-    quantity the wait multiplier bands encode.
+    Piecewise-linear through the anchors, clamped to [0, 100]. Documented
+    approximation (register DATA-41): it equates urgency PERCENTILES among
+    transplanted candidates, which is the quantity the wait multiplier bands
+    encode.
+
+    Above the top anchor the mapping HOLDS at LAS 60 rather than
+    extrapolating (changed 2026-11-30, F-14): the anchors end at the ~77th
+    percentile of transplanted candidates, and extrapolating the last
+    segment's slope (3.4 LAS per CAS) sent a mid-scale CAS 50 to LAS 100,
+    the maximum, which saturated every lung prediction (release-2605
+    calibration: mean P(12mo) 0.99 vs mean observed 0.81, all 73 matched
+    centers predicted > 0.90; see docs/lung-calibration-2605.md). No
+    at-transplant evidence supports effective LAS values above the top
+    anchor, so CAS >= 36 maps to LAS 60 until native CAS-era tables land
+    (#303).
     """
     anchors = [(29.0, 35.0), (31.0, 43.0), (36.0, 60.0)]
     if cas <= anchors[0][0]:
         slope = (anchors[1][1] - anchors[0][1]) / (anchors[1][0] - anchors[0][0])
         las = anchors[0][1] - slope * (anchors[0][0] - cas)
     elif cas >= anchors[-1][0]:
-        slope = (anchors[-1][1] - anchors[1][1]) / (anchors[-1][0] - anchors[1][0])
-        las = anchors[-1][1] + slope * (cas - anchors[-1][0])
+        las = anchors[-1][1]
     else:
         (x0, y0), (x1, y1) = (anchors[0], anchors[1]) if cas <= anchors[1][0] \
             else (anchors[1], anchors[2])

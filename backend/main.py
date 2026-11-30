@@ -27,7 +27,7 @@ from starlette.types import Scope
 
 from config import ALLOWED_ORIGINS, DATA_DIR, VERSION
 from middleware.rate_limit import rate_limit
-from routers import centers, equity, health, score, sensitivity, shutdown, simulate, spatial, tier, trends, validation, what_if, rank_stability, multi_listing, weight_range
+from routers import centers, cron, equity, health, score, sensitivity, shutdown, simulate, spatial, tier, trends, validation, what_if, rank_stability, multi_listing, weight_range
 from routers.api_v1 import include_v1_routers
 from security import CORS_ORIGIN_REGEX, SecurityHeadersMiddleware, docs_urls
 from services.data_loader import load_all
@@ -61,7 +61,7 @@ app = FastAPI(
         "**Public API:** All endpoints available under `/api/v1/` with rate limiting.\n"
         "**Authentication:** Optional — set `TRANSPLAN_API_KEYS` env var and pass "
         "`X-Api-Key` header for higher rate limits.\n\n"
-        "Contact: tomer@arizona.edu"
+        "Contact: contact@rivir.social"
     ),
     lifespan=lifespan,
     docs_url=_DOCS_URL,
@@ -120,6 +120,7 @@ _spatial_deps = [Depends(rate_limit("spatial"))]
 
 app.include_router(health.router, tags=["ops"])
 app.include_router(tier.router, tags=["ops"])
+app.include_router(cron.router, tags=["ops"])
 if not os.environ.get("VERCEL"):
     app.include_router(shutdown.router, tags=["ops"])
 app.include_router(simulate.router, tags=["simulation"], dependencies=_sim_deps)

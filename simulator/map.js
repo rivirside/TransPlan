@@ -24,11 +24,13 @@
     var _highlightedCode = null;
 
     // ── Constants ────────────────────────────────────────────────────────
+    // F-02: OpenStreetMap tiles, the same tile URL used by
+    // explorer/spatial-analysis.js and pages/center.page.js. The previous
+    // keyless CARTO endpoint now serves watermarked / blank tiles.
     var TILE_URL =
-        'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
+        'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
     var TILE_ATTR =
-        '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> ' +
-        '&copy; <a href="https://carto.com/">CARTO</a>';
+        '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
 
     var DEFAULT_CENTER = [39, -96];
     var DEFAULT_ZOOM = 4;
@@ -162,7 +164,7 @@
         L.tileLayer(TILE_URL, {
             attribution: TILE_ATTR,
             maxZoom: 18,
-            subdomains: 'abcd'
+            subdomains: 'abc'
         }).addTo(_map);
 
         // Cluster center markers when the plugin is available (#223 — declutters

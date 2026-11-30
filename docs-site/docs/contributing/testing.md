@@ -8,7 +8,7 @@ TransPlan has two test suites: Jest for JavaScript and pytest for Python.
 
 ## JavaScript Tests (Jest)
 
-The JavaScript suite contains **123 tests** (112 passing, 11 skipped) covering the scoring algorithm, COD multiplier, and data utilities.
+The JavaScript suite contains **331 tests** in 27 suites, all passing as of November 2026, covering the scoring constants, page behavior, data-file integrity, and accessibility invariants.
 
 ```bash
 npm test
@@ -20,7 +20,7 @@ npm test
 
 ### What's Tested
 
-Scoring is tested on the backend (`backend/tests/test_scoring.py` and `test_scoring_explain.py`): blood type compatibility for all organs, cPRA sensitivity for kidney, MELD scoring for liver, LAS scoring for lung, and all 8 categories over the full 248-center set. The legacy client-side scorer (`algorithm.js`) and its Jest suite were retired (#293); the remaining frontend constants are guarded by `backend/tests/test_constants_parity.py` against `scoring-constants.js`.
+Scoring is tested on the backend (`backend/tests/test_scoring.py` and `test_scoring_explain.py`): blood type compatibility for all organs, cPRA sensitivity for kidney, MELD scoring for liver, CAS scoring for lung (on the model's legacy LAS-era scale), and all 8 categories over the full 248-center set. The legacy client-side scorer (`algorithm.js`) and its Jest suite were retired (#293); the remaining frontend constants are guarded by `backend/tests/test_constants_parity.py` against `scoring-constants.js`.
 
 The utils tests verify that `deepMerge()` correctly merges nested objects, that `mergeDataFile()` preserves existing data when new data is empty and updates only keys present in new data, and that the `CITIES` array contains exactly the 22 expected cities.
 
@@ -39,7 +39,7 @@ npx jest --watch
 
 ## Python Tests (pytest)
 
-The Python suite contains **800+ tests** covering all three inference engines, sensitivity analysis, equity analysis, spatial interpolation, policy scenarios, and data validation.
+The Python suite contains **1,546 tests** (collected, November 2026) covering all three inference engines, sensitivity analysis, equity analysis, spatial interpolation, policy scenarios, and data validation.
 
 ```bash
 cd backend

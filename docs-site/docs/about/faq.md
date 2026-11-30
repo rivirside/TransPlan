@@ -16,7 +16,7 @@ TransPlan is a patient-facing clinical decision support tool that helps transpla
 
 ### Is my data stored anywhere?
 
-No. TransPlan does not collect, store, or transmit any patient data. The simulation runs locally on your machine, and nothing is sent to a remote server.
+No. TransPlan has no accounts and does not store the profile you enter. On the hosted site, your inputs are sent to the site's API to compute your results and are not stored or linked to your identity. See the [Privacy page](https://www.transplant.today/privacy.html) for details.
 
 ### How often is the data updated?
 
@@ -45,7 +45,7 @@ Higher MELD means shorter expected wait time because allocation priority increas
 :::warning Retired in real-world allocation
 OPTN replaced LAS with the **Composite Allocation Score (CAS)** on March 9, 2023. CAS sums weighted points across medical urgency, expected post-transplant survival, biological disadvantage, placement efficiency (distance), pediatric priority, and prior living donor status, rather than balancing urgency against benefit alone.
 
-TransPlan's `las` API parameter and its lung wait multipliers still use the retired LAS scale. This is a known modelling gap, tracked as `SCORE-09` and `DATA-04` in the [clinical assumptions register](https://github.com/rivir/TransPlan/blob/main/docs/clinical-assumptions-register.md). Lung estimates should be read with that caveat.
+The simulator accepts your CAS score and converts it to the model's LAS-era scale through a documented statistical mapping (quantile matching of the two score distributions); the underlying lung wait multipliers remain LAS-era. The `las` API parameter is retained for back-compatibility. This is a known modelling gap, tracked as `SCORE-09` and `DATA-04` in the [clinical assumptions register](https://github.com/rivir/TransPlan/blob/main/docs/clinical-assumptions-register.md). Lung estimates should be read with that caveat.
 :::
 
 ### What is a competing risk?
@@ -64,7 +64,7 @@ Because these events compete with each other, calculating their probabilities co
 
 ### Why does Phase 2 sometimes not show up?
 
-Phase 2 (Monte Carlo simulation) and equity analysis require the local Python backend to be running. If you are using TransPlan directly via `simulator.html` without the launcher, the backend will not be available. Use `TransPlan.app` or `start.command` to launch the full stack.
+Phase 2 (Monte Carlo simulation) and equity analysis run on the backend. On the hosted site at transplant.today, the backend runs as a serverless function, so no local setup is needed; if Phase 2 does not appear, the API was unreachable or the request timed out, and Phase 1 scoring results are shown instead. Note that the web tier caps simulation at 1,000 iterations and offers Monte Carlo and Bayesian modes only; MCMC is not available in the web tier. If you run TransPlan locally, start the backend with `TransPlan.app` or `start.command`.
 
 ### Why are the confidence intervals sometimes wide?
 
@@ -76,11 +76,11 @@ Multiple listing (being listed at multiple transplant centers simultaneously) is
 
 ### How do I run TransPlan without internet?
 
-Phase 1 (scoring) works entirely offline. Data is pre-loaded as JSON files in the repo. Phase 2 (simulation) requires the local backend but no internet connection. The data files are committed to the repository and load from `localhost`.
+Phase 1 (scoring) works entirely offline. Data is pre-loaded as JSON files in the repo. Phase 2 (simulation) on the hosted site requires an internet connection, because the backend runs as a serverless function; to use Phase 2 offline, run the backend locally (see Local Setup).
 
 ### What's the difference between Phase 1 and Phase 2?
 
-Phase 1 is a deterministic scoring engine that runs instantly in the browser, producing relative rankings from 0 to 100 with no uncertainty quantification and no backend requirement. Phase 2 is a probabilistic simulation engine that runs in roughly 100ms on the backend, producing probability estimates at each time horizon with 95% confidence intervals. Phase 2 requires the Python backend to be running.
+Phase 1 is a deterministic scoring engine that runs instantly in the browser, producing relative rankings from 0 to 100 with no uncertainty quantification and no backend requirement. Phase 2 is a probabilistic simulation engine that runs on the backend (a serverless function on the hosted site, or your local backend if you self-host), producing probability estimates at each time horizon with 95% confidence intervals.
 
 ### What is the Home Center feature?
 

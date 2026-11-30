@@ -35,7 +35,7 @@ TransPlan targets FDA clearance as Class II Software as a Medical Device (SaMD) 
 ## Contributing to the Roadmap
 
 :::info Pre-Release
-TransPlan is being developed in the open but the repository is currently private. The project will be open-sourced at a future stable release milestone. Until then, contributions are coordinated through the development team.
+TransPlan is pre-release software, developed in the open. The repository is public under the MIT license: [github.com/rivirside/TransPlan](https://github.com/rivirside/TransPlan).
 :::
 
-Once open-sourced, contributions will be welcome through the [Development Guide](/contributing/development-guide) for setup and conventions, the [Data Curation](/contributing/data-curation) guide for improving data quality, and [GitHub Issues](https://github.com/rivirside/TransPlan/issues) for bug reports and feature requests. The full roadmap with ADR context is in `docs/roadmap.md` in the repository.
+Contributions are welcome through the [Development Guide](/contributing/development-guide) for setup and conventions, the [Data Curation](/contributing/data-curation) guide for improving data quality, and [GitHub Issues](https://github.com/rivirside/TransPlan/issues) for bug reports and feature requests. The full roadmap with ADR context is in `docs/roadmap.md` in the repository.

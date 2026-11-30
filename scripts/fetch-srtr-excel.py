@@ -27,14 +27,14 @@ import io
 # NOTE (2026-06): SRTR migrated from www.srtr.org to srtr.hrsa.gov. The old
 # www.srtr.org/assets/media/PSRdownloads/... paths now 301-redirect then 404.
 # Working paths on the new host:
-#   - current per-organ xls:  Archives/PSRdownloads/csrs_tables/csrs_final_tables_2511_<ORG>.xls
+#   - current per-organ xls:  Archives/PSRdownloads/csrs_tables/csrs_final_tables_2605_<ORG>.xls
 #   - historical bulk zips:   Archives/PSRdownloads/csrs_tables_all/csrs_final_tables_<CODE>all.zip
 # Both verified working for all releases. The per-organ direct path works ONLY
 # for the current release; historical data comes via the all-organ zips
 # (download_historical() below). Release codes end in 05/11 (+ some 06); there
 # is no January (01) release.
 # FIXME: Auto-detect the latest release prefix from the PSR page.
-RELEASE_PREFIX = "2511"
+RELEASE_PREFIX = "2605"
 BASE_URL = "https://srtr.hrsa.gov/Archives/PSRdownloads/csrs_tables"
 ARCHIVE_BASE_URL = "https://srtr.hrsa.gov/Archives/PSRdownloads/csrs_tables_all"
 
@@ -62,10 +62,10 @@ HISTORICAL_RELEASES = {
     "2205": 2022, "2211": 2022,
     "2305": 2023, "2311": 2023,
     "2405": 2024, "2411": 2024,
-    "2505": 2025,
+    "2505": 2025, "2511": 2025,
 }
 # Current release is handled separately (already in srtr-raw/)
-CURRENT_RELEASE_YEAR = 2025
+CURRENT_RELEASE_YEAR = 2026
 
 
 def download_file(url: str, dest: str) -> bool:

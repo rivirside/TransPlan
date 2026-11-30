@@ -21,9 +21,12 @@
     { key: 'rank',       label: '#',           sortable: true,  requiresSim: false, requiresHome: false },
     { key: 'center',     label: 'Center',      sortable: true,  requiresSim: false, requiresHome: false },
     { key: 'score',      label: 'Score',       sortable: true,  requiresSim: false, requiresHome: false },
+    { key: 'p6',         label: 'P(6mo)',      sortable: true,  requiresSim: true,  requiresHome: false },
+    { key: 'p12',        label: 'P(12mo)',     sortable: true,  requiresSim: true,  requiresHome: false },
     { key: 'p24',        label: 'P(24mo)',     sortable: true,  requiresSim: true,  requiresHome: false },
+    { key: 'p36',        label: 'P(36mo)',     sortable: true,  requiresSim: true,  requiresHome: false },
     { key: 'medianWait', label: 'Median Wait', sortable: true,  requiresSim: true,  requiresHome: false },
-    { key: 'distance',   label: 'Distance',    sortable: true,  requiresSim: false, requiresHome: true  },
+    { key: 'distance',   label: 'Distance (straight-line)', sortable: true, requiresSim: false, requiresHome: true },
     { key: 'compare',    label: '',             sortable: false, requiresSim: false, requiresHome: false }
   ];
 
@@ -103,6 +106,10 @@
   // and generally larger source of uncertainty than _rankIntervals, which
   // bootstraps the data while holding the weights fixed.
   var _weightRanges = null;
+  // F-03 / #470: when the weight-range or rank-stability request fails,
+  // the table must SAY so. Before this, a failed call left a clean table
+  // that read as a stable, confident ranking.
+  var _stabilityNote = null;
   // L-083: how many centers could actually be #1.
   //
   // Derived from the per-center rank intervals already fetched for #313 —
@@ -173,6 +180,13 @@
         '. Their rank intervals all reach first place, so the ordering among ' +
         'them is not meaningful; treat the top of this list as a group.';
       _container.appendChild(note);
+    }
+
+    if (_stabilityNote) {
+      var stabNote = _createElement('div', 'rank-stability-note');
+      stabNote.style.cssText = 'font-size: 0.82rem; margin-bottom: 0.5rem; padding: 0.5rem 0.65rem; border-left: 3px solid var(--warning, #d98a1f); background: var(--bg-subtle, rgba(217,138,31,0.07));';
+      stabNote.textContent = _stabilityNote;
+      _container.appendChild(stabNote);
     }
 
     // Build wrapper
@@ -287,9 +301,9 @@
         rank:     sc.rank,
         // Simulation fields (null if no sim data)
         p24:           sim ? sim.p_transplant_24mo : null,
-        p6:            sim ? (sim.p_transplant_6mo || null) : null,
-        p12:           sim ? (sim.p_transplant_12mo || null) : null,
-        p36:           sim ? (sim.p_transplant_36mo || null) : null,
+        p6:            sim && sim.p_transplant_6mo != null ? sim.p_transplant_6mo : null,
+        p12:           sim && sim.p_transplant_12mo != null ? sim.p_transplant_12mo : null,
+        p36:           sim && sim.p_transplant_36mo != null ? sim.p_transplant_36mo : null,
         ci95:          sim ? sim.confidence_interval_95 : null,
         medianWait:    sim ? sim.median_wait_months : null,
         competingRisks: sim ? sim.competing_risks : null,
@@ -403,9 +417,12 @@
           vb = b.score != null ? b.score : -1;
           return _sortAsc ? va - vb : vb - va;
 
+        case 'p6':
+        case 'p12':
         case 'p24':
-          va = a.p24 != null ? a.p24 : -1;
-          vb = b.p24 != null ? b.p24 : -1;
+        case 'p36':
+          va = a[_sortKey] != null ? a[_sortKey] : -1;
+          vb = b[_sortKey] != null ? b[_sortKey] : -1;
           return _sortAsc ? va - vb : vb - va;
 
         case 'medianWait':
@@ -616,12 +633,18 @@
           }
           break;
 
+        case 'p6':
+        case 'p12':
         case 'p24':
+        case 'p36':
+          // F-04: all four horizons the API returns (6/12/24/36 months)
+          // are table columns, not only P(24mo).
           td.className = 'metric-cell';
-          if (row.p24 != null) {
-            td.classList.add(_probClass(row.p24));
-            td.textContent = _formatPct(row.p24);
-            td.setAttribute('data-sort-value', row.p24);
+          var pval = row[col.key];
+          if (pval != null) {
+            td.classList.add(_probClass(pval));
+            td.textContent = _formatPct(pval);
+            td.setAttribute('data-sort-value', pval);
           } else {
             td.textContent = '\u2014';
           }
@@ -1074,6 +1097,38 @@
 
     setWeightRanges: function (byCode) {
       _weightRanges = byCode || null;
+    },
+
+    /**
+     * N-05 (#325): snapshot of the rank-uncertainty state for the
+     * personal report, so the printed page carries the same intervals
+     * (or the same explicit unavailability) as the on-screen table
+     * instead of silently dropping them.
+     * @returns {{intervals: Object|null, intervalsNational: boolean,
+     *            weightRanges: Object|null, stabilityNote: string|null}}
+     */
+    getRankUncertainty: function () {
+      return {
+        intervals: _rankIntervals,
+        intervalsNational: _rankIntervalsNational,
+        weightRanges: _weightRanges,
+        stabilityNote: _stabilityNote
+      };
+    },
+
+    /**
+     * F-03 / #470: record that a rank-uncertainty disclosure failed, so
+     * the next render shows "Rank stability unavailable" instead of a
+     * clean table. Call clearStabilityUnavailable at the start of a run.
+     */
+    setStabilityUnavailable: function (sourceLabel) {
+      _stabilityNote = 'Rank stability unavailable: ' + sourceLabel +
+        ' could not be loaded for this run, so rank ranges are not shown. ' +
+        'Treat the ordering below as a point estimate.';
+    },
+
+    clearStabilityUnavailable: function () {
+      _stabilityNote = null;
     }
   };
 

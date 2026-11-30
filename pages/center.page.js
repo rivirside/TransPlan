@@ -21,6 +21,28 @@
             return;
         }
 
+        // --- Shape the offer-acceptance-subgroups file the way the API
+        // does (N-04), for the static fallback path. A program SRTR does
+        // not report is "not_reported"; an organ with no Table B11 at all
+        // is "not_published". National ratios are never substituted for a
+        // program's own (the F-12 rule).
+        function shapeOfferSubgroups(all, center) {
+            var out = {};
+            (center.organs || []).forEach(function(organ) {
+                var block = all && all[organ];
+                if (!block || typeof block !== 'object') {
+                    out[organ] = { status: 'not_published' };
+                    return;
+                }
+                var entry = { strata: block.strata || {}, national: block.national || {} };
+                var rec = (block.centers || {})[center.code];
+                if (rec) entry.center = rec;
+                else entry.status = 'not_reported';
+                out[organ] = entry;
+            });
+            return out;
+        }
+
         // --- Data loading ---
         async function loadCenterDetail(code) {
             // Try API
@@ -34,7 +56,14 @@
                 if (resp.ok) {
                     var data = await resp.json();
                     var center = data.centers[code];
-                    if (center) return { center: center, contact: {}, contact_live: false, wait_time_factors: {}, competing_risks: {}, outcomes: {}, nearby_centers: [], srtr_url: 'https://www.srtr.org/interactive-report?center=' + code + '&type=TX1&organ=KI' };
+                    if (center) {
+                        var result = { center: center, contact: {}, contact_live: false, wait_time_factors: {}, competing_risks: {}, outcomes: {}, offer_acceptance_subgroups: null, nearby_centers: [], srtr_url: 'https://www.srtr.org/interactive-report?center=' + code + '&type=TX1&organ=KI' };
+                        try {
+                            var r5 = await fetch('data/offer-acceptance-subgroups.json');
+                            if (r5.ok) result.offer_acceptance_subgroups = shapeOfferSubgroups(await r5.json(), center);
+                        } catch (e) {}
+                        return result;
+                    }
                 }
             } catch (e) {}
             return null;
@@ -490,6 +519,118 @@
             return card;
         }
 
+        // --- Build offer acceptance card (N-04) ---
+        // SRTR Table B11 breaks each program's offer acceptance down by
+        // donor group. The overall ratio alone hides the pattern L-075 is
+        // about: a program can be average overall while declining nearly
+        // every hard-to-place or high-risk offer. Programs SRTR does not
+        // report are shown as not reported; the national ratio appears
+        // only in its own column, never as a stand-in for the program.
+        function buildOfferAcceptanceCard(data) {
+            var subgroups = data.offer_acceptance_subgroups;
+            if (!subgroups) return null;
+            var organs = data.center.organs || [];
+            if (organs.length === 0) return null;
+
+            var card = document.createElement('div');
+            card.className = 'section-card';
+
+            var h2 = document.createElement('h2');
+            h2.textContent = 'Offer Acceptance by Donor Group';
+            card.appendChild(h2);
+
+            var intro = document.createElement('p');
+            intro.className = 'offer-intro';
+            intro.textContent = 'The offer acceptance rate ratio (SRTR Table B11, July 2026 release) compares how often this program accepts organ offers with the rate expected nationally for the same offers. 1.00 is the expected rate: above 1.00 the program accepts more offers than expected, below 1.00 fewer. The breakdown by donor group shows where a program is more or less willing to accept, which a single overall average hides.';
+            card.appendChild(intro);
+
+            organs.forEach(function(organ) {
+                var entry = subgroups[organ];
+                var wrap = document.createElement('div');
+                wrap.className = 'offer-organ';
+
+                var h3 = document.createElement('h3');
+                h3.textContent = organ;
+                wrap.appendChild(h3);
+
+                if (!entry || entry.status === 'not_published') {
+                    var np = document.createElement('p');
+                    np.className = 'offer-not-reported';
+                    np.textContent = 'SRTR does not publish offer acceptance (Table B11) for ' + organ + ' programs.';
+                    wrap.appendChild(np);
+                    card.appendChild(wrap);
+                    return;
+                }
+                if (entry.status === 'not_reported' || !entry.center) {
+                    var nr = document.createElement('p');
+                    nr.className = 'offer-not-reported';
+                    nr.textContent = 'Not reported in SRTR Table B11 (July 2026 release). No national average is substituted for a missing program value.';
+                    wrap.appendChild(nr);
+                    card.appendChild(wrap);
+                    return;
+                }
+
+                var table = document.createElement('table');
+                table.className = 'programs-table';
+                var thead = document.createElement('thead');
+                var headerRow = document.createElement('tr');
+                ['Donor group', 'This program', 'National', '95% CI', 'Offers', 'Accepted'].forEach(function(text) {
+                    var th = document.createElement('th');
+                    th.textContent = text;
+                    headerRow.appendChild(th);
+                });
+                thead.appendChild(headerRow);
+                table.appendChild(thead);
+
+                var tbody = document.createElement('tbody');
+                Object.keys(entry.strata || {}).forEach(function(stratum) {
+                    var row = document.createElement('tr');
+                    var rec = (entry.center || {})[stratum];
+
+                    var labelTd = document.createElement('td');
+                    labelTd.textContent = entry.strata[stratum];
+                    row.appendChild(labelTd);
+
+                    var oarTd = document.createElement('td');
+                    oarTd.style.fontVariantNumeric = 'tabular-nums';
+                    oarTd.textContent = rec ? rec.oar.toFixed(2) : 'Not reported';
+                    row.appendChild(oarTd);
+
+                    var natTd = document.createElement('td');
+                    natTd.style.fontVariantNumeric = 'tabular-nums';
+                    var nat = (entry.national || {})[stratum];
+                    natTd.textContent = nat !== undefined ? nat.toFixed(2) : '\u2014';
+                    row.appendChild(natTd);
+
+                    var ciTd = document.createElement('td');
+                    ciTd.style.cssText = 'font-variant-numeric:tabular-nums;white-space:nowrap;';
+                    ciTd.textContent = (rec && rec.ci95) ? '[' + rec.ci95[0].toFixed(2) + '\u2013' + rec.ci95[1].toFixed(2) + ']' : '\u2014';
+                    row.appendChild(ciTd);
+
+                    var offersTd = document.createElement('td');
+                    offersTd.style.fontVariantNumeric = 'tabular-nums';
+                    offersTd.textContent = (rec && rec.offers !== undefined) ? Math.round(rec.offers).toLocaleString() : '\u2014';
+                    row.appendChild(offersTd);
+
+                    var accTd = document.createElement('td');
+                    accTd.style.fontVariantNumeric = 'tabular-nums';
+                    accTd.textContent = (rec && rec.accepts !== undefined) ? Math.round(rec.accepts).toLocaleString() : '\u2014';
+                    row.appendChild(accTd);
+
+                    tbody.appendChild(row);
+                });
+                table.appendChild(tbody);
+                var scrollWrap = document.createElement('div');
+                scrollWrap.className = 'table-scroll';
+                scrollWrap.appendChild(table);
+                wrap.appendChild(scrollWrap);
+                card.appendChild(wrap);
+            });
+
+            makeCollapsible(card, true, 'Which donor offers this program accepts, by donor group (SRTR Table B11)');
+            return card;
+        }
+
         // --- Build waitlist card ---
         function buildWaitlistCard(data) {
             var waitlist = data.waitlist_overview || {};
@@ -609,7 +750,7 @@
                 var dist = document.createElement('div');
                 dist.className = 'nearby-distance';
                 if (nc.distance_miles !== undefined) {
-                    dist.textContent = nc.distance_miles + ' mi';
+                    dist.textContent = nc.distance_miles + ' mi (straight-line)';
                 }
                 item.appendChild(dist);
 
@@ -617,8 +758,143 @@
             }
 
             card.appendChild(list);
-            makeCollapsible(card, true, 'Other transplant programs within 250 miles');
+            makeCollapsible(card, true, 'Other transplant programs within 250 straight-line miles');
             return card;
+        }
+
+        // --- Build OPO service-area card (N-03) ---
+        // Data: data/center-opo.json + data/opo-rates.json, built from the
+        // HRSA Organ Donation and Transplantation Data workbook by
+        // scripts/build-opo-layers.py. Loaded lazily and shared across the
+        // single card on this page.
+        var _opoDataPromise = null;
+        function loadOpoData() {
+            if (!_opoDataPromise) {
+                _opoDataPromise = Promise.all([
+                    fetch('data/center-opo.json').then(function(r) { return r.ok ? r.json() : null; }),
+                    fetch('data/opo-rates.json').then(function(r) { return r.ok ? r.json() : null; })
+                ]).then(function(res) {
+                    return { centerOpo: res[0], rates: res[1] };
+                }).catch(function() { return null; });
+            }
+            return _opoDataPromise;
+        }
+
+        function buildOpoCard(center) {
+            var card = document.createElement('div');
+            card.className = 'section-card';
+
+            var h2 = document.createElement('h2');
+            h2.textContent = 'Organ Procurement Organization';
+            card.appendChild(h2);
+
+            var body = document.createElement('div');
+            var loading = document.createElement('p');
+            loading.className = 'no-data';
+            loading.textContent = 'Loading OPO service-area data...';
+            body.appendChild(loading);
+            card.appendChild(body);
+
+            loadOpoData().then(function(data) {
+                while (body.firstChild) body.removeChild(body.firstChild);
+                var rec = data && data.centerOpo && data.centerOpo.centers
+                    ? data.centerOpo.centers[center.code] : null;
+                if (!rec || !rec.opo || !data.rates) {
+                    var none = document.createElement('p');
+                    none.className = 'no-data';
+                    none.textContent = 'No OPO assignment is available for this center.';
+                    body.appendChild(none);
+                } else {
+                    fillOpoCard(body, rec, data.rates);
+                }
+                makeCollapsible(card, true, 'The OPO serving this center and its organ utilization rates');
+            });
+            return card;
+        }
+
+        function fillOpoCard(body, rec, ratesData) {
+            var opoByCode = {};
+            Object.values(ratesData.opos || {}).forEach(function(o) { opoByCode[o.code] = o; });
+            var opoRates = opoByCode[rec.opo] || {};
+
+            var intro = document.createElement('p');
+            var nameEl = document.createElement('strong');
+            nameEl.textContent = rec.opoName || rec.opo;
+            intro.appendChild(nameEl);
+            intro.appendChild(document.createTextNode(
+                ' (' + rec.opo + ') is the organ procurement organization ' +
+                'serving this center, through its service area covering ' +
+                (rec.countyName || 'the center\u2019s county') +
+                (rec.stateAbbr ? ', ' + rec.stateAbbr : '') + '.'));
+            body.appendChild(intro);
+
+            if (rec.sharedCounty && rec.overlapOpos && rec.overlapOpos.length) {
+                var others = rec.overlapOpos.map(function(code) {
+                    var o = opoByCode[code];
+                    return o ? (o.nameWithState || code) : code;
+                });
+                var shared = document.createElement('p');
+                shared.className = 'muted';
+                shared.textContent = (rec.countyName || 'This county') +
+                    ' is a shared service area, also served by ' +
+                    others.join(', ') + '.';
+                body.appendChild(shared);
+            }
+
+            var years = ratesData.years || [];
+            var latestYear = years.length ? String(years[years.length - 1]) : null;
+            var opoRateSet = opoRates.rates || {};
+            if (latestYear && Object.keys(opoRateSet).length) {
+                var table = document.createElement('table');
+                table.className = 'detail-table';
+                var thead = document.createElement('thead');
+                var htr = document.createElement('tr');
+                ['Organ', 'This OPO (' + latestYear + ')', 'National average (' + latestYear + ')']
+                    .forEach(function(t) {
+                        var th = document.createElement('th');
+                        th.textContent = t;
+                        htr.appendChild(th);
+                    });
+                thead.appendChild(htr);
+                table.appendChild(thead);
+
+                var tbody = document.createElement('tbody');
+                (ratesData.organs || []).forEach(function(organ) {
+                    var cell = (opoRateSet[organ] || {})[latestYear];
+                    if (!cell) return;
+                    var nat = ((ratesData.nationalAverage || {})[organ] || {})[latestYear];
+                    var tr = document.createElement('tr');
+                    var organTd = document.createElement('td');
+                    organTd.textContent = organ;
+                    tr.appendChild(organTd);
+                    [cell, nat].forEach(function(c) {
+                        var td = document.createElement('td');
+                        if (!c) td.textContent = 'Not reported';
+                        else if (c.suppressed) td.textContent = 'Suppressed';
+                        else if (c.rate === null || c.rate === undefined) td.textContent = 'Not reported';
+                        else td.textContent = c.rate.toFixed(1) + '%';
+                        tr.appendChild(td);
+                    });
+                    tbody.appendChild(tr);
+                });
+                table.appendChild(tbody);
+                body.appendChild(table);
+            }
+
+            var meta = ratesData._meta || {};
+            var note = document.createElement('p');
+            note.className = 'no-data';
+            note.style.fontSize = '0.8rem';
+            note.textContent = 'Procured Organ Transplant Rate: deceased ' +
+                'donor organs transplanted as a share of organs recovered. ' +
+                'Rates can exceed 100% for liver (split livers). Source: ' +
+                'HRSA Organ Donation and Transplantation Data (OPTN data ' +
+                'via the HRSA Data Warehouse), sheets \u2018OPO - POTR\u2019 ' +
+                'and \u2018OPO Service Area by County\u2019. Coverage: ' +
+                (meta.coverage || 'January 1, 2021 - July 31, 2026') +
+                '; last refreshed ' + (meta.lastRefreshDate || 'November 16, 2026') +
+                '. The most recent coverage year is partial, through July 31, 2026.';
+            body.appendChild(note);
         }
 
         // --- Render the page ---
@@ -637,9 +913,12 @@
 
             // Single column — order: Programs, Waitlist, Contact+Map, Nearby
             detailContainer.appendChild(buildProgramsTable(data));
+            var oaCard = buildOfferAcceptanceCard(data);
+            if (oaCard) detailContainer.appendChild(oaCard);
             var waitlistCard = buildWaitlistCard(data);
             if (waitlistCard) detailContainer.appendChild(waitlistCard);
             detailContainer.appendChild(buildContactAndMap(data, center));
+            detailContainer.appendChild(buildOpoCard(center));
             detailContainer.appendChild(buildLocationDelta(center));
             detailContainer.appendChild(buildNearbyCenters(data.nearby_centers));
         }

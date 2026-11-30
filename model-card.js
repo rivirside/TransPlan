@@ -437,7 +437,7 @@
     urgency: 'Urgency',
     cpra: 'cPRA (sensitisation)',
     meld: 'MELD score',
-    las: 'LAS score'
+    las: 'LAS score (legacy; lung allocation has used CAS since March 2023)'
   };
 
   function renderPatientSensitivity(doc) {
@@ -492,7 +492,7 @@
         + 'the order of the centers at all. The two lists are identical, not '
         + 'merely similar. The inputs that do change the order are the '
         + 'organ-specific severity and sensitisation measures: cPRA for '
-        + 'kidney, MELD for liver, LAS for lung. That asymmetry is not a '
+        + 'kidney, MELD for liver, CAS for lung (mapped onto the legacy LAS scale). That asymmetry is not a '
         + 'considered position - cPRA and blood type are both constraints on '
         + 'which donors can reach you - and it is tracked as a known '
         + 'limitation (L-085) rather than presented as intended behaviour.'

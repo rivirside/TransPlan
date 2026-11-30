@@ -55,7 +55,7 @@ Calculated Panel Reactive Antibody percentage (kidney only), ranging from 0 to 1
 Model for End-Stage Liver Disease score (liver only), ranging from 6 to 40. Scores of 6-14 indicate low urgency. Scores of 15-24 indicate moderate urgency with expedited allocation. Scores of 25-35 carry high urgency with significant mortality risk. Scores above 35 trigger emergency allocation with the shortest expected wait.
 
 #### `las`
-Lung Allocation Score (lung only), ranging from 0 to 100. Higher scores indicate greater urgency and receive allocation priority.
+Lung Allocation Score (lung only), ranging from 0 to 100. LAS is the legacy pre-2023 lung score: OPTN replaced it with the Composite Allocation Score (CAS) in March 2023. This parameter is retained for back-compatibility and is mapped onto an effective CAS internally; new integrations should send `cas` instead.
 
 ---
 

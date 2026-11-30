@@ -17,7 +17,7 @@ at 0 for zero living donors.
 Output: data/living-donor-centers.json. Never-shrink guard.
 
 Usage:
-    cd TransPlan && .venv/bin/python scripts/fetch-living-donor-centers.py [--release 2511]
+    cd TransPlan && .venv/bin/python scripts/fetch-living-donor-centers.py [--release 2605]
 """
 import argparse
 import json
@@ -43,7 +43,11 @@ def _is_center_code(v) -> bool:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--release", default="2511")
+    parser.add_argument("--release", default="2605")
+    parser.add_argument("--allow-shrink", action="store_true",
+                        help="write even if the new release lists fewer "
+                             "centers (a center genuinely left Table D1); "
+                             "mirrors parse-srtr-reports.py --allow-shrink")
     args = parser.parse_args()
 
     zip_path = ARCHIVE_DIR / f"csrs_final_tables_{args.release}all.zip"
@@ -96,8 +100,14 @@ def main():
         old = json.loads(OUT_PATH.read_text())
         old_n = sum(len(v) for v in old.get("scores", {}).values())
         new_n = sum(len(v) for v in scores.values())
+        if new_n < old_n and not args.allow_shrink:
+            raise SystemExit(f"NEVER-SHRINK GUARD: {new_n} < {old_n} center-organ scores. "
+                             f"If the loss is real (a center genuinely left Table D1), "
+                             f"re-run with --allow-shrink to record it deliberately.")
         if new_n < old_n:
-            raise SystemExit(f"NEVER-SHRINK GUARD: {new_n} < {old_n} center-organ scores.")
+            lost = {o: sorted(set(old.get("scores", {}).get(o, {})) - set(scores.get(o, {})))
+                    for o in scores}
+            print(f"Allowing shrink (--allow-shrink): {new_n} < {old_n}; lost: {lost}")
 
     OUT_PATH.write_text(json.dumps(out, indent=1))
     print(f"Wrote {OUT_PATH}")

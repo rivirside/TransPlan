@@ -170,7 +170,7 @@ This is rare and occurs only if data files are corrupted or missing. Check `/hea
 ## Example: Kidney Patient
 
 ```bash
-curl -X POST http://localhost:8002/simulate \
+curl -X POST https://www.transplant.today/simulate \
   -H "Content-Type: application/json" \
   -d '{
     "patient": {

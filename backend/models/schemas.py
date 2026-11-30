@@ -2,6 +2,26 @@
 from typing import Any, Literal, Optional
 from pydantic import BaseModel, Field, model_validator
 
+# F-16: the adult heart allocation system (in use since October 2018) has
+# SIX statuses, while every other organ's API-facing urgency scale here is
+# the model's internal 1-4 gradient. Heart therefore accepts urgency 1-6
+# (the allocation Status) and maps it onto the internal 1-4 scale:
+# Statuses 1-4 pass through unchanged (so every pre-existing request means
+# exactly what it meant before), and Statuses 5 and 6 — the two stable,
+# lowest-priority tiers, both below Status 4 in allocation priority — fold
+# into internal band 4, the lowest-priority band the model has. The map is
+# monotonic in allocation priority. The submitted Status is preserved on
+# PatientProfile.heart_status so responses echo the patient's real status
+# and a future native six-band model can key off it.
+HEART_STATUS_TO_INTERNAL_URGENCY: dict[int, int] = {
+    1: 1,
+    2: 2,
+    3: 3,
+    4: 4,
+    5: 4,
+    6: 4,
+}
+
 
 class PatientProfile(BaseModel):
     organ: Literal["kidney", "liver", "heart", "lung", "pancreas", "intestine"]
@@ -17,7 +37,20 @@ class PatientProfile(BaseModel):
                     "pediatric program for the organ. Adult results are "
                     "unchanged.")
     sex: Literal["male", "female"]
-    urgency: int = Field(..., ge=1, le=4)
+    urgency: int = Field(
+        ..., ge=1, le=6,
+        description="Allocation urgency. For heart this is the allocation "
+                    "Status (1-6 under the 2018 adult heart system); it is "
+                    "mapped onto the model's internal 1-4 scale via "
+                    "HEART_STATUS_TO_INTERNAL_URGENCY and the submitted "
+                    "value is preserved in heart_status (F-16). For all "
+                    "other organs the scale is 1-4.")
+    heart_status: Optional[int] = Field(
+        None, ge=1, le=6,
+        description="Heart only: the allocation Status (1-6) as submitted, "
+                    "before mapping onto the internal urgency scale. Set "
+                    "automatically from `urgency` for heart profiles; "
+                    "ignored for other organs.")
     insurance: Optional[Literal["medicare", "medicaid", "private", "uninsured"]] = None
     weight_lbs: Optional[float] = Field(None, gt=0, lt=1000)
     height_inches: Optional[float] = Field(None, gt=0, lt=120)
@@ -84,6 +117,23 @@ class PatientProfile(BaseModel):
     def is_pediatric(self) -> bool:
         """Under 18 — pediatric allocation is a different system (#335)."""
         return self.age < 18
+
+    @model_validator(mode="after")
+    def map_heart_status(self):
+        # F-16: heart urgency arrives as the allocation Status (1-6);
+        # every model consumer reads the internal 1-4 scale. Other organs
+        # keep the historical 1-4 bound (the field allows 6 only so heart
+        # can use it, so the organ-conditional bound is enforced here).
+        if self.organ == "heart":
+            if self.heart_status is None:
+                self.heart_status = self.urgency
+            self.urgency = HEART_STATUS_TO_INTERNAL_URGENCY[self.urgency]
+        elif self.urgency > 4:
+            raise ValueError(
+                f"urgency must be 1-4 for {self.organ} "
+                f"(only heart uses the 1-6 allocation Status scale)"
+            )
+        return self
 
     @model_validator(mode="after")
     def derive_las_from_cas(self):

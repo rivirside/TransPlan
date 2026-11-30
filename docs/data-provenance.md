@@ -4,22 +4,57 @@
 
 ---
 
+## Data vintage at a glance (updated 2026-11-30)
+
+**Vintage means the age of the DATA, not when a script last ran.** A weekly
+fetch of a frozen upstream re-stamps `fetchedAt` without making the data
+newer (L-090). This table is the single place that distinction is kept;
+`scripts/validate-data.js` (`checkVintage`) enforces it for the flagged
+files, and each file's `_meta` carries the same vintage.
+
+| Layer | Data file(s) | Data vintage | Notes |
+|-------|--------------|--------------|-------|
+| SRTR core: wait-time distributions, competing risks, post-transplant outcomes, center wait factors | `data/wait-time-distributions*.json`, `data/competing-risks*.json`, `data/post-transplant-outcomes*.json` | **SRTR PSR release 2605 (July 2026)** | Refreshed 2026-11-30 from the downloaded 2605 workbooks staged in `data/srtr-raw/`; previously mixed January 2025 (core) and 2511 (below). |
+| SRTR tiers, observed rates, offer acceptance, pediatric, living donor, waitlist composition | `data/srtr-tiers-centers.json`, `data/srtr-observed-rates.json`, `data/offer-acceptance-*.json`, `data/pediatric-centers.json`, `data/living-donor-centers.json`, `data/waitlist-composition.json` | **SRTR PSR release 2605 (July 2026)** | Same 2026-11-30 refresh; all SRTR layers now sit on one release. |
+| Living-donor absence classification | `data/living-donor-classification.json` | Release 2605 + HRSA workbook refreshed 2026-11-16 | F-12 / #451: per-program evidence for whether a missing Table D1 value is a reported zero or not reported. |
+| Cause of death by region | `data/cause-of-death-by-region.json` | **2017** | NCHS Leading Causes series (bi63-dtpu) ended at 2017; at source ceiling, re-verified 2026-08-27 (L-090). The weekly fetch re-stamps `fetchedAt` only. `_meta.vintageBySource` has the per-source detail. |
+| Donor registration rates | `data/donor-registration.json` | **2018** | Donate Life America 2019 Annual Report. No newer machine-readable source exists (re-verified 2026-11-30). `_meta.score_use = "context_only_pending"`: audit decision (F-08) is context-only, but removal from the score is a pending backend change (`backend/services/scoring.py:282-285`), so it remains in the score until that lands. See L-089. |
+| Cost of living | `data/cost-of-living.json` | **2024** | BEA Regional Price Parities (MARPP/SARPP). The source is BEA, not BLS — older text in this registry said BLS CPI; the fetch script has used BEA bulk files since #205/#234. |
+| Traffic fatalities (state rates) | `data/traffic-fatalities.json` | **FARS 2024** | NHTSA FARS bulk CSV via `scripts/fetch-traffic.js` (tries latest available year). |
+| Trauma scores (centers + counties) | `data/trauma-scores-centers.json`, `data/trauma-scores-counties.json` | **FARS 2023** (+ Census Vintage 2023 populations) | **Known split:** one FARS year behind `traffic-fatalities.json`. Both fetch scripts accept `--year` (`scripts/fetch-trauma-centers.py`, `scripts/fetch-trauma-counties.py`), so alignment to 2024 is a deliberate re-run, not a code change; it has not been done yet. |
+| Climate scores | `data/climate-scores-centers.json`, `data/manual/climate-scores.json` | **Mixed 2026** | Manual city scores curated 2026-02-28; per-center derivation run 2026-08-25 from NASA POWER long-term climatology (no single data year). |
+| State donation policy tiers | `data/manual/policy-tiers.json` | **2026 (manual, 2026-03-23)** | Hand research, current as of the curation date; review annually. |
+| Health demographics | `data/health-demographics*.json` | CDC PLACES, multi-release (fetched weekly) | County indicators via CDC PLACES API; PLACES carries no CKD measure. |
+| Air quality | `data/air-quality*.json` | EPA AQS, current year (fetched weekly) | Ozone + PM2.5 via EPA AQS API. |
+| County population | `data/county-population.json` | Census Vintage 2024 (POPESTIMATE2024) | Denominators for per-capita rates. |
+| Center coordinates | `data/srtr-all-centers.json` | Verified 2026-03; **7 centers corrected 2026-11-30** | ALUA, TNBM, MNCM, GAPH, ILVA, SDSV, FLFH were plotted 25-208 mi from their contact addresses. Corrections are per-record (`geocode_prev` keeps the old value). Standing check: `scripts/check-center-coordinates.js` (same-city median + own-ZIP centroid, exits non-zero on violations). |
+| Center registry counts | `data/srtr-all-centers.json` `_meta.organCounts` | January 2025-era extract (2026-03-20) | **Known lag:** the registry itself was not regenerated in the 2605 refresh, so `_meta.organCounts` (kidney 233, heart 149, lung 74, pancreas 99, intestine 21) still reflects the old extract, while release 2605 Table B1 counts are kidney 235, liver 148, heart 152, pancreas 100, lung 77, intestine 17. Regenerating the registry is a separate pass (new programs would need contacts + coordinates; CARC and PALH have no program row in 2605 at all). |
+
+---
+
 ## Phase 1 Data (Scoring Engine)
 
 | Data Point | Source | API/Fetch Script | Automated? | Data File | Freshness |
 |------------|--------|-----------------|------------|-----------|-----------|
 | Air quality index (per city) | EPA AQS API | `scripts/fetch-air-quality.js` | Yes (weekly CI) | `data/air-quality.json` | Requires `EPA_API_KEY` |
-| Cost of living index | BLS CPI API | `scripts/fetch-cost-of-living.js` | Yes (weekly CI) | `data/cost-of-living.json` | Requires `BLS_API_KEY` |
+| Cost of living index | BEA Regional Price Parities (MARPP/SARPP bulk files) | `scripts/fetch-cost-of-living.js` | Yes (weekly CI) | `data/cost-of-living.json` | BEA bulk download, no key. Data vintage 2024 (`_meta.vintage`). |
 | Hospital quality metrics | CMS Provider Data API | `scripts/fetch-hospital-quality.js` | Yes (weekly CI) | `data/hospital-quality.json` | Multi-strategy query (SQL/filter/legacy) |
 | Health demographics (diabetes, obesity, etc.) | CDC SODA API | `scripts/fetch-health-data.js` | Yes (weekly CI) | `data/health-demographics.json` | Public, no key needed |
 | Traffic fatality rates | NHTSA FARS CSV bulk download | `scripts/fetch-traffic.js` | Yes (weekly CI) | `data/traffic-fatalities.json` | CSV from static.nhtsa.gov (L-045 fixed) |
-| Donor registration rates | Donate Life America 2019 Annual Report (2018 DDR) | Manual extraction from PDF (p.27) | No (report-based) | `data/donor-registration.json` | `stateRegistrationRates` from DLA DDR/EDDR. `livingDonorProgramStrength` and `populationFactors` remain manually curated (no public dataset). |
+| Donor registration rates | Donate Life America 2019 Annual Report (2018 DDR) | Manual extraction from PDF (p.27) | No (report-based) | `data/donor-registration.json` | **Data vintage 2018.** `stateRegistrationRates` from DLA DDR/EDDR. `_meta.score_use = "context_only_pending"` (F-08, 2026-11-30): slated to leave the composite score, pending a backend change at `backend/services/scoring.py:282-285`. `livingDonorProgramStrength` and `populationFactors` remain manually curated (no public dataset) and are legacy blocks — per-center living-donor strength now comes from SRTR Table D1 (`data/living-donor-centers.json`). |
 | SRTR transplant volumes | SRTR Program-Specific Reports | `scripts/check-srtr-updates.js` (hash check only) | Partial | `data/manual/srtr-reports.json` | Manual data entry from srtr.org; script checks for updates |
 | Center specializations | SRTR + center press releases | None | No | `data/manual/srtr-reports.json` | Manual curation |
 | Climate comfort scores | Derived from NOAA/historical data | None | No | `data/manual/climate-scores.json` | Static; changes rarely |
 | State donation policy tiers | HRSA + state legislation review | None | No | `data/manual/policy-tiers.json` | Manual; review annually |
 | Socioeconomic support scores | Transplant support rubric (custom) | None | No | `data/manual/socioeconomic.json` | Manual curation |
 | City wait time factors | Derived from SRTR relative wait times | None (hardcoded in algorithm.js) | No | `algorithm.js` (cityWaitTimeFactors) | Hardcoded; duplicated in `data/wait-time-distributions.json` |
+
+> **Stale rows flagged 2026-11-30:** three Phase 1 rows above describe files
+> that do not exist in `data/` today — `data/hospital-quality.json` (CMS
+> hospital quality), `data/manual/socioeconomic.json`, and the
+> `algorithm.js` city-factor block. They are kept in the table as a record
+> of intent, but nothing in the current data directory backs them; do not
+> cite them as live dependencies.
 
 ### Automation Infrastructure
 
@@ -34,7 +69,7 @@
 
 | Data Point | Source | API/Fetch Script | Automated? | Data File | Freshness |
 |------------|--------|-----------------|------------|-----------|-----------|
-| National median wait times (per organ) | SRTR PSR Table B10 (Jan 2025 release) | `scripts/parse-srtr-reports.py` | Semi (run manually) | `data/wait-time-distributions.json` | Biannual SRTR releases |
+| National median wait times (per organ) | SRTR PSR Table B10 (release 2605, July 2026) | `scripts/parse-srtr-reports.py` | Semi (run manually) | `data/wait-time-distributions.json` | Biannual SRTR releases |
 | Log-normal sigma (distribution spread) | Fitted from SRTR P10/P25 percentiles | `scripts/parse-srtr-reports.py` | Semi | `data/wait-time-distributions.json` | Biannual SRTR releases |
 | Blood type wait time multipliers | OPTN wait time data by blood type | None | No | `data/wait-time-distributions.json` | Literature-derived; Table B10 doesn't stratify by blood type |
 | cPRA wait time multipliers (kidney) | OPTN allocation data + literature | None | No | `data/wait-time-distributions.json` | Manual; based on OPTN cPRA point tiers |
@@ -108,7 +143,7 @@ Each zip contains 8 per-organ Excel files: `csrs_final_tables_{YYMM}_{organ}.xls
 | Data Point | Source | Processing | Automated? | Data File | Freshness |
 |------------|--------|-----------|------------|-----------|-----------|
 | All SRTR centers (~248) | SRTR PSR Excel files (6 organs) | `scripts/parse-srtr-reports.py --all-centers` | Semi (run manually) | `data/srtr-all-centers.json` | Biannual SRTR releases |
-| Center geographic coordinates | Nominatim (OSM) + manual lookup (Google Maps, March 2026) | `scripts/geocode-centers.py` (initial), `scripts/verify-geocoding.py` (verification) | No | `data/srtr-all-centers.json` | All 248 centers verified March 2026. Sources: 133 nominatim, 32 nominatim_verified (upgraded from city-center), 83 manual_verified (cross-validated or Google Maps). No city_mapping sources remain. |
+| Center geographic coordinates | Nominatim (OSM) + manual lookup (Google Maps, March 2026) | `scripts/geocode-centers.py` (initial), `scripts/verify-geocoding.py` (verification), `scripts/check-center-coordinates.js` (standing check, 2026-11-30) | No | `data/srtr-all-centers.json` | All 248 centers verified March 2026. Sources: 133 nominatim, 32 nominatim_verified (upgraded from city-center), 83 manual_verified (cross-validated or Google Maps). No city_mapping sources remain. **2026-11-30 (F-07):** 7 centers (ALUA, TNBM, MNCM, GAPH, ILVA, SDSV, FLFH) failed a same-city-median / own-ZIP-centroid check against their contact addresses and were corrected (6 by full-address Nominatim geocode, MNCM by verified-city median); old values are kept in each record's `geocode_prev`. SDSV's wrong value had been labeled `manual_verified`. |
 | Center-level wait time distributions | SRTR PSR Table B10 (all centers) | `scripts/parse-srtr-reports.py --all-centers` | Semi | `data/wait-time-distributions-centers.json` | Biannual SRTR releases |
 | Center-level competing risks | SRTR PSR Table B7 (all centers) | `scripts/parse-srtr-reports.py --all-centers` | Semi | `data/competing-risks-centers.json` | Biannual SRTR releases |
 | Center-level post-transplant outcomes | SRTR PSR Tables C5-C20 (all centers) | `scripts/parse-srtr-reports.py --all-centers` | Semi | `data/post-transplant-outcomes-centers.json` | Biannual SRTR releases |

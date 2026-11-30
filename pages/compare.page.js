@@ -17,6 +17,36 @@
         var gridEl = document.getElementById('compare-grid');
         var emptyState = document.getElementById('empty-state');
 
+        // F-03: visible loading state with elapsed time. Center detail
+        // fetches can take 15-20s cold; the page used to sit silent.
+        var loadingEl = document.createElement('div');
+        loadingEl.className = 'compare-loading';
+        loadingEl.style.cssText = 'max-width:1100px;margin:0 auto 1rem;padding:0 1rem;color:var(--text-muted,#6b7280);font-size:0.9rem;display:none;';
+        loadingEl.setAttribute('role', 'status');
+        gridEl.parentNode.insertBefore(loadingEl, gridEl);
+        var loadingStart = null;
+        var loadingTimer = null;
+        var loadingMsg = '';
+        function renderLoadingText() {
+            if (loadingStart === null) return;
+            var secs = Math.floor((Date.now() - loadingStart) / 1000);
+            loadingEl.textContent = secs >= 3 ? loadingMsg + ' (' + secs + 's)' : loadingMsg;
+        }
+        function showLoading(msg) {
+            loadingMsg = msg;
+            if (loadingStart === null) {
+                loadingStart = Date.now();
+                loadingTimer = setInterval(renderLoadingText, 500);
+            }
+            loadingEl.style.display = '';
+            renderLoadingText();
+        }
+        function hideLoading() {
+            loadingEl.style.display = 'none';
+            loadingStart = null;
+            if (loadingTimer) { clearInterval(loadingTimer); loadingTimer = null; }
+        }
+
         async function loadCenterList() {
             try {
                 var r = await fetch('/centers');
@@ -165,7 +195,9 @@
             }
             gridEl.style.setProperty('--cols', String(codes.length));
 
+            showLoading('Loading comparison...');
             var results = await Promise.all(codes.map(function(code) { return loadCenterDetail(code); }));
+            hideLoading();
 
             results.forEach(function(data, idx) {
                 if (!data || !data.center) {
@@ -297,7 +329,9 @@
         }
 
         // Init
+        showLoading('Loading centers...');
         loadCenterList().then(function(centers) {
+            hideLoading();
             allCentersList = centers.sort(function(a, b) { return (a.name || '').localeCompare(b.name || ''); });
             selectedCodes = readURL();
             buildControls();
