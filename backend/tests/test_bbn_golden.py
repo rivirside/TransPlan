@@ -27,6 +27,18 @@ granularities; liver `state` unchanged; liver `full` 73/148 centers with
 max |delta p24| 0.0328; lung 4/74 with max 0.0071. Two rank-5 swaps
 (liver MACH->AZMC, lung MNUM->AZSJ). Threshold effects are discontinuous by
 nature, which is why one organ moves and another does not.
+
+Baseline updated 2026-11-30 for the SRTR PSR release 2605 (July 2026) data
+refresh, which replaced the January 2025 release inputs throughout the data
+layer. The BBN parameters are fit from those files, so every center's p24
+moved; center counts were unchanged (kidney 233, liver 148, lung 74). The
+delta was measured before accepting it: kidney state 233/233 centers changed,
+max |delta p24| 0.0500, top-5 unchanged; kidney full 232/233, max 0.2131, one
+rank-5 swap (MOCH -> NJHK); liver state 148/148, max 0.0697, top-5 reordered;
+liver full 148/148, max 0.1185, top-5 reordered; lung state 74/74, max
+0.0535, top-5 reordered; lung full 74/74, max 0.1202, top-5 reordered. Broad
+movement is the expected signature of a full input refresh, not a code
+change: no BBN code changed in the refresh commit.
 """
 import json
 from pathlib import Path
