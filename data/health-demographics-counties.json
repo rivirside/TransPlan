@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "fetchedAt": "2026-11-30T18:07:31.867Z",
+    "fetchedAt": "2026-12-07T18:14:37.420Z",
     "source": "CDC PLACES API (3144 counties: 2957 primary + 188 GIS fallback, 4 indicators, age-adjusted prevalence)"
   },
   "counties": {
